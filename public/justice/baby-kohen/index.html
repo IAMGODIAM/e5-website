@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baby Kohen — E5 Enclave</title>
+<meta name="description" content="Baby Kohen: the memorial, the record, and the ten concept looks — Kohen Kartier Wiley, one year old, of Senatobia, Mississippi.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --ground:#0A0A0E; --panel:#121218; --panel-2:#17171F; --line:#2A2A33;
+  --ink:#F5EFE1; --muted:#CFC8B8; --gold:#C9A84C; --gold-soft:#D9C08A;
+  --radius:18px; --measure:72ch;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);
+  font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:1.0625rem;line-height:1.65}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.12;margin:0 0 .5em}
+p{margin:0 0 1em}
+a{color:var(--gold-soft);text-decoration:underline;text-underline-offset:3px;transition:color .2s ease}
+a:hover,a:focus-visible{color:var(--ink)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--ground);padding:.6em 1em;z-index:10}
+.skip:focus{left:0}
+.wrap{max-width:var(--measure);margin:0 auto;padding:0 1.25rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0}
+header.site .wrap{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.brandmark{width:2rem;height:2rem;color:var(--gold);flex:none}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.25rem;letter-spacing:.02em}
+.brand small{display:block;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+nav.primary{border-bottom:1px solid var(--line);padding:.7rem 0}
+nav.primary ul{list-style:none;margin:0;padding:0;display:flex;gap:1.4rem;flex-wrap:wrap}
+nav.primary a{color:var(--ink);text-decoration:none;font-size:.92rem;letter-spacing:.04em}
+nav.primary a:hover{color:var(--gold-soft)}
+.crumbs{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78rem;letter-spacing:.08em;color:var(--muted);padding:1.4rem 0 0}
+.crumbs a{color:var(--muted);text-decoration:none}
+.hero{padding:2.6rem 0 1.2rem}
+.kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 .9rem}
+.hero h1{font-size:clamp(2.2rem,6vw,3.4rem)}
+.lede{font-size:1.2rem;color:var(--muted);max-width:60ch}
+.rule{border:0;border-top:1px solid var(--gold);opacity:.55;margin:2rem 0}
+.module{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:28px;padding:2rem 1.6rem;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.module h2{font-size:1.9rem}
+.module .places{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.82rem;letter-spacing:.06em;color:var(--gold-soft);margin:0 0 1rem}
+form.signup{display:grid;gap:1rem;margin-top:1.4rem}
+label{display:block;font-size:.92rem;margin-bottom:.35rem}
+label .req{color:var(--gold-soft)}
+input,select,textarea{width:100%;background:#0D0D12;border:1px solid var(--line);border-radius:12px;color:var(--ink);font:inherit;padding:.7rem .9rem}
+input::placeholder,textarea::placeholder{color:#8F887A}
+.hp-field{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--gold);color:var(--ground);border:1px solid var(--gold);border-radius:999px;padding:.75rem 1.5rem;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.btn:hover,.btn:focus-visible{background:var(--gold-soft);border-color:var(--gold-soft)}
+.btn svg{width:1.1em;height:1.1em}
+.fineprint{font-size:.86rem;color:var(--muted)}
+.status{font-size:.92rem}
+.links{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.links a{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;transition:border-color .2s ease,background-color .2s ease}
+.links a:hover{border-color:var(--gold)}
+.links svg{width:1.05em;height:1.05em;color:var(--gold);flex:none}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 2.4rem;color:var(--muted);font-size:.88rem}
+footer.site nav ul{list-style:none;margin:0 0 1rem;padding:0;display:flex;gap:1.2rem;flex-wrap:wrap}
+footer.site a{color:var(--muted)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero{animation:rise .9s ease-out both}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .hero{animation:none}
+  a,.btn{transition:none}
+}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3YJ6C72JSJ"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-3YJ6C72JSJ');
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="mk-seal" viewBox="0 0 64 64"><circle cx="32" cy="32" r="27" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="32" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M32 20 L39 32 L32 44 L25 32 Z" fill="currentColor"/></symbol>
+<symbol id="mk-arrow" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="mk-mark" viewBox="0 0 24 24"><path d="M5 12l5 5 9-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<header class="site"><div class="wrap">
+<svg class="brandmark" aria-hidden="true"><use href="#mk-seal"/></svg>
+<span class="brand">E5 Enclave<small>Incorporated · 501(c)(3) public charity · Liberty City, Miami</small></span>
+</div></header>
+<nav class="primary" aria-label="Primary"><div class="wrap"><ul>
+<li><a href="/about/">About</a></li>
+<li><a href="/programs/">Programs</a></li>
+<li><a href="/mission/">Mission</a></li>
+<li><a href="/record/">The Record</a></li>
+<li><a href="/justice/">Justice</a></li>
+<li><a href="/donate/">Give</a></li>
+</ul></div></nav>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="/">E5 Enclave</a> / <a href="/justice/">Justice</a> / Baby Kohen</p>
+<section class="hero" aria-labelledby="page-title">
+<p class="kicker">Justice · Baby Kohen</p>
+<h1 id="page-title">For Kohen, always.</h1>
+<p class="lede">Kohen Kartier Wiley. November 1, 2024 — June 14, 2026. One year old. Senatobia, Mississippi. Loved past telling.</p>
+</section>
+<hr class="rule">
+<section aria-labelledby="story-title">
+<p class="eyebrow">His Story, Short</p>
+<h2 id="story-title">His story is short. It should not be over.</h2>
+<p>Kohen Kartier Wiley was one year old — a baby in a bear-ear hat, learning the sidewalk outside his home, all curiosity and first steps. He was somebody&rsquo;s whole morning. He was his mother&rsquo;s arms and his family&rsquo;s laughter, a whole life just opening — birthdays barely begun.</p>
+<p>On June 14, 2026, in Senatobia, Mississippi, Kohen was killed. He was one year old. The man who killed him was a Senatobia police sergeant, Hunter Foster. He resigned on October 23. It was never presented to a grand jury.</p>
+<p>His second birthday would have been November 1.</p>
+</section>
+<hr class="rule">
+<section aria-labelledby="determination-title">
+<p class="eyebrow">The Determination — October 19, 2026</p>
+<h2 id="determination-title">The word they used.</h2>
+<blockquote>&ldquo;There is insufficient evidence of any criminal conduct to present this case to a grand jury. We are declining prosecution of this matter and will close the case accordingly.&rdquo;</blockquote>
+<p>On October 19, the Attorney General declined to present Kohen&rsquo;s killing to a grand jury. Under Mississippi law, her office alone could present it. It was never presented.</p>
+</section>
+<hr class="rule">
+<section aria-labelledby="weekend-title">
+<p class="eyebrow">The Weekend of Action · Jackson</p>
+<h2 id="weekend-title">Three days of action, one name.</h2>
+<p>Friday, October 30 — the weekend of action opens with the coalition&rsquo;s press conference in Jackson.</p>
+<p>Sunday, November 1 — his second birthday: memorials and candles in Senatobia and Jackson. Wear baby blue and orange. Light one wherever you are.</p>
+<p>Monday, November 2 — 12:00 PM. The Attorney General&rsquo;s office, 550 High Street, Jackson. His name, carried to her door — together.</p>
+<p>In his name — Building Bridges Coalition. Every fact on this page is from the verified record.</p>
+</section>
+<hr class="rule">
+<section aria-labelledby="looks-title">
+<p class="eyebrow">The Memorial, Taking Shape</p>
+<h2 id="looks-title">Ten looks. One boy.</h2>
+<p>Ten concept looks for Kohen&rsquo;s memorial home — ten different ways of walking a visitor through the same facts, in the same poster palette of baby blue, sunset orange, and cloud ivory.</p>
+<ul>
+<li>The Sky Book — a storybook lying open in his sky, one idea per page, turned by hand. Five pages: the boy, his life, that day, the word they used, and this weekend.</li>
+<li>The Long Way Down — one golden thread, drawn as you descend.</li>
+<li>The Candle Path</li>
+<li>Eighty-Six Doors</li>
+<li>The Poster, Alive</li>
+<li>The Aurora Sky</li>
+<li>The Spring Path</li>
+<li>The Story Reel</li>
+<li>The Constellation</li>
+<li>The Garden — where love is tended, a garden grows.</li>
+</ul>
+<p><a href="https://babykohen.com/">Continue to the memorial at babykohen.com</a></p>
+</section>
+<hr class="rule">
+<section class="panel" aria-labelledby="signup-title">
+<h2 id="signup-title">Stand with Kohen&rsquo;s family.</h2>
+<p>Leave your name with the memorial on E5&rsquo;s own domain. E5 carries the names forward with the family — to Jackson, and to whatever comes next.</p>
+<form class="signup" method="post" action="https://e5fp.yisraelleemccartney.workers.dev/f/e5-baby-kohen">
+<p>
+<label for="bk-name">Full name <span class="req" aria-hidden="true">*</span></label>
+<input id="bk-name" name="name" type="text" autocomplete="name" required>
+</p>
+<p>
+<label for="bk-email">Email <span class="req" aria-hidden="true">*</span></label>
+<input id="bk-email" name="email" type="email" autocomplete="email" required>
+</p>
+<p>
+<label for="bk-message">A word for Kohen&rsquo;s family (optional)</label>
+<textarea id="bk-message" name="message" rows="3"></textarea>
+</p>
+<p class="hp-field" aria-hidden="true">
+<label for="hp-website">Leave this field empty</label>
+<input id="hp-website" name="hp-website" type="text" tabindex="-1" autocomplete="off">
+</p>
+<div class="cf-turnstile" data-sitekey="0x4AAAAAAExGnuJoDnOTHE-M"></div>
+<p><button class="btn" type="submit">Stand with the family <svg aria-hidden="true"><use href="#mk-arrow"/></svg></button></p>
+<p class="status" aria-live="polite"></p>
+<p class="fineprint">Free. Your address stays with E5 Enclave, and nothing you write here is shared beyond the memorial without your say-so.</p>
+</form>
+</section>
+<hr class="rule">
+<section aria-labelledby="more-title">
+<p class="eyebrow">Justice Support</p>
+<h2 id="more-title">The work continues.</h2>
+<ul class="links">
+<li><a href="/justice/karmelo-anthony/"><svg aria-hidden="true"><use href="#mk-arrow"/></svg> Stand with Karmelo Anthony — the appeal is underway</a></li>
+<li><a href="/justice/"><svg aria-hidden="true"><use href="#mk-arrow"/></svg> Justice Support — court presence, bail, jail support, and holistic care</a></li>
+</ul>
+</section>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<nav aria-label="Footer"><ul>
+<li><a href="/about/">About</a></li>
+<li><a href="/doctrine/">Doctrine</a></li>
+<li><a href="/privacy-policy/">Privacy</a></li>
+<li><a href="/terms-of-service/">Terms</a></li>
+<li><a href="/accessibility/">Accessibility</a></li>
+</ul></nav>
+<p>E5 Enclave Incorporated · 501(c)(3) public charity · EIN 99-3822441<br>
+820 NW 64th Street, Liberty City, Miami, Florida 33150 · Nil satis nisi optimum</p>
+</div></footer>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+/* E5FP signup submit: JSON POST to the form's own action (the E5FP intake),
+   with the staged honeypot + Turnstile mapped to the worker's field names
+   (hp-website -> _hp; cf-turnstile-response -> turnstileToken), the single
+   "name" field split into first/last (mononym: last = first), and a
+   generate_lead gtag event on a real success only (never on a honeypot hit). */
+(function(){
+  var form=document.querySelector('form.signup');
+  if(!form) return;
+  var status=form.querySelector('.status');
+  var btn=form.querySelector('button[type="submit"]');
+  function say(msg){ if(status) status.textContent=msg; }
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var data={}, hp='', token='';
+    var fd=new FormData(form);
+    fd.forEach(function(v,k){
+      if(k==='hp-website'){ hp=String(v||''); return; }
+      if(k==='cf-turnstile-response'){ token=String(v||''); return; }
+      data[k]=String(v==null?'':v);
+    });
+    var name=(data.name||'').trim();
+    if(name){
+      var i=name.lastIndexOf(' ');
+      if(i>0){ data.first_name=name.slice(0,i).trim(); data.last_name=name.slice(i+1).trim(); }
+      else { data.first_name=name; data.last_name=name; }
+    }
+    data._hp=hp;
+    if(token) data.turnstileToken=token;
+    if(btn) btn.disabled=true;
+    say('Sending…');
+    fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok,body:j}; }); })
+      .then(function(res){
+        if(!res.ok || !res.body.success){ throw new Error((res.body&&res.body.error)||'Submission failed. Please try again.'); }
+        say('Thank you — your request is in. We will be in touch.');
+        if(!hp && typeof gtag==='function'){
+          try{ gtag('event','generate_lead',{form_id:form.action.split('/').pop()}); }catch(e){}
+        }
+      })
+      .catch(function(err){ say(err.message||'Something went wrong. Please try again.'); if(btn) btn.disabled=false; });
+  });
+})();
+</script>
+
+</body>
+</html>

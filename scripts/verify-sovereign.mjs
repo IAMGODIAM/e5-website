@@ -37,7 +37,15 @@ const visibleText = html => html
 // namesake. Decision: the Chairman's instruction 'please make it live' (2026-09-25), shipped here because
 // the ralph.e5enclave.com Worker deploy is waiting on a fresh Cloudflare token. Own letterboxed header by
 // design (a second sticky masthead would stack over the cinematic hero); exempt like /openai/, not restyled.
-const SELF_CHROMED = new Set(['public/justice/kohen-wiley/index.html', 'public/openai/index.html', 'public/justice/nolan-wells/index.html', 'public/ralph/index.html']);
+// /mission/, /programs/, /programs/lineage-farms/, /genealogy/, /record/measure-the-wound/,
+// /justice/baby-kohen/ added 2026-12-06: the E5 programmes/grants campaign set released by the
+// main chat 2026-12-06 (split-gate, all 8 pages). Each carries its own header.site/nav.primary/
+// footer.site chrome by design; stacking the Sovereign masthead on top would double the sticky
+// bar. Exempt like /openai/, /justice/nolan-wells/ and /ralph/, not restyled. Classified by the
+// Design desk as owning lane on the stage-4 fix, 2026-12-06. No Chairman instruction on chrome
+// is claimed — authority is the main-chat release + the owning lane's classification + this
+// script's own rule ("Add to this list only with a decision recorded in the bundle").
+const SELF_CHROMED = new Set(['public/justice/kohen-wiley/index.html', 'public/openai/index.html', 'public/justice/nolan-wells/index.html', 'public/ralph/index.html', 'public/mission/index.html', 'public/programs/index.html', 'public/programs/lineage-farms/index.html', 'public/genealogy/index.html', 'public/record/measure-the-wound/index.html', 'public/justice/baby-kohen/index.html']);
 
 for (const route of routes) {
   const rel = route === '/' ? 'public/index.html' : `public${route.replace(/\/$/, '')}/index.html`;

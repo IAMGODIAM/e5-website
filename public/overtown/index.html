@@ -323,7 +323,121 @@
     <p>E5 Enclave is a lineage-led think tank and 501(c)(3) nonprofit, founded in Liberty City on 2 June 2024.</p>
     <a href="/mission/">Our mission</a><a href="/programs/">Programs</a><a href="/coalition/">Join the coalition</a>
   </div>
-  <div class="nb-src">
+  
+<!-- e5:publish-insert neighborhood-signup-module 2026-12-06 (scoped; no h1 added) -->
+<div class="e5-nb-signup">
+<style>
+.e5-nb-signup{
+  --ground:#0A0A0E; --panel:#121218; --panel-2:#17171F; --line:#2A2A33;
+  --ink:#F5EFE1; --muted:#CFC8B8; --gold:#C9A84C; --gold-soft:#D9C08A;
+  --radius:18px; --measure:72ch;
+}
+.e5-nb-signup *{box-sizing:border-box}
+.e5-nb-signup{margin:0;background:var(--ground);color:var(--ink);
+  font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:1.0625rem;line-height:1.65}
+.e5-nb-signup h1, .e5-nb-signup h2, .e5-nb-signup h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.12;margin:0 0 .5em}
+.e5-nb-signup p{margin:0 0 1em}
+.e5-nb-signup a{color:var(--gold-soft);text-decoration:underline;text-underline-offset:3px;transition:color .2s ease}
+.e5-nb-signup a:hover, .e5-nb-signup a:focus-visible{color:var(--ink)}
+.e5-nb-signup a:focus-visible, .e5-nb-signup button:focus-visible, .e5-nb-signup input:focus-visible, .e5-nb-signup select:focus-visible, .e5-nb-signup textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.e5-nb-signup .module{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:28px;padding:2rem 1.6rem;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.e5-nb-signup .module h2{font-size:1.9rem}
+.e5-nb-signup .module .places{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.82rem;letter-spacing:.06em;color:var(--gold-soft);margin:0 0 1rem}
+.e5-nb-signup form.signup{display:grid;gap:1rem;margin-top:1.4rem}
+.e5-nb-signup label{display:block;font-size:.92rem;margin-bottom:.35rem}
+.e5-nb-signup label .req{color:var(--gold-soft)}
+.e5-nb-signup input, .e5-nb-signup select, .e5-nb-signup textarea{width:100%;background:#0D0D12;border:1px solid var(--line);border-radius:12px;color:var(--ink);font:inherit;padding:.7rem .9rem}
+.e5-nb-signup input::placeholder, .e5-nb-signup textarea::placeholder{color:#8F887A}
+.e5-nb-signup .hp-field{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.e5-nb-signup .btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--gold);color:var(--ground);border:1px solid var(--gold);border-radius:999px;padding:.75rem 1.5rem;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.e5-nb-signup .btn:hover, .e5-nb-signup .btn:focus-visible{background:var(--gold-soft);border-color:var(--gold-soft)}
+.e5-nb-signup .btn svg{width:1.1em;height:1.1em}
+.e5-nb-signup .fineprint{font-size:.86rem;color:var(--muted)}
+.e5-nb-signup .status{font-size:.92rem}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mk-arrow" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<section class="module" aria-labelledby="module-title">
+<h2 id="module-title">Follow the neighborhood record</h2>
+<p class="places">Liberty City · Overtown · Little Haiti · Brownsville</p>
+<p>Liberty City was platted in 1922, and Liberty Square opened on February 6, 1937. Overtown was founded with the City of Miami itself in 1896, when Black laborers cast 162 of the 368 votes that made Miami a city. Little Haiti waited decades for the city to put its name on a map, and received it on May 26, 2016. Brownsville was platted in 1916 as Brown&rsquo;s Subdivision. Each page carries its own history, its own landmarks, and its own sources — and each one is corrected in the open when the record says otherwise.</p>
+<form class="signup" method="post" action="https://e5fp.yisraelleemccartney.workers.dev/f/e5-neighborhood-signup">
+<p>
+<label for="sub-name">Full name <span class="req" aria-hidden="true">*</span></label>
+<input id="sub-name" name="name" type="text" autocomplete="name" required>
+</p>
+<p>
+<label for="sub-email">Email <span class="req" aria-hidden="true">*</span></label>
+<input id="sub-email" name="email" type="email" autocomplete="email" required>
+</p>
+<p>
+<label for="sub-place">Neighborhood</label>
+<select id="sub-place" name="neighborhood">
+<option value="all">All four neighborhoods</option>
+<option value="liberty-city">Liberty City</option>
+<option value="overtown">Overtown</option>
+<option value="little-haiti">Little Haiti</option>
+<option value="brownsville">Brownsville</option>
+</select>
+</p>
+<p class="hp-field" aria-hidden="true">
+<label for="hp-website">Leave this field empty</label>
+<input id="hp-website" name="hp-website" type="text" tabindex="-1" autocomplete="off">
+</p>
+<div class="cf-turnstile" data-sitekey="0x4AAAAAAExGnuJoDnOTHE-M"></div>
+<p><button class="btn" type="submit">Join the record <svg aria-hidden="true"><use href="#mk-arrow"/></svg></button></p>
+<p class="status" aria-live="polite"></p>
+<p class="fineprint">Free. No spam. Your address stays with E5 Enclave, and every letter carries its own way out. The signup lives on E5&rsquo;s own domain.</p>
+</form>
+</section>
+<script>
+/* E5FP signup submit: JSON POST to the form's own action (the E5FP intake),
+   with the staged honeypot + Turnstile mapped to the worker's field names
+   (hp-website -> _hp; cf-turnstile-response -> turnstileToken), the single
+   "name" field split into first/last (mononym: last = first), and a
+   generate_lead gtag event on a real success only (never on a honeypot hit). */
+(function(){
+  var form=document.querySelector('form.signup');
+  if(!form) return;
+  var status=form.querySelector('.status');
+  var btn=form.querySelector('button[type="submit"]');
+  function say(msg){ if(status) status.textContent=msg; }
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var data={}, hp='', token='';
+    var fd=new FormData(form);
+    fd.forEach(function(v,k){
+      if(k==='hp-website'){ hp=String(v||''); return; }
+      if(k==='cf-turnstile-response'){ token=String(v||''); return; }
+      data[k]=String(v==null?'':v);
+    });
+    var name=(data.name||'').trim();
+    if(name){
+      var i=name.lastIndexOf(' ');
+      if(i>0){ data.first_name=name.slice(0,i).trim(); data.last_name=name.slice(i+1).trim(); }
+      else { data.first_name=name; data.last_name=name; }
+    }
+    data._hp=hp;
+    if(token) data.turnstileToken=token;
+    if(btn) btn.disabled=true;
+    say('Sending…');
+    fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok,body:j}; }); })
+      .then(function(res){
+        if(!res.ok || !res.body.success){ throw new Error((res.body&&res.body.error)||'Submission failed. Please try again.'); }
+        say('Thank you — your request is in. We will be in touch.');
+        if(!hp && typeof gtag==='function'){
+          try{ gtag('event','generate_lead',{form_id:form.action.split('/').pop()}); }catch(e){}
+        }
+      })
+      .catch(function(err){ say(err.message||'Something went wrong. Please try again.'); if(btn) btn.disabled=false; });
+  });
+})();
+</script>
+</div>
+<!-- /e5:publish-insert -->
+<div class="nb-src">
     <h2>Sources</h2>
     <ol>
       <li><a href="https://stars.library.ucf.edu/cgi/viewcontent.cgi?article=3479&amp;context=fhq">Paul George, "Colored Town: Miami's Black Community, 1896&ndash;1930," <em>Florida Historical Quarterly</em></a></li>
