@@ -197,14 +197,15 @@ a:focus-visible{outline:2px solid var(--vc-oxblood);outline-offset:2px}
   <div class="vc-page-eyebrow">E5 Enclave Incorporated · Leadership</div>
   <h1 class="vc-page-h">Israel Lee Armstead<br><em>President &amp; Founder.</em></h1>
 </header>
+<div class="cine-header" aria-hidden="true"><video id="cineHeader" src="https://bio.e5enclave.com/header.mp4" poster="https://bio.e5enclave.com/header-poster.jpg" muted loop playsinline preload="metadata" tabindex="-1"></video></div>
 
 <style>
   .ila-bio {
-    --ila-ink: #1c1a17;
-    --ila-muted: #6b645a;
-    --ila-gold: #a8842c;
-    --ila-rule: #d8c690;
-    --ila-paper: #faf7ef;
+    --ila-ink: #0a0a0e;
+    --ila-muted: #4c4d55;
+    --ila-gold: #75580f;
+    --ila-rule: #b3ab8d;
+    --ila-paper: #f5efe1;
     font-family: Georgia, 'Times New Roman', serif;
     color: var(--ila-ink);
     background: var(--ila-paper);
@@ -309,25 +310,81 @@ a:focus-visible{outline:2px solid var(--vc-oxblood);outline-offset:2px}
     font-size: 0.95rem;
     color: inherit;
   }
+
+  .cine-header{margin:1.6rem 0 0;border-radius:10px;overflow:hidden;border:1px solid #d8d2c2;background:#f5efe1;line-height:0}
+  .cine-header video{width:100%;aspect-ratio:32/9;object-fit:cover;display:block}
+  @media (max-width:560px){.cine-header video{aspect-ratio:16/7}}
+</style>
+
+
+<style>
+  /* ===== Halo treatment layer (2026-12-11) — editorial register ===== */
+  .vc-page-head{position:relative}
+  .vc-page-h em{color:#75580f}
+  .js .vc-page-eyebrow,.js .vc-page-h{animation:ila-rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .js .vc-page-h{animation-delay:.08s}
+  @keyframes ila-rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .ila-bio{position:relative;overflow:hidden}
+  .ila-ghost{
+    position:absolute;top:-28px;right:2px;pointer-events:none;user-select:none;
+    font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:170px;line-height:1;
+    color:transparent;-webkit-text-stroke:1px #8a6b1c;opacity:.3;
+    animation:ila-ghostdrift 16s ease-in-out infinite alternate;
+  }
+  @keyframes ila-ghostdrift{from{transform:translateY(0)}to{transform:translateY(12px)}}
+  .ila-bio>*{position:relative;z-index:1}
+  .ila-bio>.ila-ghost{position:absolute;z-index:0}
+  .ila-rule-glow{height:3px;margin:0 0 1.25rem;
+    background:linear-gradient(90deg,#75580f,#c9a84c,#ecd9a4,#c9a84c,#75580f);
+    background-size:220% 100%;animation:ila-sheen 7s ease-in-out infinite alternate}
+  @keyframes ila-sheen{from{background-position:0% 50%}to{background-position:100% 50%}}
+  .ila-ticker{border-top:1px solid var(--ila-rule);border-bottom:1px solid var(--ila-rule);
+    overflow:hidden;padding:8px 0;margin:0 0 1.25rem;
+    mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+  .ila-ticker-track{display:flex;width:max-content;animation:ila-tick 44s linear infinite}
+  .ila-ticker:hover .ila-ticker-track{animation-play-state:paused}
+  .ila-ticker-track span{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--ila-gold);white-space:nowrap;padding-right:14px}
+  .ila-ticker-track span i{font-style:normal;color:#5536b8;padding-right:14px}
+  @keyframes ila-tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .ila-code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;font-weight:600;
+    letter-spacing:.2em;text-transform:uppercase;color:var(--ila-gold);margin:1.6rem 0 .7rem}
+  .ila-status{display:block;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10px;font-weight:600;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--ila-gold);margin-top:6px}
+  .ila-bio__stats li{transition:transform .18s ease;will-change:transform}
+  .js .ila-rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .js .ila-rv.ila-on{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    .ila-ticker-track,.ila-ghost,.ila-rule-glow{animation:none!important}
+    .js .ila-rv{opacity:1!important;transform:none!important}
+    .js .vc-page-eyebrow,.js .vc-page-h{animation:none!important}
+  }
 </style>
 
 <section class="ila-bio" aria-label="About Israel Lee Armstead">
+  <span class="ila-ghost" aria-hidden="true">ILA</span>
+  <div class="ila-rule-glow" aria-hidden="true"></div>
   <p class="ila-bio__eyebrow">About the builder</p>
   <h2 class="ila-bio__name">Israel Lee Armstead</h2>
   <p class="ila-bio__titles">President &amp; Founder, E5 Enclave Inc. &middot; Miami, Florida</p>
   <p class="ila-bio__quote">&ldquo;I don&rsquo;t sell solutions. I am one.&rdquo;</p>
+  <div class="ila-ticker" aria-hidden="true"><div class="ila-ticker-track" id="ilaTickerTrack"><span>0 / 18,000 governed drift · RUN-7 measured<i>✦</i></span><span>164 repositories · counted Dec 6, 2026<i>✦</i></span><span>15,507 tracts · published CC0<i>✦</i></span><span>91 pages · DOI 10.5281/zenodo.22270905<i>✦</i></span><span>71 supporters · counted Dec 6, 2026<i>✦</i></span><span>President &amp; Founder · E5 Enclave Inc.<i>✦</i></span><span>0 / 18,000 governed drift · RUN-7 measured<i>✦</i></span><span>164 repositories · counted Dec 6, 2026<i>✦</i></span><span>15,507 tracts · published CC0<i>✦</i></span><span>91 pages · DOI 10.5281/zenodo.22270905<i>✦</i></span><span>71 supporters · counted Dec 6, 2026<i>✦</i></span><span>President &amp; Founder · E5 Enclave Inc.<i>✦</i></span></div></div>
   <p class="ila-bio__lede">He was born and raised in Liberty City, Miami, and went to school there &mdash; Charles R. Drew K-8, class of 2001, then Miami Northwestern Senior High, class of 2005. The work he does now started there: building the institutions his neighborhood was always owed, so the people who live with the consequences hold the levers themselves. The McCartney Academy at Charles R. Drew is named for his grand-uncle Ralph McCartney, a Liberty City elder who served on the Miami-Dade County Public Schools board committee and worked as a security guard at Drew during his years there.</p>
   <p class="ila-bio__lede">For twenty years before the fleet, he closed complex, regulated deals for a living. He managed national sales teams at Hilton Grand Vacations. He sold Mercedes-Benz and BMW &mdash; one of eight chosen from about 13,000 applicants for a leadership program &mdash; and averaged more than 150% of the national sales average at both. He carried binding authority at Hull &amp; Company, where his signature, inside carrier-set limits, committed real money across more than sixty insurance programs, from Lloyd&rsquo;s to Markel. And he ran the money for a national presidential campaign, raising over a million dollars as National Director of Finance for the Cornel West 2024 campaign before being promoted to Campaign Manager.</p>
   <p class="ila-bio__lede">That record is the through-line. The same hand that learned to underwrite risk, keep a receipt, and answer for the money now builds systems that do the same for everyone: artificial intelligence that can be checked, institutions that can be run, playbooks anyone can use. Chancellor is the deepest proof, not the whole story &mdash; the same hand built the playbooks, the prediction product, the knowledge mesh, the farm data, and the record.</p>
+  <p class="ila-code">01 · The record, in numbers</p>
   <ul class="ila-bio__stats">
-    <li><b>0 / 18,000</b>decisions drifted under attack with governance on, Chancellor RUN-7 &mdash; without it: 3,000 / 18,000</li>
-    <li><b>164</b>Repositories across IAMGODIAM and E5EnclaveInc (147 + 17), 21 public &mdash; counted December 6, 2026</li>
-    <li><b>947 pages</b>Sovereign Knowledge Mesh &mdash; 13 clusters, anchored on Base</li>
-    <li><b>15,507 tracts</b>FarmBlock Distress Index &mdash; 49 counties (48 cities, 25 states), published open (CC0)</li>
-    <li><b>91 pages</b><i>The Measure of the Wound</i> &mdash; DOI 10.5281/zenodo.22270905</li>
+    <li><b data-count="18000" data-prefix="0 / ">0 / 18,000</b>decisions drifted under attack with governance on, Chancellor RUN-7 &mdash; without it: 3,000 / 18,000<span class="ila-status">Measured · Chancellor RUN-7</span></li>
+    <li><b data-count="164">164</b>Repositories across IAMGODIAM and E5EnclaveInc (147 + 17), 21 public &mdash; counted December 6, 2026<span class="ila-status">Counted · Dec 6, 2026</span></li>
+    <li><b data-count="947" data-suffix=" pages">947 pages</b>Sovereign Knowledge Mesh &mdash; 13 clusters, anchored on Base</li>
+    <li><b data-count="15507" data-suffix=" tracts">15,507 tracts</b>FarmBlock Distress Index &mdash; 49 counties (48 cities, 25 states), published open (CC0)<span class="ila-status">Published · CC0 dataset</span></li>
+    <li><b data-count="91" data-suffix=" pages">91 pages</b><i>The Measure of the Wound</i> &mdash; DOI 10.5281/zenodo.22270905<span class="ila-status">Published · Zenodo DOI</span></li>
   </ul>
+  <p class="ila-code">02 · Also on the record</p>
   <p class="ila-bio__record">Also on the record: the E5 record &mdash; the 1,494-page master record (the DC Package). Free Karmelo &mdash; 71 supporters on the live list (counted December 6, 2026). Sawdust Silicon &mdash; 9 playbooks published. AUGUR &mdash; the live prediction and risk product, $5,000 commission, books closed, waitlist open.</p>
+  <p class="ila-status" style="margin:-.6rem 0 1.25rem">71 counted Dec 6, 2026 · 9 playbooks published · $5,000 offer terms, not revenue</p>
   <p class="ila-bio__lede">E5&rsquo;s motto is <i>Dum spiro, spero</i> &mdash; while I breathe, I hope.</p>
+  <p class="ila-code">03 · Links</p>
   <p class="ila-bio__links">
     <a href="https://bio.e5enclave.com/">Full bio &rarr;</a> &middot;
     <a href="https://github.com/IAMGODIAM">GitHub</a> &middot;
@@ -342,6 +399,72 @@ a:focus-visible{outline:2px solid var(--vc-oxblood);outline-offset:2px}
 </section>
   <p style="margin:0"><a class="ila-bio__oneline" href="https://bio.e5enclave.com/">Israel Lee Armstead &mdash; bio</a></p>
 
+
+<script>
+  (function(){
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function fmt(n){ return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+    var counters = Array.prototype.slice.call(document.querySelectorAll('.ila-bio [data-count]'));
+    function runCount(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var pre = el.getAttribute('data-prefix') || '';
+      var suf = el.getAttribute('data-suffix') || '';
+      var finalText = el.textContent;
+      if(reduced){ el.setAttribute('data-counted','done'); return; }
+      var t0 = null, dur = 1300;
+      function step(ts){
+        if(!t0) t0 = ts;
+        var p = Math.min((ts - t0) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = pre + fmt(Math.round(target * eased)) + suf;
+        if(p < 1){ requestAnimationFrame(step); }
+        else { el.textContent = finalText; el.setAttribute('data-counted','done'); }
+      }
+      requestAnimationFrame(step);
+    }
+    /* Reveal + count on stat items only; prose does not move */
+    var items = Array.prototype.slice.call(document.querySelectorAll('.ila-bio__stats li'));
+    if('IntersectionObserver' in window && !reduced){
+      items.forEach(function(el,i){ el.classList.add('ila-rv'); el.style.transitionDelay = (i%5)*60 + 'ms'; });
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){
+            e.target.classList.add('ila-on');
+            var b = e.target.querySelector('[data-count]');
+            if(b) runCount(b);
+            io.unobserve(e.target);
+          }
+        });
+      }, {threshold:.3});
+      items.forEach(function(el){ io.observe(el); });
+      setTimeout(function(){ items.forEach(function(el){ el.classList.add('ila-on'); }); }, 2500);
+    } else {
+      counters.forEach(function(el){ el.setAttribute('data-counted','done'); });
+    }
+    /* Tilt on stat items only */
+    if(!reduced){
+      items.forEach(function(el){
+        el.addEventListener('pointermove', function(ev){
+          var r = el.getBoundingClientRect();
+          var x = (ev.clientX - r.left) / r.width - .5;
+          var y = (ev.clientY - r.top) / r.height - .5;
+          el.style.transform = 'perspective(600px) rotateX(' + (-y*5).toFixed(2) +
+            'deg) rotateY(' + (x*5).toFixed(2) + 'deg)';
+        });
+        el.addEventListener('pointerleave', function(){ el.style.transform = ''; });
+      });
+    }
+  })();
+</script>
+<script>
+(function(){var v=document.getElementById('cineHeader');if(!v)return;
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduced){v.removeAttribute('autoplay');v.pause();return;}
+var visible=true;
+function sync(){if(visible&&!document.hidden){var p=v.play();if(p&&p.catch)p.catch(function(){});}else{v.pause();}}
+if('IntersectionObserver' in window){new IntersectionObserver(function(e){visible=e[0].isIntersecting;sync();},{threshold:0.15}).observe(v);}
+document.addEventListener('visibilitychange',sync);sync();})();
+</script>
 </main>
 
 
