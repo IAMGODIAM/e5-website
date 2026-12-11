@@ -193,6 +193,7 @@ a:focus-visible{outline:2px solid var(--vc-oxblood);outline-offset:2px}
 <!-- /e5:chrome-head -->
 
 <main id="main" class="sv-interior">
+<style>/* V3 first paint inside main — navy, no light flash */main.sv-interior{background:#0b1f3a!important;color-scheme:dark}#main .ila-bio{background:#0b1f3a}#main .vc-page-h{color:#f5efe1}#main .vc-page-eyebrow{color:#e6c876}</style>
 <header class="vc-page-head">
   <div class="vc-page-eyebrow">E5 Enclave Incorporated · Leadership</div>
   <h1 class="vc-page-h">Israel Lee Armstead<br><em>President &amp; Founder.</em></h1>
@@ -654,7 +655,22 @@ el.style.setProperty('--my',((ev.clientY-r.top)/r.height*100)+'%');});});})();
   @media (prefers-reduced-motion: reduce){
     .cine-header::before{animation:none!important;background-position:32% 50%}}
 </style>
-</main>
+<style>/* V3 midnight navy — ship override, inside main (Chairman tap 2026-12-11) */
+.ila-bio{--ila-ink:#f5efe1;--ila-muted:#d3d9e6;--ila-gold:#e6c876;
+--ila-rule:#3d5a82;--ila-paper:#0b1f3a;--ila-glass:rgba(13,32,58,.86);--ila-glass-line:rgba(236,217,164,.18);
+background:rgba(13,32,58,.86)!important;color:#f5efe1!important}
+main{background:#0b1f3a!important;color:#f5efe1!important;
+box-shadow:0 0 0 100vmax #0b1f3a;clip-path:inset(0 -100vmax)}
+.vc-page-h{color:#f5efe1!important}
+.vc-page-eyebrow{color:#e6c876!important}
+.cine-header video{filter:invert(1) hue-rotate(195deg) brightness(.95) saturate(1.1)}
+.sig-grad{background:linear-gradient(100deg,#c9a84c 0%,#ecd9a4 25%,#fff3d6 50%,#ecd9a4 75%,#c9a84c 100%);background-size:240% 100%}
+.cine-header::before{background:linear-gradient(115deg,#c9a84c,#ecd9a4 30%,#fff3d6 45%,#ecd9a4 60%,#c9a84c 85%,#8a6b1c);background-size:240% 240%}
+.ila-ticker-track span i{color:#b79cff!important}
+.vc-page-h em{color:#e6c876!important}
+/* V3 reduced-motion static gradient/fire position */
+@media (prefers-reduced-motion: reduce){.sig-grad,.cine-header::before{background-position:32% 50%}}
+</style></main>
 
 
 <!-- e5:chrome-foot -->
