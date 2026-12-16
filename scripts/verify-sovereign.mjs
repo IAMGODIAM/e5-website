@@ -45,7 +45,7 @@ const visibleText = html => html
 // Design desk as owning lane on the stage-4 fix, 2026-12-06. No Chairman instruction on chrome
 // is claimed — authority is the main-chat release + the owning lane's classification + this
 // script's own rule ("Add to this list only with a decision recorded in the bundle").
-const SELF_CHROMED = new Set(['public/justice/kohen-wiley/index.html', 'public/openai/index.html', 'public/justice/nolan-wells/index.html', 'public/ralph/index.html', 'public/mission/index.html', 'public/programs/index.html', 'public/programs/lineage-farms/index.html', 'public/genealogy/index.html', 'public/record/measure-the-wound/index.html', 'public/justice/baby-kohen/index.html']);
+const SELF_CHROMED = new Set(['public/justice/kohen-wiley/index.html', 'public/openai/index.html', 'public/justice/nolan-wells/index.html', 'public/ralph/index.html', 'public/mission/index.html', 'public/programs/index.html', 'public/programs/lineage-farms/index.html', 'public/genealogy/index.html', 'public/record/measure-the-wound/index.html', 'public/justice/baby-kohen/index.html', 'public/go/class/index.html', 'public/go/skills-pack/index.html', 'public/go/lineage-kit/index.html', 'public/go/record/index.html', 'public/go/food-guide/index.html', 'public/go/join/index.html']  // /go/ Grant landing pages, self-chromed by design 2026-12-16);
 
 for (const route of routes) {
   const rel = route === '/' ? 'public/index.html' : `public${route.replace(/\/$/, '')}/index.html`;

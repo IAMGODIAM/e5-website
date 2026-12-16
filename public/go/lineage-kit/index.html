@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Start your family history with the free lineage starter kit | E5 Enclave</title><meta name="description" content="Names, dates, deeds, and the records that hold them. A disciplined starter kit for tracing your family&#x27;s ground — built by an institution that keeps the re">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3YJ6C72JSJ"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3YJ6C72JSJ');gtag('config','AW-16672489240');</script>
+<style>
+:root{--ink:#0a0a0e;--gold:#c9a84c;--champ:#ecd9a4;--deep:#8a6b1c;--navy:#0b1f3a;--ivory:#f5efe1}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 700px at 80% -10%,#1b2a4a,var(--ink) 60%);color:var(--ivory);font:18px/1.6 Georgia,serif}
+.wrap{max-width:1120px;margin:auto;padding:28px 22px 80px}header{display:flex;justify-content:space-between;letter-spacing:.18em;text-transform:uppercase;font:700 12px/1 Arial;color:var(--champ)}
+.seal{border:1px solid var(--gold);border-radius:999px;padding:10px 16px;color:var(--gold)}
+.hero{display:grid;grid-template-columns:1.25fr .85fr;gap:44px;margin-top:56px}@media(max-width:820px){.hero{grid-template-columns:1fr}}
+.kicker{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font:700 13px Arial}h1{font-size:clamp(38px,6vw,68px);line-height:1.02;margin:14px 0}
+.deck{font-size:21px;color:#e8dfca}.card{background:linear-gradient(160deg,rgba(236,217,164,.14),rgba(11,31,58,.65));border:1px solid rgba(201,168,76,.55);border-radius:24px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+label{display:block;font:700 13px Arial;letter-spacing:.08em;text-transform:uppercase;margin:16px 0 6px;color:var(--champ)}
+input{width:100%;padding:14px;border-radius:12px;border:1px solid #445;background:#0d1220;color:var(--ivory);font-size:17px}
+button{width:100%;margin-top:20px;padding:16px;border:0;border-radius:999px;background:linear-gradient(90deg,var(--deep),var(--gold),var(--champ));color:#141005;font:800 17px Arial;cursor:pointer}
+ul{padding-left:22px}li{margin:10px 0}.status{min-height:28px;color:var(--champ)}.hp{position:absolute;left:-9999px}
+.evidence{margin-top:64px;border-top:1px solid rgba(201,168,76,.4);padding-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}@media(max-width:820px){.evidence{grid-template-columns:1fr}}
+.evidence div{border:1px solid rgba(236,217,164,.25);border-radius:18px;padding:20px}footer{margin-top:64px;color:#b9ad8f;font-size:15px}a{color:var(--champ)}
+#delivered{display:none;border:2px solid var(--gold);border-radius:24px;padding:28px;margin-top:36px;background:rgba(11,31,58,.7)}
+</style></head><body><div class="wrap">
+<header><a href="/">E5 Enclave · Liberty City, Miami</a><span class="seal">ROOTS</span></header>
+<main class="hero"><section><p class="kicker">Lineage Starter Kit</p><h1>Start your family history with the free lineage starter kit</h1><p class="deck">Names, dates, deeds, and the records that hold them. A disciplined starter kit for tracing your family's ground — built by an institution that keeps the record block by block.</p>
+<h2>The lineage starter kit, delivered on this page</h2><ul><li>Record checklist: census, deed, probate, church, military</li><li>Interview questions that surface what documents miss</li><li>A briefing track on land, lineage, and repair</li></ul><p>Free. One email, serialized briefings, unsubscribe anytime. We never sell your information.</p></section>
+<section class="card"><h2>Get the lineage kit</h2><form id="f" action="https://e5fp.yisraelleemccartney.workers.dev/f/e5-go-lineage-kit" method="post">
+<label for="fn">First name</label><input id="fn" name="first_name" required autocomplete="given-name">
+<label for="ln">Last name</label><input id="ln" name="last_name" required autocomplete="family-name">
+<label for="em">Email</label><input id="em" name="email" type="email" required autocomplete="email">
+<span class="hp"><label>Website<input name="_hp" tabindex="-1" autocomplete="off"></label></span>
+<button type="submit">Get the lineage kit</button><p class="status" role="status"></p></form></section></main>
+<section id="delivered"><h2>Delivered — welcome to ROOTS.</h2><p>The lineage starter kit, delivered on this page: check your email for Episode 1, and start here — Next rung: add your neighborhood to the community record.</p><p><a href="https://e5enclave.com/">Enter the record at e5enclave.com</a></p></section>
+<section class="evidence"><div><h3>Own the ground</h3><p>Farms, a school, capital — institutions held outright and handed down.</p></div>
+<div><h3>Keep the record</h3><p>Evidence documented from primary sources and cited to the page.</p></div>
+<div><h3>Carry it to the nation</h3><p>Liberty City first, in language Congress cannot wave away.</p></div></section>
+<footer>E5 Enclave Inc., a 501(c)(3) public charity. Issue advocacy within permitted limits; we do not support or oppose candidates. <a href="https://e5enclave.com/privacy-policy/">Privacy</a> · <a href="https://e5enclave.com/terms-of-service/">Terms</a></footer></div>
+<script>
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,st=f.querySelector('.status'),btn=f.querySelector('button');btn.disabled=true;st.textContent='Sending…';
+const data=Object.fromEntries(new FormData(f).entries());data.source='go-lineage-kit';
+try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const j=await r.json();
+if(r.ok&&j.success){if(!data._hp&&window.gtag)gtag('event','generate_lead',{form_id:'e5-go-lineage-kit',seal:'ROOTS'});gtag('event','conversion',{send_to:'AW-16672489240/uh10CLmQ7_wcEJj-h44-',value:1.0,currency:'USD'});st.textContent='Confirmed. Delivered below.';document.getElementById('delivered').style.display='block';document.getElementById('delivered').scrollIntoView({behavior:'smooth'});}
+else{st.textContent='Please check your details and try again.';btn.disabled=false;}}catch(x){st.textContent='Connection hiccup — please try again.';btn.disabled=false;}});
+</script></body></html>
