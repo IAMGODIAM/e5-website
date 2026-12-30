@@ -1,136 +1,133 @@
-<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Medical Justice &amp; Advocacy — E5 Enclave</title>
-<meta name="description" content="E5 Enclave stands with families facing medical crisis and institutional failure — patient advocacy, emergency assistance, and a people who show up.">
+<meta name="description" content="E5 Enclave stands with families facing medical crisis and institutional failure — patient advocacy, emergency assistance, and a covenant that health is a human right.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Medical Justice &amp; Advocacy — E5 Enclave">
-<meta property="og:description" content="When the system fails a family at its most vulnerable hour, E5 Enclave stands in the gap — advocacy, emergency assistance, and community that carries.">
+<meta property="og:description" content="Health is not a privilege for the affluent. It is a fundamental human right — and E5 Enclave defends it family by family.">
 <meta property="og:image" content="https://e5enclave.com/medical-justice/share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://e5enclave.com/medical-justice/">
-<meta name="theme-color" content="#f5efe1">
-<script>(function(){var q=new URLSearchParams(location.search),t=q.get('theme');
-if(t!=='light'&&t!=='dark'){try{t=localStorage.getItem('medical-justice-theme')}catch(e){}}
-if(t!=='light'&&t!=='dark'){t='light'}document.documentElement.dataset.theme=t;
-if(q.has('still'))document.documentElement.classList.add('still')})();</script>
+<meta name="theme-color" content="#04101f">
+<script>if(new URLSearchParams(location.search).has('still'))document.documentElement.classList.add('still')</script>
 <style>
-:root{--ground:#f5efe1;--ink:#14201a;--muted:#42544a;--body:#2c3d33;--emerald:#0b5c3f;--emerald-deep:#0b3d2a;
---gold:#c9a84c;--gold-ink:#75581a;--gold-soft:#ecd9a4;--gold-bright:#e8c766;--rule:#14201a;--hair:#cfc2a2;
---hero-field:linear-gradient(128deg,#fcf7e9 0%,#f6eed8 46%,#e7eed7 100%);--hero-ink:#0b3d2a;--hero-sub:#3d5546;
---hero-ring:rgba(11,92,63,.20);--band:#ece2c9;--close-bg:#0b3d2a;--shadow:0 18px 44px rgba(4,20,13,.16)}
-html[data-theme="dark"]{--ground:#08130d;--ink:#f0e7d2;--muted:#aebfa9;--body:#d5ddcb;--emerald:#7fc9a3;
---emerald-deep:#a8dcbf;--gold:#d9b85c;--gold-ink:#e8c766;--gold-soft:#ecd9a4;--gold-bright:#f0d078;
---rule:#c9a84c;--hair:#2c4636;--hero-field:linear-gradient(128deg,#07231a 0%,#04140d 55%,#020d08 100%);
---hero-ink:#f7f1de;--hero-sub:#cfe0cd;--hero-ring:rgba(201,168,76,.30);--band:#12301f;--close-bg:#0e3a27;
---shadow:0 18px 44px rgba(0,0,0,.5)}
+:root{--ink:#04101f;--ink2:#071a2e;--emerald:#0b5c3f;--emerald-bright:#1d9e6c;--royal:#123a7d;--gold:#c9a84c;--gold-bright:#f0d078;--cream:#f5efe1;--muted:#b9c8bd;--body:#d9e2d6;--plum:#3d0f3a;--plum2:#57154f;--lime:#b7e33c;--hair:rgba(201,168,76,.35)}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;overflow-x:clip}
-body{font-family:Georgia,'Times New Roman',serif;background:var(--ground);color:var(--ink);overflow-x:hidden;transition:background .45s ease,color .45s ease}
-img{display:block;object-fit:cover}
-@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-@keyframes drift{from{transform:scale(1.07) translateX(-1%)}to{transform:scale(1.07) translateX(1%)}}
-@keyframes widen{0%{transform:scale(.55);opacity:.9}70%{opacity:.25}100%{transform:scale(1.5);opacity:0}}
-.rise{animation:rise .55s ease both}.d1{animation-delay:.07s}.d2{animation-delay:.14s}
-.drift{animation:drift 16s ease-in-out infinite alternate}
+body{font-family:'Didot','Bodoni MT','Playfair Display',Georgia,serif;background:var(--ink);color:var(--cream);overflow-x:hidden}
+img{display:block;object-fit:cover;max-width:100%}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes drift{from{transform:scale(1.09) translateX(-1.2%)}to{transform:scale(1.09) translateX(1.2%)}}
+@keyframes widen{0%{transform:scale(.5);opacity:.9}70%{opacity:.2}100%{transform:scale(1.55);opacity:0}}
+@keyframes sheen{from{background-position:0% 50%}to{background-position:200% 50%}}
+.rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.32s}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 html.still *{animation:none!important;transition:none!important}
-a:focus-visible,button:focus-visible{outline:3px solid var(--emerald);outline-offset:3px}
-.rings{position:relative;width:54px;height:54px;flex:none}
+a:focus-visible{outline:3px solid var(--gold-bright);outline-offset:3px}
+.mast{position:relative;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 6vw;font:700 13px Arial,sans-serif;letter-spacing:.22em}
+.mast a{color:var(--cream);text-decoration:none}.mast a:hover{color:var(--gold-bright)}
+.mast .mid{color:var(--gold);display:flex;align-items:center;gap:14px}
+.rings{position:relative;width:36px;height:36px;flex:none}
 .rings i{position:absolute;inset:0;border:2px solid var(--gold);border-radius:50%}
-.rings i:nth-child(2){inset:11px;border-color:var(--emerald)}
-.rings i:nth-child(3){inset:21px;background:var(--gold);border:0}
-.rings .echo{animation:widen 3.4s ease-out infinite}
-.mastwrap{padding:22px 6vw 0}
-.mast{position:relative;padding:14px 0 16px;display:flex;justify-content:space-between;align-items:center;gap:18px;font:700 13px Arial,sans-serif;letter-spacing:.2em}
-.mast::before{content:"";position:absolute;top:0;left:0;width:58%;border-top:7px double var(--rule)}
-.mast::after{content:"";position:absolute;bottom:0;right:0;width:64%;border-bottom:1px solid var(--rule)}
-.mast a{color:inherit;text-decoration:none}.mast a:hover{color:var(--emerald)}
-.mast .mid{color:var(--emerald);display:flex;align-items:center;gap:14px}
-.mast .rings{width:34px;height:34px}.mast .rings i:nth-child(2){inset:7px}.mast .rings i:nth-child(3){inset:13px}
-.toggle{display:inline-flex;align-items:center;gap:9px;background:none;border:1.5px solid var(--rule);color:var(--ink);
-border-radius:999px;padding:10px 16px 10px 8px;min-height:44px;cursor:pointer;font:800 11px Arial,sans-serif;letter-spacing:.18em}
-.toggle .orb{width:20px;height:20px;border-radius:50%;flex:none;background:linear-gradient(90deg,var(--gold-bright) 50%,var(--emerald-deep) 50%);box-shadow:inset 0 0 0 1.5px var(--gold);transition:transform .45s ease}
-html[data-theme="dark"] .toggle .orb{transform:rotate(180deg)}
-.hero{display:grid;grid-template-columns:1.08fr .92fr;margin-top:22px;background:var(--hero-field);color:var(--hero-ink);min-height:84svh}
-.hero .txt{position:relative;overflow:hidden;padding:4vh 5vw 4vh 6vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.hero .txt::after{content:"";position:absolute;right:0;top:0;height:100%;width:2px;background:linear-gradient(180deg,transparent,var(--gold) 22%,var(--gold) 78%,transparent)}
-.hero-rings{position:absolute;right:-19vmin;top:50%;width:62vmin;height:62vmin;transform:translateY(-50%);pointer-events:none}
-.hero-rings i{position:absolute;inset:0;border:1px solid var(--hero-ring);border-radius:50%}
-.hero-rings i:nth-child(2){inset:16%}.hero-rings i:nth-child(3){inset:32%}
-.hero-rings .echo{animation:widen 5.5s ease-out infinite}
-.hero .txt>*{position:relative;z-index:1}
-.eyebrow{font:800 12px Arial,sans-serif;letter-spacing:.32em;color:var(--gold-ink);text-transform:uppercase}
-h1{font-size:clamp(44px,6.4vw,92px);line-height:1.02;font-weight:400;margin:18px 0}
-h1 em{font-style:italic;color:var(--emerald)}
-.lede{font-size:clamp(18px,1.6vw,22px);line-height:1.65;color:var(--hero-sub);max-width:34em}
-.cta-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px}
-a.give{display:inline-flex;align-items:center;gap:14px;background:var(--gold);color:#171106;font:900 16px Arial,sans-serif;letter-spacing:.1em;padding:16px 18px 16px 32px;text-decoration:none;border-radius:999px;transition:transform .25s,background .25s}
-a.give .disc{width:32px;height:32px;border-radius:50%;background:#171106;color:var(--gold-bright);display:grid;place-items:center;font-size:16px;letter-spacing:0;flex:none}
-a.give:hover{background:var(--gold-bright);transform:translateY(-2px)}
-a.ghost{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;border:1.5px solid var(--emerald);color:var(--emerald-deep);border-radius:999px;font:800 14px Arial,sans-serif;letter-spacing:.12em;text-decoration:none}
-a.ghost:hover{background:var(--band)}
-.hero .plate{position:relative;overflow:hidden;min-height:420px}
-.hero .plate img{position:absolute;inset:0;width:100%;height:100%}
-.hero .plate::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(4,20,13,.55))}
-.hero .plate figcaption{position:absolute;left:28px;right:28px;bottom:24px;z-index:1;color:#f5efe1;font:italic 17px Georgia,serif;line-height:1.5}
-section{padding:9vh 6vw}
-.sec-head{max-width:52em}
-h2{font-size:clamp(32px,4vw,56px);font-weight:400;line-height:1.12;margin:14px 0 18px}
-h2 em{font-style:italic;color:var(--emerald)}
-.body{font-size:19px;line-height:1.75;color:var(--body);max-width:44em}
-.body+p.body{margin-top:18px}
-.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:48px}
-.pillar{border-top:3px solid var(--gold);padding-top:22px}
-.pillar .num{font:900 13px Arial,sans-serif;letter-spacing:.3em;color:var(--gold-ink)}
-.pillar h3{font-size:27px;font-weight:400;margin:12px 0 10px}
-.pillar p{font-size:17px;line-height:1.7;color:var(--body)}
-.case{background:var(--band)}
-.case-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:5vw;align-items:center}
-.case figure{position:relative}
-.case figure img{width:100%;aspect-ratio:4/5;object-position:top center;border:6px solid var(--gold);box-shadow:var(--shadow)}
-.case figcaption{margin-top:14px;font:italic 15px Georgia,serif;color:var(--muted)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:48px}
-.step{border:1px solid var(--hair);padding:28px;background:transparent}
-.step .num{font:900 13px Arial,sans-serif;letter-spacing:.3em;color:var(--emerald)}
-.step h3{font-size:24px;font-weight:400;margin:12px 0 10px}
-.step p{font-size:16.5px;line-height:1.7;color:var(--body)}
-.plates{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:48px}
-.plates figure{overflow:hidden;position:relative;aspect-ratio:4/3}
-.plates img{width:100%;height:100%}
-.close{background:var(--close-bg);color:#f5efe1;text-align:left}
-.close h2{color:#f7f1de}.close h2 em{color:var(--gold-bright)}
-.close .body{color:#d8e2d4}
-footer{padding:36px 6vw 48px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:700 12px Arial,sans-serif;letter-spacing:.18em;color:var(--muted)}
+.rings i:nth-child(2){inset:8px;border-color:var(--emerald-bright)}
+.rings i:nth-child(3){inset:15px;background:var(--gold);border:0}
+.rings .echo{animation:widen 3.6s ease-out infinite}
+.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;overflow:hidden;margin-top:-76px}
+.hero .plate{position:absolute;inset:0}
+.hero .plate img{width:100%;height:100%;animation:drift 22s ease-in-out infinite alternate;filter:saturate(.82) contrast(1.12) brightness(.72) hue-rotate(-14deg)}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(100deg,rgba(6,22,64,.96) 4%,rgba(4,16,31,.78) 40%,rgba(18,58,125,.42) 74%,rgba(11,61,42,.4)),linear-gradient(0deg,var(--ink) 2%,transparent 42%)}
+.hero-rings{position:absolute;right:-16vmin;top:8%;width:64vmin;height:64vmin;pointer-events:none}
+.hero-rings i{position:absolute;inset:0;border:1px solid rgba(201,168,76,.4);border-radius:50%}
+.hero-rings i:nth-child(2){inset:16%;border-color:rgba(29,158,108,.45)}
+.hero-rings i:nth-child(3){inset:32%}
+.hero-rings .echo{animation:widen 6s ease-out infinite}
+.hero .txt{position:relative;z-index:2;padding:16vh 6vw 9vh;max-width:62em}
+.eyebrow{font:800 12px Arial,sans-serif;letter-spacing:.34em;color:var(--gold-bright);text-transform:uppercase}
+h1{font-size:clamp(52px,8.2vw,118px);line-height:.98;font-weight:400;margin:20px 0 24px;text-shadow:0 6px 44px rgba(0,0,0,.55)}
+h1 em,h2 em{font-style:italic;background:linear-gradient(100deg,var(--gold) 10%,var(--gold-bright) 45%,var(--gold) 80%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s linear infinite}
+.lede{font-size:clamp(19px,1.8vw,24px);line-height:1.62;color:var(--body);max-width:36em}
+.cta-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:38px}
+a.give{display:inline-flex;align-items:center;gap:14px;background:linear-gradient(120deg,var(--gold),var(--gold-bright));color:#171106;font:900 16px Arial,sans-serif;letter-spacing:.1em;padding:16px 18px 16px 32px;text-decoration:none;border-radius:999px;box-shadow:0 14px 38px rgba(201,168,76,.35);transition:transform .25s}
+a.give .disc{width:32px;height:32px;border-radius:50%;background:#171106;color:var(--gold-bright);display:grid;place-items:center;flex:none}
+a.give:hover{transform:translateY(-3px)}
+a.ghost{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;border:1.5px solid var(--gold);color:var(--cream);border-radius:999px;font:800 14px Arial,sans-serif;letter-spacing:.12em;text-decoration:none;background:rgba(4,16,31,.45);backdrop-filter:blur(6px)}
+a.ghost:hover{background:rgba(201,168,76,.18)}
+section{padding:11vh 6vw;position:relative}
+h2{font-size:clamp(36px,4.6vw,64px);font-weight:400;line-height:1.08;margin:16px 0 22px;max-width:16em}
+.body{font-size:19px;line-height:1.78;color:var(--body);max-width:46em}
+.body+p.body{margin-top:20px}
+.pillars{display:grid;grid-template-columns:1.15fr .85fr 1fr;gap:0;margin-top:64px;border-top:1px solid var(--hair)}
+.pillar{padding:36px 34px 8px 0;border-right:1px solid var(--hair)}
+.pillar+.pillar{padding-left:34px}.pillar:last-child{border-right:0}
+.pillar .num{font:900 14px Arial,sans-serif;letter-spacing:.34em;color:var(--gold-bright)}
+.pillar h3{font-size:30px;font-weight:400;margin:16px 0 12px}
+.pillar p{font-size:17px;line-height:1.72;color:var(--body)}
+.covenant{background:radial-gradient(1000px 560px at 12% 0%,rgba(18,58,125,.55),transparent 60%),linear-gradient(160deg,var(--ink2),#06231a 70%,var(--ink))}
+.glass{background:linear-gradient(140deg,rgba(18,58,125,.34),rgba(11,92,63,.22));border:1px solid var(--hair);backdrop-filter:blur(10px);box-shadow:0 30px 70px rgba(0,0,0,.45);padding:44px;margin-top:56px}
+.pull{font-size:clamp(34px,4.6vw,62px);line-height:1.12;font-style:italic;max-width:18em;margin:70px 0 0;color:var(--cream)}
+.pull b{color:var(--gold-bright);font-weight:400}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+html.still .reveal{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+.plates img{filter:saturate(.85) contrast(1.1) brightness(.86) hue-rotate(-10deg)}
+.ledger{margin-top:56px;border-top:2px solid var(--gold)}
+.row{display:grid;grid-template-columns:110px 1fr 1.35fr;gap:4vw;padding:30px 0;border-bottom:1px solid var(--hair);align-items:baseline}
+.row .n{font-size:44px;color:transparent;-webkit-text-stroke:1.2px var(--gold);font-style:italic}
+.row h3{font-size:26px;font-weight:400;line-height:1.25}
+.row p{font-size:17px;line-height:1.72;color:var(--body)}
+.ledger-plate{position:relative;margin:8px 0;overflow:hidden}.ledger-plate img{width:100%;aspect-ratio:21/9;filter:saturate(.82) contrast(1.12) brightness(.8) hue-rotate(-12deg)}.ledger-plate figcaption{position:absolute;left:22px;bottom:16px;font:italic 16px Georgia,serif;color:var(--cream);text-shadow:0 2px 14px rgba(0,0,0,.85)}
+.case{background:radial-gradient(1100px 620px at 85% 10%,var(--plum2),var(--plum) 55%,#240826);overflow:hidden}
+.case::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 90px,rgba(183,227,60,.05) 90px 92px);pointer-events:none}
+.case-grid{position:relative;display:grid;grid-template-columns:.82fr 1.18fr;gap:5vw;align-items:center}
+.case figure img{width:100%;aspect-ratio:3/4;object-position:top center;border:6px solid var(--gold);outline:1px solid var(--lime);outline-offset:12px;box-shadow:0 34px 80px rgba(0,0,0,.6)}
+.case figcaption{margin-top:22px;font:italic 16px Georgia,serif;color:#e7d9ec}
+.case .eyebrow{color:var(--lime)}
+.case a.give{background:linear-gradient(120deg,var(--lime),#d8f77a);box-shadow:0 14px 38px rgba(183,227,60,.3)}
+.case a.give .disc{background:var(--plum);color:var(--lime)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;margin-top:60px}
+.step{border-top:3px solid var(--emerald-bright);padding-top:26px}
+.step .num{font:900 13px Arial,sans-serif;letter-spacing:.32em;color:var(--gold-bright)}
+.step h3{font-size:26px;font-weight:400;margin:14px 0 10px}
+.step p{font-size:17px;line-height:1.72;color:var(--body)}
+.step a{color:var(--gold-bright)}
+.plates{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;margin-top:60px;align-items:start}
+.plates figure{overflow:hidden;position:relative}
+.plates figure:nth-child(2){margin-top:64px}.plates figure:nth-child(3){margin-top:28px}
+.plates img{width:100%;aspect-ratio:4/5;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.plates figure:hover img{transform:scale(1.06)}
+.plates figcaption{position:absolute;left:18px;bottom:14px;font:italic 15px Georgia,serif;color:var(--cream);text-shadow:0 2px 14px rgba(0,0,0,.8)}
+.close{background:linear-gradient(150deg,#06231a,var(--ink) 65%);text-align:left}
+.close .big{font-size:clamp(44px,6.4vw,92px);line-height:1.02;font-weight:400;margin:18px 0 24px}
+footer{padding:38px 6vw 50px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:700 12px Arial,sans-serif;letter-spacing:.18em;color:var(--muted);border-top:1px solid var(--hair)}
 footer a{color:inherit}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.hero .plate{min-height:52svh}.case-grid{grid-template-columns:1fr}.mast .mid{display:none}}
-</style></head><body>
-<div class="mastwrap"><header class="mast">
+@media(max-width:900px){.mast .mid{display:none}.pillars,.steps{grid-template-columns:1fr}.pillar{border-right:0;border-bottom:1px solid var(--hair);padding:28px 0}.pillar+.pillar{padding-left:0}.case-grid{grid-template-columns:1fr}.row{grid-template-columns:64px 1fr}.row p{grid-column:2}.plates{grid-template-columns:1fr}.plates figure{margin-top:0!important}}
+</style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript></head><body>
+<header class="mast">
 <a href="/">E5 ENCLAVE INC.</a>
 <span class="mid"><span class="rings" aria-hidden="true"><i></i><i></i><i></i><i class="echo"></i></span>MEDICAL JUSTICE</span>
-<button class="toggle" id="themeToggle" aria-label="Toggle light and dark theme"><span class="orb"></span>THEME</button>
-</header></div>
+<a href="/contact/">CONTACT</a>
+</header>
 <main>
 <div class="hero">
-<div class="txt">
+<figure class="plate"><img src="env-studio.jpg" alt="A luminous artist studio, color and light in full assembly"></figure>
+<div class="veil"></div>
 <span class="hero-rings" aria-hidden="true"><i></i><i></i><i></i><i class="echo"></i></span>
+<div class="txt">
 <p class="eyebrow rise">E5 Enclave Inc. — A Programme of the House</p>
 <h1 class="rise d1">Medical Justice<br>&amp; <em>Advocacy</em></h1>
-<p class="lede rise d2">When a family meets medical crisis, they meet two battles at once: the illness itself, and the institutions that were built to help and too often fail. E5 Enclave stands in that gap — with advocacy, with emergency assistance, and with a people who show up and stay.</p>
-<div class="cta-row rise d2">
+<p class="lede rise d2">Health is not a privilege for the affluent. It is a fundamental human right — accessible to all, whatever the economic, social, or racial divides that fragment this society. When a family meets medical crisis and institutional failure in the same hour, E5 Enclave stands in that gap: with advocacy, with emergency assistance, and with a people who show up and stay.</p>
+<div class="cta-row rise d3">
 <a class="give" href="#request">REQUEST HELP<span class="disc">→</span></a>
 <a class="ghost" href="#stand">STAND WITH A FAMILY</a>
 </div>
 </div>
-<figure class="plate"><img class="drift" src="env-garden.jpg" alt="A sunlit garden path in full bloom">
-<figcaption>Recovery is a path walked in the open, with witnesses. No family walks it alone.</figcaption></figure>
 </div>
 
-<section id="programme">
-<div class="sec-head">
+<section id="programme" class="reveal">
 <p class="eyebrow">The Programme</p>
 <h2>Care is a right. <em>Advocacy is how it is defended.</em></h2>
-<p class="body">Medical justice is the conviction that a family's dignity does not end at the hospital door — that insurance denials, billing walls, and institutional silence are not verdicts, and that no one should have to fight a system and a sickness in the same hour. E5 Enclave built this programme to carry that conviction into practice.</p>
-<p class="body">We stand with families facing medical crisis and institutional failure: organizing community support, amplifying a family's own voice, connecting them to resources, and holding the record straight in public. The family leads. The house stands beside them, and the community stands behind them both.</p>
-</div>
+<p class="body">In the prophetic fire of justice and the deep well of compassion that define this house, medical justice is not reform at the margins. It is a declaration: no family's dignity ends at the hospital door, no insurance denial is a verdict, and no one fights a system and a sickness in the same hour alone.</p>
+<p class="body">We stand with families facing medical crisis and institutional failure — organizing community support, amplifying a family's own voice, connecting them to resources, and holding the record straight in public. The family leads. The house stands beside them. The community stands behind them both.</p>
 <div class="pillars">
 <div class="pillar"><p class="num">I</p><h3>Patient Advocacy</h3><p>A family in crisis deserves an advocate in the room and a voice that carries beyond it. We help families be heard — by institutions, by insurers, and by the public whose support can change an outcome.</p></div>
 <div class="pillar"><p class="num">II</p><h3>Emergency Assistance</h3><p>Medical crisis arrives with bills attached. We organize emergency support around a family — one trusted page, one clear ask, one community moving together — so help reaches the household, not the paperwork.</p></div>
@@ -138,26 +135,44 @@ footer a{color:inherit}
 </div>
 </section>
 
-<section class="case" id="case">
+<section class="covenant reveal" id="covenant">
+<p class="eyebrow">The Covenant</p>
+<h2>Ten commitments <em>this house keeps.</em></h2>
+<div class="glass reveal"><p class="body">Our policy conviction, stated plainly. It governs how this programme advocates, what it demands of institutions, and what it will never accept as normal.</p><p class="pull">A society is measured not by its wealth, but by <b>its compassion.</b></p></div>
+<div class="ledger">
+<div class="row"><p class="n">01</p><h3>Beyond access alone</h3><p>Coverage is the floor, not the ceiling. Health justice interweaves with the social, economic, and environmental fabric of a community — healing the body, nourishing the soul, and mending the places people live.</p></div>
+<div class="row"><p class="n">02</p><h3>Care as an inalienable right</h3><p>No individual is denied the care they need to live a life of dignity. That is the social contract this house recognizes, and the standard it holds every institution to.</p></div>
+<div class="row"><p class="n">03</p><h3>Autonomy over one's own body</h3><p>Personal choice and bodily autonomy are principles as immutable as the Constitution itself. Reproductive freedom is defended, not negotiated away.</p></div>
+<div class="row"><p class="n">04</p><h3>Every identity, full worth</h3><p>Barriers to care fall for everyone. Healthcare justice encompasses all identities and honors the diversity of human experience — without exception and without apology.</p></div>
+<div class="row"><p class="n">05</p><h3>People over profit margins</h3><p>Medications affordable, research conducted for the public good, care delivered by need and never by wealth. The welfare of the people outranks the margins of corporations.</p></div>
+<figure class="ledger-plate"><img src="env-river.jpg" alt="A wide river at golden hour"><figcaption>The river carries what the people commit to it.</figcaption></figure>
+<div class="row"><p class="n">06</p><h3>Ending medical apartheid</h3><p>Health disparities are not accidents of nature. They are the product of centuries of systemic racism and discrimination — confronted directly, dismantled deliberately.</p></div>
+<div class="row"><p class="n">07</p><h3>Healing over punishment</h3><p>Drug policy rooted in compassion, understanding, and treatment — addressing root causes and ending the cycles of despair and incarceration that punishment perpetuates.</p></div>
+<div class="row"><p class="n">08</p><h3>Justice after the pandemic</h3><p>The disproportionate toll on marginalized communities is acknowledged, understood, and repaired — so that in future crises, justice and equity guide the response from the first day.</p></div>
+<div class="row"><p class="n">09</p><h3>Trust earned in public</h3><p>Public health grounded in science, transparency, and community engagement — protecting the nation's health while respecting the autonomy and concerns of its people.</p></div>
+<div class="row"><p class="n">10</p><h3>A bill of rights for disabled people</h3><p>Systems responsive, accessible, and equitable for everyone, whatever their physical or mental challenges. Barriers named, then removed.</p></div>
+</div>
+</section>
+
+<section class="case reveal" id="case">
 <div class="case-grid">
 <figure><img src="portrait.jpg" alt="DiJuana Green smiling outdoors in a wide-brim hat, glasses and cream blazer">
-<figcaption>DiJuana Green — teacher, artist, and the current case this programme stands behind.</figcaption></figure>
+<figcaption>DiJuana Green — teacher, artist, and the woman this programme stands behind now.</figcaption></figure>
 <div>
-<p class="eyebrow">A Current Case</p>
+<p class="eyebrow">Standing With Her Now</p>
 <h2>Stand with <em>DiJuana Green</em></h2>
 <p class="body">DiJuana Green spent her life in classrooms and studios, teaching other people's children and making art that lifts a room. Now her family is asking her people to stand close on her path to recovery — and E5 Enclave is standing with them, in the open, until she is whole.</p>
-<p class="body">Her page carries her story, her family's ask, and the one place to give. Read it, share it, and let her feel the size of the community behind her.</p>
-<div class="cta-row"><a class="give" href="/stand-with-dijuana/">HER PAGE<span class="disc">→</span></a></div>
+<p class="body">Her page carries her story in full: the family's ask, the one place to give, and every way to carry her name into your own community. Read it, share it, and let her feel the size of the people behind her.</p>
+<div class="cta-row"><a class="give" href="/medical-justice/dijuana/">HER STORY<span class="disc">→</span></a>
+<a class="ghost" href="/stand-with-dijuana/">GIVE ON HER PAGE</a></div>
 </div>
 </div>
 </section>
 
-<section id="request">
-<div class="sec-head">
+<section id="request" class="reveal">
 <p class="eyebrow">For Families</p>
 <h2>How to <em>request help</em></h2>
 <p class="body">If your family is facing a medical crisis and the institutions around you are failing, write to the house. Tell us who you are, what happened, and what standing beside you would look like. Every request is read by a person, and consent governs everything that follows — nothing about your family is ever published without your word.</p>
-</div>
 <div class="steps">
 <div class="step"><p class="num">STEP ONE</p><h3>Write to the house</h3><p>Send your family's story to <a href="mailto:contact@e5enclave.com?subject=Medical%20Justice%20%E2%80%94%20Request%20for%20Help">contact@e5enclave.com</a> with "Medical Justice" in the subject line.</p></div>
 <div class="step"><p class="num">STEP TWO</p><h3>We sit with you</h3><p>We review every request, speak with the family directly, and agree together on what advocacy and assistance will look like.</p></div>
@@ -165,29 +180,22 @@ footer a{color:inherit}
 </div>
 </section>
 
-<section id="stand">
-<div class="sec-head">
+<section id="stand" class="reveal">
 <p class="eyebrow">For the Community</p>
 <h2>How to <em>stand with a family</em></h2>
 <p class="body">Standing with a family is simple and it is everything: give what you can through the family's one trusted page, share their story with your own people, and keep showing up after the first week — when the cameras leave and the path is still long. Churches, schools, salons, and neighborhood boards that want to carry a family's flyer can write to the house and we will equip you.</p>
-</div>
-<div class="plates">
-<figure><img src="env-river.jpg" alt="A wide river at golden hour"></figure>
-<figure><img src="env-studio.jpg" alt="An artist's studio filled with light and color"></figure>
-<figure><img src="env-garden.jpg" alt="A garden in full bloom"></figure>
-</div>
-<div class="cta-row"><a class="give" href="/stand-with-dijuana/">STAND WITH DIJUANA<span class="disc">→</span></a>
+<div class="glass reveal"><p class="pull">Give. Share. <b>Stay past the first week.</b></p></div>
+<div class="cta-row"><a class="give" href="/medical-justice/dijuana/">STAND WITH DIJUANA<span class="disc">→</span></a>
 <a class="ghost" href="mailto:contact@e5enclave.com?subject=Medical%20Justice%20%E2%80%94%20Standing%20With%20a%20Family">EQUIP MY COMMUNITY</a></div>
 </section>
 
-<section class="close">
-<p class="eyebrow" style="color:var(--gold-bright)">The House Stands</p>
-<h2>No family fights <em>alone.</em></h2>
-<p class="body">E5 Enclave Inc. is a 501(c)(3) institution. Medical Justice &amp; Advocacy is its programme for families at the hardest hour — advocacy with a spine, assistance with a record, and a community that carries its own.</p>
+<section class="close reveal">
+<p class="eyebrow">The House Stands</p>
+<p class="big">No family fights <em>alone.</em></p>
+<p class="body">This is more than a set of policies. It is a covenant with the people: healthcare as a common good, a shared responsibility, and a testament to our collective humanity. A society is measured not by its wealth but by its compassion — not by its power, but by its love. E5 Enclave Inc. is a 501(c)(3) institution, and Medical Justice &amp; Advocacy is its programme for families at the hardest hour.</p>
 <div class="cta-row"><a class="give" href="/donate/">SUPPORT THE HOUSE<span class="disc">→</span></a>
-<a class="ghost" href="/" style="color:#f5efe1;border-color:var(--gold)">E5 ENCLAVE HOME</a></div>
+<a class="ghost" href="/">E5 ENCLAVE HOME</a></div>
 </section>
 </main>
 <footer><span>E5 ENCLAVE INC. — MEDICAL JUSTICE &amp; ADVOCACY</span><span><a href="/contact/">CONTACT</a> · <a href="/privacy-policy/">PRIVACY</a> · <a href="/">HOME</a></span></footer>
-<script>document.getElementById('themeToggle').addEventListener('click',function(){var h=document.documentElement,t=h.dataset.theme==='dark'?'light':'dark';h.dataset.theme=t;try{localStorage.setItem('medical-justice-theme',t)}catch(e){}});</script>
-</body></html>
+<script>var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});</script></body></html>
