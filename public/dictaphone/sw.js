@@ -1,4 +1,4 @@
-const C='dictaphone-v2';const ASSETS=['.','index.html','engine.wasm.b64','manifest.webmanifest','icon.svg'];
+const C='dictaphone-v3';const ASSETS=['.','index.html','engine.wasm.b64','manifest.webmanifest','icon.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k))))));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;

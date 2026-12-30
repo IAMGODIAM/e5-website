@@ -13,8 +13,8 @@
 --lime:#b8e62e;--lime-bright:#d9ff57;--cream:#fdf6ff;--ink:#20082e;
 --bg:var(--plum-950);--surface:rgba(43,10,58,.82);--text:var(--cream);--muted:#e9d2fa;
 --accent:var(--lime);--on-accent:#1d2b00;--danger:#ff9db0;--gold:#e8c877}
-html[data-theme="light"]{--bg:#f6ecfc;--surface:rgba(255,255,255,.9);--text:var(--ink);
---muted:#4b1166;--accent:#3f6d00;--on-accent:#fff;--danger:#b00030;--gold:#8a6414}
+html[data-theme="light"]{--bg:#efe0fa;--surface:rgba(255,255,255,.96);--text:var(--ink);
+--muted:#3d0a52;--accent:#2f5c00;--on-accent:#fff;--danger:#b00030;--gold:#7a5200}
 *{box-sizing:border-box}
 body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--text);min-height:100vh;
 background:radial-gradient(1100px 620px at 88% -8%,rgba(184,230,46,.20),transparent 60%),
@@ -29,7 +29,7 @@ border:3px solid var(--accent);background:var(--surface);color:var(--text);paddi
 backdrop-filter:blur(8px);transition:transform .18s ease,box-shadow .18s ease}
 button:hover{box-shadow:0 10px 34px rgba(184,230,46,.22)}
 button:focus-visible,input:focus-visible{outline:6px solid var(--lime-bright);outline-offset:3px}
-button:active{transform:scale(.975)} button:disabled{opacity:.42;cursor:default;box-shadow:none}
+button:active{transform:scale(.975)} button:disabled{opacity:.68;cursor:default;box-shadow:none}
 button.scan{outline:7px solid var(--gold);outline-offset:4px}
 #organism{width:100%;height:280px;display:block;border-radius:36px;border:2px solid rgba(184,230,46,.45);
 background:radial-gradient(600px 260px at 50% 60%,rgba(75,17,102,.85),rgba(23,4,31,.96));
@@ -53,9 +53,9 @@ border:3px solid var(--plum-500);background:var(--surface);color:var(--text)}
 .note{background:var(--surface);border:2px solid var(--plum-500);border-left:14px solid var(--accent);
 border-radius:26px;padding:22px;margin-top:18px}
 .note h2{margin:0 0 6px;font-size:28px}.note p{font-size:21px;line-height:1.55;white-space:pre-wrap}
-.note .meta{color:var(--muted);font-size:17px}.note .summary{color:var(--muted);font-style:italic}
+.note .meta{color:var(--muted);font-size:19px}.note .summary{color:var(--muted);font-style:italic}
 .tag{display:inline-block;border:2px solid var(--accent);color:var(--accent);border-radius:999px;
-padding:3px 14px;margin:4px 6px 0 0;font-size:17px}
+padding:3px 14px;margin:4px 6px 0 0;font-size:19px}
 .reminder{border:2px dashed var(--gold);border-radius:18px;padding:14px 18px;margin-top:12px;font-size:20px}
 audio{width:100%;height:68px;margin-top:10px}.danger{border-color:var(--danger);color:var(--danger)}
 .privacy{color:var(--muted);font-size:18px;text-align:center;margin-top:36px;line-height:1.55}
@@ -65,6 +65,48 @@ padding:36px clamp(20px,7vw,90px);display:none}
 #reader h2{font-size:clamp(34px,6vw,54px)}
 #reader p{font-size:clamp(30px,5.4vw,44px);line-height:1.65}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* 2055 rebuild: bespoke geometry, depth, jewel record */
+body{background:
+ radial-gradient(900px 520px at 92% -6%,rgba(217,255,87,.28),transparent 58%),
+ radial-gradient(760px 640px at -14% 30%,rgba(138,53,184,.55),transparent 60%),
+ radial-gradient(1000px 700px at 70% 118%,rgba(75,17,102,.8),transparent 62%),var(--bg)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
+ background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(232,200,119,.05) 46px 47px)}
+header{border-bottom:3px solid var(--gold);margin:0 clamp(14px,4vw,54px);padding:26px 4px 20px}
+h1{font-size:clamp(38px,7vw,68px);letter-spacing:.2px}
+h1 .lime{text-shadow:0 0 34px rgba(184,230,46,.45)}
+main{max-width:1080px;padding:26px clamp(16px,4vw,44px) 70px}
+#organism{height:320px;border-radius:12px 90px 12px 90px;border:3px solid var(--gold);
+ box-shadow:inset 0 0 110px rgba(138,53,184,.65),0 30px 70px rgba(0,0,0,.5),0 0 0 8px rgba(184,230,46,.08)}
+#stateBanner{font-size:clamp(28px,5vw,40px);margin-top:26px}
+#timer{font-size:clamp(72px,12vw,104px);color:var(--accent);text-shadow:0 6px 40px rgba(184,230,46,.35)}
+#recordBtn{min-height:190px;border-radius:110px 26px 110px 26px;font-size:clamp(38px,8vw,58px);
+ background:radial-gradient(420px 200px at 28% 18%,rgba(217,255,87,.35),transparent 60%),linear-gradient(155deg,var(--plum-500),var(--plum-700) 58%,#32094a);
+ border:5px solid var(--lime);box-shadow:0 26px 64px rgba(0,0,0,.55),inset 0 2px 0 rgba(255,255,255,.35)}
+#recordBtn.recording{background:radial-gradient(420px 200px at 28% 18%,rgba(255,255,255,.28),transparent 60%),linear-gradient(155deg,#7a0f4d,#3d0626)}
+.row button{border-radius:26px 10px 26px 10px}
+#live{border-radius:10px 54px 10px 54px;border:3px solid var(--gold);font-size:27px;
+ box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.note{border-radius:12px 64px 12px 64px;border-left:18px solid var(--accent);
+ box-shadow:0 20px 48px rgba(0,0,0,.38)}
+.note:nth-child(even){margin-left:clamp(0px,5vw,64px);border-left-color:var(--gold)}
+.note:nth-child(odd){margin-right:clamp(0px,5vw,64px)}
+input[type=search]{border-radius:54px 14px 54px 14px;border:3px solid var(--gold)}
+label{font-size:26px;font-weight:600}
+.privacy{border-top:2px solid var(--gold);padding-top:22px}
+.panel{background:var(--surface);border:3px solid var(--gold);border-radius:14px 70px 14px 70px;
+ padding:26px;margin-top:26px;box-shadow:0 22px 52px rgba(0,0,0,.4)}
+.panel h2{font-size:clamp(28px,5vw,40px);margin:0 0 8px}.panel p{font-size:22px;line-height:1.6}
+.chapter{border-left:10px solid var(--lime);padding:8px 16px;margin:12px 0;font-size:21px}
+#relay{position:fixed;inset:0;background:var(--bg);z-index:60;overflow:auto;display:none;
+ padding:34px clamp(18px,6vw,80px)}#relay.open{display:block}
+#relay h2{font-size:clamp(32px,6vw,50px)}#relay h3{color:var(--accent);font-size:28px;margin:26px 0 6px}
+#relay p,#relay li{font-size:25px;line-height:1.6}
+#relay select{font-size:24px;font-family:inherit;padding:16px;border-radius:16px;width:100%;
+ background:var(--surface);color:var(--text);border:3px solid var(--gold)}
+.saved-dot{color:var(--accent);font-weight:bold}
+html[data-theme="light"] button:focus-visible,html[data-theme="light"] input:focus-visible{outline-color:#4b1166}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -73,6 +115,7 @@ padding:36px clamp(20px,7vw,90px);display:none}
  <div><h1>DiJuana's <span class="lime">Dictaphone</span></h1>
  <p class="sub">Your voice. Your words. Recordings kept on your device.</p></div>
  <div class="row" style="margin:0">
+  <button id="liveBtn" aria-label="Turn live transcript words on or off. Off means recording only, no speech service." aria-pressed="false">Live words OFF</button>
   <button id="voiceBtn" aria-label="Turn hands-free voice commands on or off" aria-pressed="false">Voice commands</button>
   <button id="themeBtn" aria-label="Switch between light and dark">Light / Dark</button>
  </div>
@@ -86,13 +129,31 @@ padding:36px clamp(20px,7vw,90px);display:none}
  <button id="recordBtn" aria-label="Start recording">● Record</button>
  <div class="row">
   <button id="pauseBtn" aria-label="Pause or resume recording" disabled>Pause</button>
-  <button id="stopBtn" aria-label="Stop and save recording" disabled>■ Stop &amp; Save</button>
+  <button id="stopBtn" aria-label="Stop and save recording" disabled hidden>■ Stop &amp; Save</button>
  </div>
- <div id="live" aria-label="Live transcript"><span id="finalText"></span><span class="interim" id="interimText"></span></div>
+ <div id="live" aria-label="Live transcript"><span id="liveHint">Words appear here if you turn Live words on. Recording works either way.</span><span id="finalText"></span><span class="interim" id="interimText"></span></div>
  <div class="row">
   <button id="scanBtn" aria-label="Switch scanning: highlight moves, press Enter or tap anywhere to choose" aria-pressed="false">Switch scan</button>
   <button id="installBtn" aria-label="Install this dictaphone on your device" hidden>Install app</button>
  </div>
+ <section class="panel" aria-label="Voice secretary briefing">
+  <h2>Your secretary</h2><p id="briefing" aria-live="polite">Gathering your notes…</p>
+  <div class="row"><button id="briefBtn" aria-label="Hear your briefing read aloud">Hear briefing</button></div>
+ </section>
+ <section class="panel" aria-label="Long-form story session">
+  <h2>Tell it all — long-form</h2>
+  <p>Your story, your struggles, problems with staff or medical folks — take as long as you need,
+  across sittings and days. Every piece <span class="saved-dot">autosaves on this device</span> as you speak.
+  Pause any time. Say “new chapter” or tap Chapter to mark a part. Nothing is sent anywhere —
+  when you finish, you review a relay packet and approve it before anyone sees a word. <strong>For a written transcript and relay packet, turn Live words ON</strong> (browser speech service, disclosed below); with Live words OFF you keep audio and chapters only.</p>
+  <p id="sessionStatus" aria-live="polite"></p>
+  <div id="chapters"></div>
+  <div class="row">
+   <button id="longBtn" aria-label="Start or resume a long-form session">▶ Start long-form</button>
+   <button id="chapterBtn" aria-label="Mark a new chapter" disabled>Chapter ◆</button>
+   <button id="finishBtn" aria-label="Finish long-form session and review relay packet" disabled>Finish &amp; review relay</button>
+  </div>
+ </section>
  <label for="search">Find a note</label>
  <input type="search" id="search" placeholder="Type a word you remember…" autocomplete="off">
  <div id="list" aria-label="Saved notes"></div>
@@ -103,14 +164,28 @@ padding:36px clamp(20px,7vw,90px);display:none}
  <button id="readerSpeak" aria-label="Read this note aloud">Read aloud</button>
  <h2 id="readerTitle"></h2><p id="readerText"></p>
 </div>
+<div id="relay" role="dialog" aria-modal="true" aria-label="Relay packet review. Nothing sends until you approve.">
+ <h2>Relay packet — your review</h2>
+ <p>Read it, or hear it read back. Edit anything. <strong>Nothing sends until you tap Approve &amp; relay.</strong></p>
+ <label for="recipient">Send to</label>
+ <select id="recipient" aria-label="Choose who receives this relay">
+  <option value="Chairman">My cousin, the Chairman</option>
+  <option value="Family">Family</option>
+  <option value="Keep private" selected>Keep private — send to no one</option>
+ </select>
+ <div id="relayBody"></div><label for="relayEdit">The full packet, exactly as it will relay — edit any word</label><textarea id="relayEdit" rows="16" style="width:100%;font-size:22px;font-family:inherit;line-height:1.55;padding:18px;border-radius:18px;background:var(--surface);color:var(--text);border:3px solid var(--gold)" aria-label="Editable full relay packet including full transcript"></textarea>
+ <label style="font-size:22px"><input type="checkbox" id="relayAudio" style="width:34px;height:34px"> Include my audio recordings (unedited — edits above change words only)</label><div class="row">
+  <button id="relaySpeak" aria-label="Hear the whole packet read back">Read back to me</button>
+  <button id="relayApprove" aria-label="Approve and relay this packet to the chosen recipient">Approve &amp; relay</button>
+  <button id="relayClose" aria-label="Close without sending">Not now — send nothing</button>
+ </div>
+</div>
 <script>
 'use strict';
 /* Rust/WASM engine; JS mirror is fallback parity only. */
 let W=null; const enc=new TextEncoder(),dec=new TextDecoder();
-async function loadEngine(){try{const r=await fetch('engine.wasm.b64');const b=atob((await r.text()).trim());
- const bytes=new Uint8Array(b.length);for(let i=0;i<b.length;i++)bytes[i]=b.charCodeAt(i);
- const{instance}=await WebAssembly.instantiate(bytes,{});W=instance.exports;}catch(e){W=null;}}
-function wStr(fn,input){if(!W)return null;let b=enc.encode(input);if(b.length>60000)b=b.slice(0,60000);
+async function loadEngine(){try{const r=await fetch('engine.wasm.b64');const b=atob((await r.text()).trim());const bytes=new Uint8Array(b.length);for(let i=0;i<b.length;i++)bytes[i]=b.charCodeAt(i);const{instance}=await WebAssembly.instantiate(bytes,{});W=instance.exports;}catch(e){W=null;}}
+function wStr(fn,input){if(!W)return null;let b=enc.encode(input);if(b.length>900000)b=b.slice(0,900000);
  new Uint8Array(W.memory.buffer).set(b,W.in_ptr());const n=W[fn](b.length);
  return dec.decode(new Uint8Array(W.memory.buffer,W.out_ptr(),n));}
 function wNum(fn,...a){if(!W)return null;const n=W[fn](...a);
@@ -119,29 +194,45 @@ const Engine={
  transition:(s,a)=>W?W.eng_transition(s,a):({'0,0':1,'1,1':2,'2,2':1,'1,3':0,'2,3':0}[s+','+a]??s),
  title:(e,o)=>W?wNum('eng_title',BigInt(e),BigInt(o)):'Note — '+new Date(e*1000).toLocaleString([],{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'}),
  duration:ms=>W?wNum('eng_duration',BigInt(ms)):Math.floor(ms/60000)+':'+String(Math.floor(ms/1000)%60).padStart(2,'0'),
- appendFinal:(buf,seg)=>W?wStr('eng_append_final',buf+'\0'+seg):(seg.trim()?(buf?buf.trimEnd()+' '+seg.trim():seg.trim()):buf),
+ appendFinal:(buf,seg)=>W&&buf.length<50000?wStr('eng_append_final',buf+'\0'+seg):(seg.trim()?(buf?buf.trimEnd()+' '+seg.trim():seg.trim()):buf),
  matches:(h,n)=>{if(!W)return !n.trim()||h.toLowerCase().includes(n.trim().toLowerCase());
-   const b=enc.encode(h+'\0'+n);new Uint8Array(W.memory.buffer).set(b,W.in_ptr());return W.eng_matches(b.length)===1;},
+   let b=enc.encode(h.slice(0,40000)+'\0'+n.slice(0,200));if(b.length>60000)b=b.slice(0,60000);new Uint8Array(W.memory.buffer).set(b,W.in_ptr());return W.eng_matches(b.length)===1;},
  exportName:(t,x)=>W?wStr('eng_export_name',t+'\0'+x):t.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'.'+x,
  analyze:(tx,fb)=>{const raw=W?wStr('eng_analyze',tx+'\0'+fb):null;
    if(!raw)return{title:fb,tags:[],summary:'',reminders:[]};
    const L=raw.split('\n');return{title:L[0]||fb,tags:L[1]?L[1].split(',').filter(Boolean):[],
    summary:L[2]||'',reminders:L.slice(3).filter(Boolean).map(r=>{const i=r.indexOf('|');
    return{when:r.slice(0,i),text:r.slice(i+1)};})};},
- command:u=>W?wStr('eng_command',u):'none'
+ command:u=>W?wStr('eng_command',u):'none',
+ relay:tx=>{const raw=W?wStr('eng_relay',tx.slice(0,400000)):null;
+  if(!raw)return{summary:'',timeline:[],people:[],issues:[],asks:[],quotes:[]};
+  const s=raw.split('\x1e').map(x=>x.split('\n').filter(Boolean));
+  return{summary:(s[0]||[]).join(' '),timeline:s[1]||[],people:s[2]||[],
+   issues:s[3]||[],asks:s[4]||[],quotes:s[5]||[]};},
+ chapter:u=>W?(()=>{let b=enc.encode(u);new Uint8Array(W.memory.buffer).set(b,W.in_ptr());
+   return W.eng_chapter(b.length)===1;})():/^(new|next|mark) chapter\.?$|^chapter( marker)?\.?$/i.test(u.trim()),
+ briefing:(n,r,o)=>W?wNum('eng_briefing',n,r,o):
+  'You have '+n+' saved notes. '+r+' reminders waiting.'+(o?' '+o+' long-form session unfinished — resume any time.':'')
 };
 /* IndexedDB local-only */
-const dbP=new Promise((res,rej)=>{const rq=indexedDB.open('dijuana-dictaphone',1);
- rq.onupgradeneeded=()=>rq.result.createObjectStore('notes',{keyPath:'id'});
+const dbP=new Promise((res,rej)=>{const rq=indexedDB.open('dijuana-dictaphone',2);
+ rq.onupgradeneeded=()=>{const d=rq.result;
+  if(!d.objectStoreNames.contains('notes'))d.createObjectStore('notes',{keyPath:'id'});
+  if(!d.objectStoreNames.contains('sessions'))d.createObjectStore('sessions',{keyPath:'id'});
+  if(!d.objectStoreNames.contains('segments'))d.createObjectStore('segments',{keyPath:'id'});};
  rq.onsuccess=()=>res(rq.result);rq.onerror=()=>rej(rq.error);});
-async function db(mode,fn){const d=await dbP;return new Promise((res,rej)=>{
- const rq=fn(d.transaction('notes',mode).objectStore('notes'));
+async function db(mode,fn,store='notes'){const d=await dbP;return new Promise((res,rej)=>{
+ const rq=fn(d.transaction(store,mode).objectStore(store));
  rq.onsuccess=()=>res(rq.result);rq.onerror=()=>rej(rq.error);});}
 const saveNote=n=>db('readwrite',s=>s.put(n)),allNotes=()=>db('readonly',s=>s.getAll()),
 deleteNote=id=>db('readwrite',s=>s.delete(id));
+const saveSession=s=>db('readwrite',x=>x.put(s),'sessions'),
+allSessions=()=>db('readonly',x=>x.getAll(),'sessions'),
+saveSegment=s=>db('readwrite',x=>x.put(s),'segments'),
+allSegments=()=>db('readonly',x=>x.getAll(),'segments');
 const $=id=>document.getElementById(id);
 const buzz=p=>{try{navigator.vibrate&&navigator.vibrate(p);}catch(e){}};
-let saving=false,state=0,media=null,recorder=null,chunks=[],startedAt=0,elapsedBefore=0,tick=null,finalText='',recog=null;
+let saving=false,liveWords=false,state=0,media=null,recorder=null,chunks=[],startedAt=0,elapsedBefore=0,tick=null,finalText='',recog=null;
 let analyser=null,audioCtx=null,level=0,lastNote=null;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -169,35 +260,40 @@ drawOrganism();
 function setStateBanner(t){$('stateBanner').textContent=t;}
 function setStatus(t){$('status').textContent=t;}
 function fmtTimer(){$('timer').textContent=Engine.duration(elapsedBefore+(state===1?Date.now()-startedAt:0));}
-function ui(){$('recordBtn').textContent=state===0?'● Record':state===2?'● Paused':'● Recording…';
+function ui(){$('recordBtn').textContent=state===0?'● Record':state===2?'▶ Resume':'■ Stop & Save';$('recordBtn').setAttribute('aria-label',state===0?'Start recording':state===2?'Resume recording':'Stop and save recording');
  $('recordBtn').classList.toggle('recording',state===1);
- $('recordBtn').disabled=state!==0;$('pauseBtn').disabled=state===0;
- $('pauseBtn').textContent=state===2?'Resume':'Pause';$('stopBtn').disabled=state===0;
+ $('recordBtn').disabled=false;$('pauseBtn').disabled=state===0;
+ $('pauseBtn').textContent=state===2?'■ Stop & Save':'Pause';$('pauseBtn').setAttribute('aria-label',state===2?'Stop and save recording':'Pause recording');$('stopBtn').disabled=state===0;
  setStateBanner(state===0?'Ready when you are':state===2?'Paused — take your time':'Listening…');
  if(reduced)drawOrganism();}
 async function start(){if(state!==0||saving)return;saving=true;$('recordBtn').disabled=true;
  try{media=await navigator.mediaDevices.getUserMedia({audio:true});}
  catch(e){saving=false;ui();setStatus('Microphone permission is needed to record.');return;}
- chunks=[];finalText='';$('finalText').textContent='';$('interimText').textContent='';
+ chunks=[];finalText=longSession?(longSession.transcript||''):'';
+ $('finalText').textContent=finalText;$('interimText').textContent='';
  try{audioCtx=new(window.AudioContext||window.webkitAudioContext)();
   analyser=audioCtx.createAnalyser();analyser.fftSize=256;
   audioCtx.createMediaStreamSource(media).connect(analyser);}catch(e){analyser=null;}
  recorder=new MediaRecorder(media);
- recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
+ recorder.ondataavailable=e=>{if(e.data.size){chunks.push(e.data);
+  if(longSession){segSeq++;saveSegment({id:longSession.id+'-'+segSeq,session:longSession.id,
+   seq:segSeq,at:Date.now(),sitting:window._sitting||0,audio:e.data}).then(()=>autosaveSession()).catch(()=>{});}}};
  recorder.onstop=onStopped;recorder.start(500);
- state=Engine.transition(state,0);startedAt=Date.now();elapsedBefore=0;
- tick=setInterval(fmtTimer,250);saving=false;startSpeech();ui();buzz(60);
+ state=Engine.transition(state,0);startedAt=Date.now();elapsedBefore=longSession?(longSession.durationMs||0):0;window._sitting=Date.now();
+ tick=setInterval(fmtTimer,250);saving=false;if(cmdRecog&&liveWords){cmdRecog.onend=null;try{cmdRecog.stop();}catch(e){}}if(liveWords)startSpeech();ui();buzz(60);
  setStatus('Recording. Speak freely — Pause any time, or say “stop” with voice commands on.');}
 function pauseResume(){
  if(state===1){recorder.pause();elapsedBefore+=Date.now()-startedAt;state=Engine.transition(state,1);
   stopSpeech();buzz(40);setStatus('Paused. Resume when ready.');}
  else if(state===2){recorder.resume();startedAt=Date.now();state=Engine.transition(state,2);
-  startSpeech();buzz(40);setStatus('Recording again.');}
+  if(liveWords)startSpeech();buzz(40);setStatus('Recording again.');}
  ui();fmtTimer();}
 function stop(){if(state===0)return;if(state===1)elapsedBefore+=Date.now()-startedAt;
  state=Engine.transition(state,3);stopSpeech();recorder.stop();
- media.getTracks().forEach(t=>t.stop());clearInterval(tick);analyser=null;ui();buzz([60,60,120]);}
-async function onStopped(){saving=true;setStatus('Saving your note…');try{
+ media.getTracks().forEach(t=>t.stop());clearInterval(tick);analyser=null;ui();buzz([60,60,120]);if(cmdOn)setVoice(true);}
+async function onStopped(){if(longSession){await autosaveSession();
+ setStatus('Paused and autosaved. Resume any time — today or another day.');ui();return;}
+ saving=true;setStatus('Saving your note…');try{
  const blob=new Blob(chunks,{type:recorder.mimeType||'audio/webm'});
  const now=Math.floor(Date.now()/1000);
  const fallback=Engine.title(now,-new Date().getTimezoneOffset());
@@ -213,17 +309,20 @@ function startSpeech(){if(!SR){$('interimText').textContent='(Live transcript un
  recog.onresult=e=>{let interim='';
   for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript;
    if(e.results[i].isFinal){const c=cmdOn?Engine.command(t):'none';
-     if(c==='stop'||c==='pause'){runCommand(c);}else finalText=Engine.appendFinal(finalText,t);}else interim+=t;}
+     if(longSession&&Engine.chapter(t)){markChapter();}
+     else if(c==='stop'||c==='pause'){runCommand(c);}
+     else{finalText=Engine.appendFinal(finalText,t);if(longSession)autosaveSession();}}else interim+=t;}
   $('finalText').textContent=finalText;$('interimText').textContent=interim?' '+interim:'';};
- recog.onend=()=>{if(state===1){try{recog.start();}catch(e){}}};
+ recog.onerror=e=>{if(e.error==='not-allowed'||e.error==='network')setStatus('Live words unavailable ('+e.error+') — recording still saves.');};
+ recog.onend=()=>{if(state===1&&liveWords){try{recog.start();}catch(e){}}};
  try{recog.start();}catch(e){}}
 function stopSpeech(){if(recog){recog.onend=null;try{recog.stop();}catch(e){}recog=null;}}
 /* Hands-free voice commands (separate recognizer, only when she turns it on) */
 let cmdRecog=null,cmdOn=false;
-function setVoice(on){cmdOn=on;$('voiceBtn').setAttribute('aria-pressed',String(on));
+function setVoice(on){cmdOn=on;if(typeof savePrefs==='function')savePrefs();$('voiceBtn').setAttribute('aria-pressed',String(on));
  $('voiceBtn').textContent=on?'Voice commands ON':'Voice commands';
  if(on&&SR){cmdRecog=new SR();cmdRecog.continuous=true;cmdRecog.lang='en-US';
-  cmdRecog.onresult=e=>{if(state===1)return;const u=e.results[e.results.length-1][0].transcript;runCommand(Engine.command(u));};
+  cmdRecog.onresult=e=>{const u=e.results[e.results.length-1][0].transcript;const c=Engine.command(u);if(state===1&&c!=='stop'&&c!=='pause')return;runCommand(c);};
   cmdRecog.onend=()=>{if(cmdOn){try{cmdRecog.start();}catch(e){}}};
   try{cmdRecog.start();}catch(e){}
   setStatus('Voice commands on. Say: record · pause · stop · play · read · share · search doctor.');}
@@ -235,7 +334,7 @@ function runCommand(c){if(!c||c==='none')return;buzz(35);
  else if(c==='resume'&&state===2)pauseResume();
  else if(c==='play'){const a=document.querySelector('.note audio');if(a)a.play();}
  else if(c==='read'&&lastNote)openReader(lastNote);
- else if(c==='share'&&lastNote)shareNote(lastNote);
+ else if(c==='share'&&lastNote)openRelay(lastNote);
  else if(c.startsWith('search:')){$('search').value=c.slice(7);render();
   setStatus('Showing notes matching “'+c.slice(7)+'”.');}}
 function download(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);
@@ -259,7 +358,7 @@ function openReader(n){lastNote=n;$('readerTitle').textContent=n.title;
 async function render(){const q=$('search').value;
  const notes=(await allNotes()).sort((a,b)=>b.created-a.created)
   .filter(n=>Engine.matches(n.title+' '+(n.tags||[]).join(' ')+' '+n.transcript,q));
- const list=$('list');list.innerHTML='';
+ const list=$('list');list.querySelectorAll('audio').forEach(a=>URL.revokeObjectURL(a.src));list.innerHTML='';
  if(!notes.length){list.innerHTML='<p class="privacy">No notes yet. Your first recording will appear here.</p>';return;}
  for(const n of notes){const el=document.createElement('article');el.className='note';
   const ext=(n.mime||'').includes('mp4')?'m4a':'webm';
@@ -278,52 +377,59 @@ async function render(){const q=$('search').value;
    el.querySelector('.rems').appendChild(d);}
   const audio=document.createElement('audio');audio.controls=true;
   audio.src=URL.createObjectURL(n.audio);audio.setAttribute('aria-label','Play '+n.title);
-  el.appendChild(audio);
+  el.appendChild(audio);(n.segments||[]).slice(1).forEach((sg,i)=>{const a2=document.createElement('audio');a2.controls=true;a2.src=URL.createObjectURL(sg);a2.setAttribute('aria-label','Play sitting '+(i+2)+' of '+n.title);el.appendChild(a2);});
   const row=document.createElement('div');row.className='row';
   const mk=(label,fn,cls)=>{const b=document.createElement('button');b.textContent=label;
    b.setAttribute('aria-label',label+' — '+n.title);if(cls)b.className=cls;b.onclick=fn;return b;};
   row.append(
-   mk('Share',()=>shareNote(n)),
+   mk('Share',()=>shareNote(n)),mk('Relay packet',()=>openRelay(n)),
    mk('Read big',()=>openReader(n)),
-   mk('Export audio',()=>download(n.audio,Engine.exportName(n.title,ext))),
+   mk('Export audio',()=>{(n.segments&&n.segments.length?n.segments:[n.audio]).forEach((sg,i)=>setTimeout(()=>download(sg,Engine.exportName(n.title+' sitting '+(i+1),ext)),i*400));}),
    mk('Export text',()=>download(new Blob([n.title+'\n\n'+n.transcript],{type:'text/plain'}),Engine.exportName(n.title,'txt'))),
    mk('Edit words',async()=>{const t=prompt('Edit the words of this note:',n.transcript||'');
      if(t!==null){n.transcript=t;const a=Engine.analyze(t,n.fallbackTitle||n.title);
      n.title=a.title;n.tags=a.tags;n.summary=a.summary;n.reminders=a.reminders;await saveNote(n);render();
      setStatus('Words updated: '+n.title);}}),
    mk('Delete',async()=>{const keep={...n};await deleteNote(n.id);render();
-     setStatus('Deleted '+n.title+'. Tap Undo within 15 seconds to bring it back.');
+     setStatus('Deleted '+n.title+'. Tap Undo within 60 seconds to bring it back.');
      const u=document.createElement('button');u.textContent='Undo delete';u.id='undoBtn';
      u.setAttribute('aria-label','Undo delete of '+n.title);
      u.onclick=async()=>{await saveNote(keep);u.remove();render();setStatus('Restored '+n.title);};
-     $('status').after(u);setTimeout(()=>u.remove(),15000);},'danger'));
+     $('status').after(u);setTimeout(()=>u.remove(),60000);u.focus();},'danger'));
   el.appendChild(row);list.appendChild(el);}}
-$('recordBtn').onclick=start;$('pauseBtn').onclick=pauseResume;$('stopBtn').onclick=stop;
+$('recordBtn').onclick=()=>{state===0?start():state===2?pauseResume():stop();};$('pauseBtn').onclick=()=>{state===2?stop():pauseResume();};$('stopBtn').onclick=stop;
 $('search').addEventListener('input',render);
-$('voiceBtn').onclick=()=>setVoice(!cmdOn);
+$('voiceBtn').onclick=()=>{if(state===1&&!cmdOn){setStatus('Voice commands start after this recording stops.');cmdOn=true;$('voiceBtn').textContent='Voice commands ON';$('voiceBtn').setAttribute('aria-pressed','true');return;}setVoice(!cmdOn);};
+$('liveBtn').onclick=()=>{liveWords=!liveWords;$('liveBtn').textContent=liveWords?'Live words ON':'Live words OFF';
+ $('liveBtn').setAttribute('aria-pressed',String(liveWords));
+ if(!liveWords)stopSpeech();else if(state===1)startSpeech();
+ savePrefs();setStatus(liveWords?'Live words on — browser speech service transcribes as you speak.':'Live words off — recording only, no speech service.');};
 $('themeBtn').onclick=()=>{const h=document.documentElement;
- h.dataset.theme=h.dataset.theme==='dark'?'light':'dark';if(reduced)drawOrganism();};
+ h.dataset.theme=h.dataset.theme==='dark'?'light':'dark';savePrefs();if(reduced)drawOrganism();};
 $('readerClose').onclick=()=>{$('reader').classList.remove('open');speechSynthesis.cancel();};
 $('readerSpeak').onclick=()=>{speechSynthesis.cancel();
  speechSynthesis.speak(new SpeechSynthesisUtterance($('readerText').textContent));};
 document.addEventListener('keydown',e=>{
- if(e.target.matches('input,textarea'))return;
+ if(e.key==='Escape'){$('reader').classList.remove('open');$('relay').classList.remove('open');speechSynthesis.cancel();return;}
+ if(e.key==='Tab'&&$('relay').classList.contains('open')){const f=[$('recipient'),$('relayEdit'),$('relaySpeak'),$('relayApprove'),$('relayClose')];const i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus();return;}
+ if(e.target.matches('input,textarea,select')||e.ctrlKey||e.metaKey||e.altKey)return;
  if(e.key==='r'||e.key==='R'){state===0?start():stop();}
- if(e.key===' '&&state!==0){e.preventDefault();pauseResume();}
- if(e.key==='Escape'){$('reader').classList.remove('open');speechSynthesis.cancel();}
+ if(e.key===' '&&state!==0&&!e.target.closest('button,input,audio')){e.preventDefault();pauseResume();}
+ if(e.key==='Escape'){$('reader').classList.remove('open');$('relay').classList.remove('open');speechSynthesis.cancel();}
+ if(e.key==='Tab'&&$('relay').classList.contains('open')){const f=[$('recipient'),$('relayEdit'),$('relaySpeak'),$('relayApprove'),$('relayClose')];const i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus();}
  if(e.key==='Tab'&&$('reader').classList.contains('open')){const f=[$('readerClose'),$('readerSpeak')];
   const i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus();}});
 /* Switch scanning: highlight cycles, Enter/Space/tap chooses */
 let scanTimer=null,scanIdx=0;
 $('scanBtn').onclick=()=>{const on=!scanTimer;
  $('scanBtn').setAttribute('aria-pressed',String(on));
- if(on){const items=()=>[...document.querySelectorAll('main button:not(:disabled),header button')];
+ if(on){const items=()=>$('relay').classList.contains('open')?[$('recipient'),$('relaySpeak'),$('relayApprove'),$('relayClose')]:[...document.querySelectorAll('main button:not(:disabled):not([hidden]),header button:not([hidden])')];
   scanTimer=setInterval(()=>{const it=items();it.forEach(b=>b.classList.remove('scan'));
    if(it.length){scanIdx%=it.length;const b=it[scanIdx];b.classList.add('scan');setStatus('Highlighted: '+(b.getAttribute('aria-label')||b.textContent));scanIdx++;}},2400);
   setStatus('Switch scan on. Press Enter to choose the highlighted button.');}
  else{clearInterval(scanTimer);scanTimer=null;
   document.querySelectorAll('.scan').forEach(b=>b.classList.remove('scan'));}};
-document.addEventListener('pointerdown',e=>{if(scanTimer&&!e.target.closest('#scanBtn')){const b=document.querySelector('button.scan');if(b)b.click();}});
+document.addEventListener('pointerdown',e=>{if(scanTimer&&!e.target.closest('button,input,audio,a,#reader,#relay,select,textarea')){const b=document.querySelector('button.scan');if(b)b.click();}});
 document.addEventListener('keydown',e=>{if(scanTimer&&(e.key==='Enter')){
  const b=document.querySelector('button.scan');if(b){e.preventDefault();b.click();}}});
 /* PWA offline + install */
@@ -332,7 +438,112 @@ let installPrompt=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;$('installBtn').hidden=false;});
 $('installBtn').onclick=async()=>{if(installPrompt){installPrompt.prompt();await installPrompt.userChoice;
  installPrompt=null;$('installBtn').hidden=true;}};
-loadEngine().then(async()=>{ui();await render();const all=(await allNotes()).sort((a,b)=>b.created-a.created);
+try{const pr=JSON.parse(localStorage.getItem('dictaphone-prefs')||'{}');if(pr.theme)document.documentElement.dataset.theme=pr.theme;if(pr.live){liveWords=true;$('liveBtn').textContent='Live words ON';$('liveBtn').setAttribute('aria-pressed','true');}/* voice commands never auto-restart: fresh tap each visit */}catch(e){}
+const savePrefs=()=>{try{localStorage.setItem('dictaphone-prefs',JSON.stringify({theme:document.documentElement.dataset.theme,live:liveWords,voice:cmdOn}));}catch(e){}};
+/* Long-form sessions: chunked autosave, resume across days, chapters, relay */
+let longSession=null,segSeq=0,relayNote=null;
+async function autosaveSession(){if(!longSession)return;
+ if(finalText.length>=(longSession.transcript||'').length)longSession.transcript=finalText;longSession.updated=Date.now();
+ longSession.durationMs=elapsedBefore+(state===1?Date.now()-startedAt:0);
+ try{await saveSession({...longSession});
+  $('sessionStatus').innerHTML='<span class="saved-dot">● Autosaved</span> '+
+   new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})+
+   ' · '+longSession.chapters.length+' chapter(s) · resume any day, nothing lost.';
+ }catch(e){$('sessionStatus').textContent='Autosave could not write — storage may be full.';}
+ renderChapters();}
+function renderChapters(){$('chapters').innerHTML='';
+ if(!longSession)return;
+ longSession.chapters.forEach((c,i)=>{const d=document.createElement('div');d.className='chapter';
+  d.textContent='Chapter '+(i+1)+' — '+c.label; $('chapters').appendChild(d);});}
+function markChapter(){if(!longSession)return;
+ longSession.chapters.push({at:Date.now(),label:new Date().toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})});
+ finalText=Engine.appendFinal(finalText,'\n◆ Chapter '+(longSession.chapters.length)+'\n');
+ $('finalText').textContent=finalText;buzz([50,50]);autosaveSession();
+ setStatus('Chapter '+longSession.chapters.length+' marked. Keep going.');}
+async function startLong(resume){try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist();}catch(e){}
+ if(longSession){setStatus('Your long-form session is already open — tap Record to continue it.');return;}
+ if(state!==0){setStatus('Finish the current recording first.');return;}
+ if(resume){longSession=resume;finalText=resume.transcript||'';$('finalText').textContent=finalText;segSeq=(await allSegments()).filter(s=>s.session===resume.id).length;}
+ else{longSession={id:'lf-'+Date.now(),started:Date.now(),updated:Date.now(),chapters:[{at:Date.now(),label:'Beginning'}],transcript:'',durationMs:0,state:'open'};segSeq=0;}
+ await saveSession({...longSession});
+ $('chapterBtn').disabled=false;$('finishBtn').disabled=false;
+ $('longBtn').textContent='▶ Long-form open — tap Record';
+ renderChapters();autosaveSession();
+ setStatus(resume?'Welcome back. Your session is right where you left it. Tap Record to continue.':
+  'Long-form open. Tap Record and tell it all — pause or close any time, it autosaves.');
+ document.getElementById('recordBtn').scrollIntoView({behavior:reduced?'auto':'smooth'});}
+$('longBtn').onclick=async()=>{
+ const open=(await allSessions()).filter(s=>s.state==='open').sort((a,b)=>b.updated-a.updated)[0];
+ startLong(longSession?null:open||null);};
+$('chapterBtn').onclick=markChapter;
+$('finishBtn').onclick=async()=>{
+ if(state!==0)stop();
+ await new Promise(r=>setTimeout(r,1600));
+ const segs=(await allSegments()).filter(s=>longSession&&s.session===longSession.id).sort((a,b)=>a.seq-b.seq);
+ const sittings={};segs.forEach(s=>{(sittings[s.sitting||0]=sittings[s.sitting||0]||[]).push(s.audio);});const sittingBlobs=Object.values(sittings).map(a=>new Blob(a,{type:a[0].type||'audio/webm'}));const blob=sittingBlobs[0]||new Blob([],{type:'audio/webm'});
+ const tx=(longSession?longSession.transcript:'')||finalText;
+ const now=Math.floor(Date.now()/1000);
+ const fallback=Engine.title(now,-new Date().getTimezoneOffset());
+ const a=Engine.analyze(tx,fallback);
+ relayNote={id:String(Date.now()),title:'Long-form — '+a.title,fallbackTitle:fallback,tags:a.tags,
+  summary:a.summary,reminders:a.reminders,created:now,
+  durationMs:longSession?longSession.durationMs:elapsedBefore,transcript:tx,audio:blob,mime:blob.type,
+  chapters:longSession?longSession.chapters:[],segments:sittingBlobs};
+ await saveNote(relayNote);lastNote=relayNote;for(const s of segs)await db('readwrite',x=>x.delete(s.id),'segments');
+ if(longSession){longSession.state='finished';await saveSession({...longSession});}
+ longSession=null;$('chapterBtn').disabled=true;$('finishBtn').disabled=true;
+ $('longBtn').textContent='▶ Start long-form';render();openRelay(relayNote);};
+function relayText(n,recipient){const r=Engine.relay(n.transcript||'');
+ const list=a=>a.length?a.map(x=>'• '+x).join('\n'):'• (none named)';
+ return 'For: '+recipient+'\nFrom DiJuana — in her words, reviewed and approved by her.\n\n'+
+ 'SUMMARY\n'+(r.summary||n.summary||'')+'\n\nTIMELINE\n'+list(r.timeline)+
+ '\n\nPEOPLE NAMED\n'+list(r.people)+'\n\nISSUES SHE RAISED\n'+list(r.issues)+
+ '\n\nHER ASKS\n'+list(r.asks)+'\n\nHER EXACT WORDS\n'+list(r.quotes.map(q=>'“'+q+'”'))+
+ '\n\nCHAPTERS\n'+((n.chapters||[]).map((c,i)=>'• Chapter '+(i+1)+' — '+c.label).join('\n')||'• (none)')+'\n\nFULL TRANSCRIPT\n'+(n.transcript||'(audio only — no transcript)');}
+function openRelay(n){relayNote=n;const r=Engine.relay(n.transcript||'');
+ const sec=(h,items)=>'<h3>'+h+'</h3>'+(items.length?'<ul>'+items.map(x=>'<li></li>').join('')+'</ul>':'<p>(none named)</p>');
+ $('relayBody').innerHTML='<h3>Summary</h3><p class="rs"></p>'+sec('Timeline',r.timeline)+
+  sec('People named',r.people)+sec('Issues you raised',r.issues)+sec('Your asks',r.asks)+
+  sec('Your exact words',r.quotes);
+ $('relayBody').querySelector('.rs').textContent=r.summary||n.summary||'';
+ const lis=$('relayBody').querySelectorAll('li');
+ [...r.timeline,...r.people,...r.issues,...r.asks,...r.quotes].forEach((x,i)=>{if(lis[i])lis[i].textContent=x;});
+ $('relayEdit').value=relayText(n,$('recipient').value);
+ $('relay').classList.add('open');$('relaySpeak').focus();}
+$('recipient').onchange=()=>{$('relayEdit').value=$('relayEdit').value.replace(/^For:.*$/m,'For: '+$('recipient').value);};
+$('relayClose').onclick=()=>{speechSynthesis.cancel();$('relay').classList.remove('open');
+ setStatus('Nothing sent. Your packet is saved with your notes.');};
+$('relaySpeak').onclick=()=>{speechSynthesis.cancel();
+ speechSynthesis.speak(new SpeechSynthesisUtterance($('relayEdit').value));};
+$('relayApprove').onclick=async()=>{const to=$('recipient').value;
+ if(to==='Keep private'){$('relay').classList.remove('open');
+  setStatus('Kept private. Nothing sent to anyone.');return;}
+ const text=$('relayEdit').value;
+ const files=($('relayAudio').checked?(relayNote.segments||[relayNote.audio]):[]).filter(Boolean).map((b,i)=>new File([b],'dijuana-sitting-'+(i+1)+'.webm',{type:b.type||'audio/webm'}));
+ if(navigator.share){try{const payload={title:'From DiJuana — relay packet',text};if(files.length&&navigator.canShare&&navigator.canShare({files}))payload.files=files;await navigator.share(payload);
+   setStatus('Share sheet completed on your approval — destination was your choice there.');$('relay').classList.remove('open');return;}
+  catch(e){if(e.name==='AbortError'){setStatus('Relay cancelled — nothing sent.');return;}}}
+ location.href='mailto:?subject='+encodeURIComponent('From DiJuana — relay packet for '+to)+
+  '&body='+encodeURIComponent(text);
+ setStatus('Opening your mail to relay to '+to+' — you press send there too.');
+ $('relay').classList.remove('open');};
+/* Voice secretary briefing (M2) */
+async function updateBriefing(){try{
+ const notes=await allNotes();
+ const rems=notes.reduce((a,n)=>a+(n.reminders||[]).length,0);
+ const open=(await allSessions()).filter(s=>s.state==='open').length;
+ $('briefing').textContent=Engine.briefing(notes.length,rems,open)+
+  (rems?' Next: '+(notes.flatMap(n=>n.reminders||[])[0]||{}).text:'');
+}catch(e){}}
+$('briefBtn').onclick=()=>{speechSynthesis.cancel();
+ speechSynthesis.speak(new SpeechSynthesisUtterance($('briefing').textContent));};
+const _render=render;render=async()=>{await _render();updateBriefing();};
+loadEngine().then(async()=>{ui();await render();
+ const open=(await allSessions()).filter(s=>s.state==='open').sort((a,b)=>b.updated-a.updated)[0];
+ if(open)$('sessionStatus').textContent='An unfinished long-form session is waiting from '+
+  new Date(open.updated).toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+
+  '. Tap Start long-form to resume — nothing was lost.';
+ updateBriefing();const all=(await allNotes()).sort((a,b)=>b.created-a.created);
  if(all[0])lastNote=all[0];
  if(!W)setStatus('Smart titles and voice commands unavailable this visit — recording and playback still work.');});
 </script>
