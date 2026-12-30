@@ -139,3 +139,9 @@
 # and the media assets under this path are not redirected and keep serving.
 /justice/kohen-wiley          https://babykohen.com/              302
 /justice/kohen-wiley/         https://babykohen.com/              302
+
+# --- DiJuana Green short link (2026-12-30, Chairman order: simplify landing URL to her name) ---
+# Shortest memorable alias; canonical page stays /stand-with-dijuana/. Query string
+# (e.g. ?src=flyer) passes through for placement tracking. QR/print copy: e5enclave.com/dijuana
+/dijuana                      /stand-with-dijuana/              301
+/dijuana/                     /stand-with-dijuana/              301
