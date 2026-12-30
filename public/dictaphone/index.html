@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A private voice companion for DiJuana: record, transcribe, and relay her words with dignity, clarity, and care.">
 <meta name="theme-color" content="#2b0a3a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -108,6 +109,26 @@ label{font-size:26px;font-weight:600}
 .saved-dot{color:var(--accent);font-weight:bold}
 html[data-theme="light"] button:focus-visible,html[data-theme="light"] input:focus-visible{outline-color:#4b1166}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ===== CURE 2055 cinematic maximalist glass ===== */
+body{position:relative;isolation:isolate;background:#160322}
+body::before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none;background:
+ radial-gradient(900px 560px at 12% 8%,rgba(163,230,53,.42),transparent 62%),
+ radial-gradient(1100px 700px at 88% 12%,rgba(217,70,239,.38),transparent 64%),
+ radial-gradient(900px 900px at 50% 92%,rgba(124,58,237,.55),transparent 66%),
+ conic-gradient(from 210deg at 50% 40%,#2a0a3a,#4c1d95,#831843,#14532d,#2a0a3a);
+ filter:saturate(150%);animation:aurora 18s ease-in-out infinite alternate}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.55;background:
+ repeating-radial-gradient(circle at 82% 18%,transparent 0 54px,rgba(236,217,164,.14) 55px 56px,transparent 57px 112px),
+ repeating-linear-gradient(115deg,transparent 0 72px,rgba(255,255,255,.045) 73px 74px),
+ radial-gradient(closest-side at 50% 42%,transparent 55%,rgba(10,2,18,.72) 100%)}
+@keyframes aurora{from{transform:translate3d(-2%,-1%,0) scale(1) rotate(-1deg)}to{transform:translate3d(2%,2%,0) scale(1.08) rotate(1.5deg)}}
+.panel,.note,section,.card,#live,#companion,button,textarea,input,select{background:linear-gradient(150deg,rgba(255,255,255,.16),rgba(255,255,255,.05) 42%,rgba(42,10,58,.38))!important;
+ backdrop-filter:blur(22px) saturate(175%);-webkit-backdrop-filter:blur(22px) saturate(175%);
+ border-color:rgba(236,217,164,.85)!important;box-shadow:0 24px 70px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -18px 34px rgba(42,10,58,.28)}
+h1{text-shadow:0 3px 28px rgba(217,70,239,.45),0 1px 0 rgba(255,255,255,.35);letter-spacing:.01em}
+#recordBtn{box-shadow:0 0 0 6px rgba(163,230,53,.18),0 28px 80px rgba(131,24,67,.55),inset 0 2px 0 rgba(255,255,255,.55)!important}
+@media (prefers-reduced-motion:reduce){body::before{animation:none}}
 </style>
 </head>
 <body>
