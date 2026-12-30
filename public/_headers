@@ -1,2 +1,6 @@
 /assets/docs/black-dragons/*
   X-Robots-Tag: noindex, nofollow, noarchive
+/dictaphone/*
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: no-referrer
+  Permissions-Policy: microphone=(self)
