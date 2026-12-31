@@ -723,12 +723,17 @@ const edges = [[2,1],[2,3],[2,4],[2,5]];
 const brandEdges = [[0,5]];
 const pos = nodes.map((n,i)=>{ const a = i/nodes.length*Math.PI*2; return [Math.cos(a)*1.62, (i%2?.62:-.62), Math.sin(a)*1.62]; });
 const cv = $('#net'), ctx = cv.getContext('2d');
-if(innerWidth<760) cv.setAttribute('height','500');
+cv.setAttribute('height','560'); /* mobile field is tall: full-height constellation, no drag required */
 let rot = .6, tilt = .35, vRot = 0, vTilt = 0, drag = null, sel = 0, lastTouch = performance.now(), netVisible = false, pulseT = 0;
 
 function fit(c){
-  const r = c.getBoundingClientRect(), d = devicePixelRatio || 1, h = +c.getAttribute('height');
-  if(c.width !== Math.round(r.width*d)){ c.width = r.width*d; c.height = h*d; }
+  /* logical height pinned once: c.height= reflects into the attribute, so
+     re-reading it each frame multiplied h by devicePixelRatio on phones
+     (the Archive Field drew at 2-3x height, nodes lost off-canvas). */
+  if(!c.dataset.lh) c.dataset.lh = c.getAttribute('height');
+  const r = c.getBoundingClientRect(), d = devicePixelRatio || 1, h = +c.dataset.lh;
+  if(c.width !== Math.round(r.width*d) || c.height !== Math.round(h*d)){ c.width = r.width*d; c.height = h*d; }
+  c.style.height = h + 'px';
   return [r.width, h, d];
 }
 function project(w,h){
@@ -746,34 +751,43 @@ function drawNet(){
   ctx.setTransform(d,0,0,d,0,0); ctx.clearRect(0,0,w,h);
   /* archive field texture: ruled grid, concentric rings, seeded index dust */
   ctx.save();
-  ctx.strokeStyle = 'rgba(126,162,255,.055)'; ctx.lineWidth = 1;
+  ctx.strokeStyle = 'rgba(126,162,255,.10)'; ctx.lineWidth = 1;
   for(let gx=28; gx<w; gx+=28){ ctx.beginPath(); ctx.moveTo(gx,0); ctx.lineTo(gx,h); ctx.stroke(); }
   for(let gy=28; gy<h; gy+=28){ ctx.beginPath(); ctx.moveTo(0,gy); ctx.lineTo(w,gy); ctx.stroke(); }
-  ctx.strokeStyle = 'rgba(126,162,255,.10)';
+  ctx.strokeStyle = 'rgba(126,162,255,.18)';
   [.18,.32,.46].forEach(f=>{ ctx.beginPath(); ctx.ellipse(w/2,h/2,w*f,h*f*1.05,0,0,7); ctx.stroke(); });
   let seed = 2519;
   const rnd = ()=>{ seed = (seed*1103515245 + 12345) % 2147483648; return seed/2147483648; };
   for(let i=0;i<190;i++){
     const dx = rnd()*w, dy = rnd()*h, dr = .6 + rnd()*1.7;
-    ctx.fillStyle = 'rgba(185,204,255,' + (.05 + rnd()*.20).toFixed(3) + ')';
+    ctx.fillStyle = 'rgba(185,204,255,' + (.10 + rnd()*.30).toFixed(3) + ')';
     ctx.beginPath(); ctx.arc(dx,dy,dr,0,7); ctx.fill();
   }
-  ctx.font = '600 10px Helvetica'; ctx.fillStyle = 'rgba(185,204,255,.42)';
+  ctx.font = '700 11px Helvetica'; ctx.fillStyle = 'rgba(185,204,255,.85)';
   ctx.textAlign = 'left'; ctx.fillText('ARCHIVE FIELD · 1,721 INDEXED', 14, 20);
   ctx.textAlign = 'right'; ctx.fillText('SIX HANDLES · AREA = VOLUME', w-14, h-12);
   ctx.restore();
-  const P = project(w,h);
-  /* area-proportional radii (r ~ sqrt(volume)); clamp centers so no sphere clips */
-  const radii = nodes.map((n,i)=> (w<500?.76:1.34)*Math.sqrt(n[1])*Math.max(.92,Math.min(1.08,P[i][2]/55)));
-  P.forEach((p,i)=>{
+  const mobile = w < 640;
+  /* MOBILE CURE (2026-12-31): fixed pleasing constellation spread over the
+     full canvas width/height — legible at rest on a phone, no drag required.
+     Desktop keeps the rotatable 3D projection. */
+  const MOBILE_POS = [[.30,.155],[.735,.275],[.50,.465],[.205,.615],[.775,.595],[.42,.815]];
+  const P = mobile
+    ? MOBILE_POS.map(([fx,fy])=>[fx*w, fy*h, 55, 0])
+    : project(w,h);
+  /* area-ish radii (r grows with sqrt(volume)); mobile floor 18px, cap 44px */
+  const radii = nodes.map((n,i)=> mobile
+    ? Math.max(18, Math.min(44, 8 + 1.32*Math.sqrt(n[1])))
+    : Math.max(16, 1.5*Math.sqrt(n[1])*Math.max(.92,Math.min(1.08,P[i][2]/55))));
+  if(!mobile) P.forEach((p,i)=>{
     p[0] = Math.max(radii[i]+8, Math.min(w-radii[i]-8, p[0]));
     p[1] = Math.max(radii[i]+10, Math.min(h-radii[i]-40, p[1]));
   });
   /* depth-fogged edges + traveling pulses */
   edges.forEach((e,ei)=>{
     const a = P[e[0]], b = P[e[1]];
-    const fog = Math.max(.08, .5 - (a[3]+b[3])*.09);
-    ctx.strokeStyle = 'rgba(126,162,255,' + fog + ')'; ctx.lineWidth = 1.2;
+    const fog = mobile ? .68 : Math.max(.55, .78 - (a[3]+b[3])*.09);
+    ctx.strokeStyle = 'rgba(126,162,255,' + fog + ')'; ctx.lineWidth = mobile ? 2.2 : 2;
     ctx.beginPath(); ctx.moveTo(a[0],a[1]); ctx.lineTo(b[0],b[1]); ctx.stroke();
     if(!RM){
       const t = (pulseT*.00022 + ei/edges.length) % 1;
@@ -786,67 +800,87 @@ function drawNet(){
   brandEdges.forEach(e=>{
     const a = P[e[0]], b = P[e[1]];
     ctx.save(); ctx.setLineDash([5,6]);
-    ctx.strokeStyle = 'rgba(199,204,214,.5)'; ctx.lineWidth = 1.1;
+    ctx.strokeStyle = 'rgba(199,204,214,.72)'; ctx.lineWidth = 2;
     ctx.beginPath(); ctx.moveTo(a[0],a[1]); ctx.lineTo(b[0],b[1]); ctx.stroke(); ctx.restore();
   });
   /* specular spheres, far to near, rim light */
   const drawn = [];
   P.map((p,i)=>[p[3],i]).sort((a,b)=>b[0]-a[0]).forEach(([z,i])=>{
     const p = P[i], r = radii[i];
-    const fogA = Math.max(.34, 1 - (z+1.6)*.17);
+    const fogA = mobile ? 1 : Math.max(.62, 1 - (z+1.6)*.13);
     ctx.save(); ctx.globalAlpha = fogA;
     if(i===sel){ ctx.shadowColor = 'rgba(47,92,255,.9)'; ctx.shadowBlur = 34; }
     const g = ctx.createRadialGradient(p[0]-r*.38,p[1]-r*.42,r*.08,p[0],p[1],r);
-    g.addColorStop(0,'#ffffff'); g.addColorStop(.28,'#dfe6f5');
-    g.addColorStop(.58, i===sel ? '#2f5cff' : '#33509e'); g.addColorStop(1,'#070f2c');
+    g.addColorStop(0,'#ffffff'); g.addColorStop(.26,'#eef3ff');
+    g.addColorStop(.58, i===sel ? '#4d74ff' : '#4066cc'); g.addColorStop(1,'#0a173d');
     ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p[0],p[1],r,0,7); ctx.fill();
     ctx.shadowBlur = 0;
-    /* rim light crescent */
-    ctx.strokeStyle = i===sel ? 'rgba(238,241,247,.95)' : 'rgba(185,204,255,.55)';
-    ctx.lineWidth = i===sel ? 2.2 : 1.4;
-    ctx.beginPath(); ctx.arc(p[0],p[1],r-1,Math.PI*.72,Math.PI*1.62); ctx.stroke();
+    /* full rim + brighter crescent */
+    ctx.strokeStyle = i===sel ? 'rgba(238,241,247,.98)' : 'rgba(185,204,255,.88)';
+    ctx.lineWidth = i===sel ? 2.6 : 2;
+    ctx.beginPath(); ctx.arc(p[0],p[1],r-1,0,7); ctx.stroke();
+    ctx.strokeStyle = 'rgba(255,255,255,.95)'; ctx.lineWidth = 2.4;
+    ctx.beginPath(); ctx.arc(p[0],p[1],r-1.6,Math.PI*.72,Math.PI*1.62); ctx.stroke();
     /* specular point */
     ctx.fillStyle = 'rgba(255,255,255,.92)';
     ctx.beginPath(); ctx.arc(p[0]-r*.38,p[1]-r*.44,Math.max(1.6,r*.1),0,7); ctx.fill();
     ctx.restore();
     drawn.push({i,p,r,fogA});
   });
-  /* labels on top of every sphere, de-collided vertically */
-  const placed = [];
+  /* labels: dark pill backing, handle + indexed count, never overlapping.
+     Mobile spots are fixed per node (hand-placed against MOBILE_POS). */
+  const MOBILE_LABEL = [[0,1],[0,-1],[0,-1],[0,1],[0,1],[0,1]]; /* [dx sign, dy sign] */
+  const placed = [], labelBoxes = [];
   drawn.slice().sort((a,b)=>a.p[1]-b.p[1]).forEach(({i,p,r,fogA})=>{
-    ctx.font = '700 ' + (w<500?11:14) + 'px Helvetica';
-    const tw = ctx.measureText(nodes[i][0]).width/2 + 8;
-    const clampX = x => Math.max(tw, Math.min(w-tw, x));
-    const clampY = y => Math.max(26, Math.min(h-24, y));
-    const cands = [
-      [clampX(p[0]), clampY(p[1]+r+22)],
-      [clampX(p[0]), clampY(p[1]-r-26)],
-      [clampX(p[0]+r+tw+4), clampY(p[1]+4)],
-      [clampX(p[0]-r-tw-4), clampY(p[1]+4)],
-      [clampX(p[0]), clampY(p[1]+r+58)],
-      [clampX(p[0]), clampY(p[1]-r-62)]
-    ];
-    let spot = cands.find(c=>!placed.some(q=>Math.abs(q[0]-c[0])<q[2]+tw && Math.abs(q[1]-c[1])<(w<500?26:40)));
-    if(!spot){
-      spot = cands[0].slice(); let guard = 0;
-      while(placed.some(q=>Math.abs(q[0]-spot[0])<q[2]+tw && Math.abs(q[1]-spot[1])<(w<500?26:40)) && guard++<16){
-        spot[1] += 40; if(spot[1] > h-24) spot[1] = 30 + (guard*17)%70;
+    const fs = mobile ? 13 : 14;
+    ctx.font = '700 ' + fs + 'px Helvetica';
+    const handle = nodes[i][0], count = nodes[i][1].toLocaleString() + ' indexed';
+    const tw = Math.max(ctx.measureText(handle).width, ctx.measureText(count).width) + 20;
+    const th = mobile ? 40 : 42;
+    const clampX = x => Math.max(tw/2+3, Math.min(w-tw/2-3, x));
+    const clampY = y => Math.max(th/2+4, Math.min(h-th/2-4, y));
+    let lx, ly;
+    if(mobile){
+      const [sx,sy] = MOBILE_LABEL[i];
+      lx = clampX(p[0] + sx*(r+tw/2+6));
+      ly = clampY(p[1] + sy*(r+th/2+7));
+    } else {
+      const cands = [
+        [clampX(p[0]), clampY(p[1]+r+th/2+8)],
+        [clampX(p[0]), clampY(p[1]-r-th/2-8)],
+        [clampX(p[0]+r+tw/2+6), clampY(p[1])],
+        [clampX(p[0]-r-tw/2-6), clampY(p[1])],
+        [clampX(p[0]), clampY(p[1]+r+th+22)],
+        [clampX(p[0]), clampY(p[1]-r-th-22)]
+      ];
+      let spot = cands.find(c=>!placed.some(q=>Math.abs(q[0]-c[0])<(q[2]+tw)/2+4 && Math.abs(q[1]-c[1])<th+4));
+      if(!spot){
+        spot = cands[0].slice(); let guard = 0;
+        while(placed.some(q=>Math.abs(q[0]-spot[0])<(q[2]+tw)/2+4 && Math.abs(q[1]-spot[1])<th+4) && guard++<16){
+          spot[1] += th+6; if(spot[1] > h-th/2-4) spot[1] = th/2+6 + (guard*19)%80;
+        }
       }
+      lx = spot[0]; ly = spot[1];
     }
-    const lx = spot[0], ly = spot[1];
     placed.push([lx,ly,tw]);
-    ctx.save(); ctx.globalAlpha = Math.max(.82, fogA);
-    ctx.textAlign = 'center';
-    ctx.lineWidth = 5; ctx.strokeStyle = 'rgba(3,5,9,.96)';
-    ctx.strokeText(nodes[i][0], lx, ly);
-    ctx.fillStyle = '#ffffff'; ctx.fillText(nodes[i][0], lx, ly);
-    if(w>=500){ /* mobile: handle only — counts live in the pills and ledger below */
-      ctx.font = '600 12.5px Helvetica';
-      ctx.strokeText(nodes[i][1].toLocaleString() + ' indexed', lx, ly+17);
-      ctx.fillStyle = '#c7ccd6'; ctx.fillText(nodes[i][1].toLocaleString() + ' indexed', lx, ly+17);
-    }
+    labelBoxes.push({i,x:lx-tw/2,y:ly-th/2,w:tw,h:th});
+    ctx.save(); ctx.globalAlpha = Math.max(.94, fogA);
+    /* pill */
+    const px = lx-tw/2, py = ly-th/2, pr = 10;
+    ctx.beginPath();
+    ctx.moveTo(px+pr,py); ctx.arcTo(px+tw,py,px+tw,py+th,pr); ctx.arcTo(px+tw,py+th,px,py+th,pr);
+    ctx.arcTo(px,py+th,px,py,pr); ctx.arcTo(px,py,px+tw,py,pr); ctx.closePath();
+    ctx.fillStyle = 'rgba(3,5,9,.90)'; ctx.fill();
+    ctx.strokeStyle = i===sel ? 'rgba(238,241,247,.95)' : 'rgba(126,162,255,.70)';
+    ctx.lineWidth = i===sel ? 2 : 1.4; ctx.stroke();
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = '700 ' + fs + 'px Helvetica'; ctx.fillStyle = '#ffffff';
+    ctx.fillText(handle, lx, ly-9);
+    ctx.font = '600 ' + (mobile?11.5:12.5) + 'px Helvetica'; ctx.fillStyle = '#b9ccff';
+    ctx.fillText(count, lx, ly+10);
     ctx.restore();
   });
+  cv._radii = radii; cv._labels = labelBoxes; cv._mobile = mobile;
   cv._P = P;
 }
 function selectNode(i){
