@@ -2,17 +2,17 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#07090f">
-<title>THE VILLAGE KIT — Report. Share. Write. | E5 Enclave</title>
+<title>THE VILLAGE KIT — Report. Share. Write. | Black American Anti-Defamation League — a coalition coordinated by E5 Enclave Inc.</title>
 <meta name="description" content="A citizen's guide to defending the Black American name. Black American Anti-Defamation League — a coalition coordinated by E5 Enclave Inc.">
 <meta property="og:title" content="THE VILLAGE KIT — Report. Share. Write.">
 <meta property="og:description" content="A citizen's guide to defending the Black American name — documented to an evidence standard, answered every time. Black American Anti-Defamation League — a coalition coordinated by E5 Enclave Inc.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://e5enclave.com/baadl/village-kit/">
-<meta property="og:image" content="https://e5enclave.com/baadl/assets/05-post-x-1600x900.jpg">
+<meta property="og:image" content="https://e5enclave.com/baadl/village-kit/share-card.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="THE VILLAGE KIT — Report. Share. Write.">
 <meta name="twitter:description" content="Report. Share. Write. Defending the Black American name, documented to an evidence standard.">
-<meta name="twitter:image" content="https://e5enclave.com/baadl/assets/05-post-x-1600x900.jpg">
+<meta name="twitter:image" content="https://e5enclave.com/baadl/village-kit/share-card.png">
 <link rel="canonical" href="https://e5enclave.com/baadl/village-kit/">
 <style>
 :root{--onyx:#07090f;--onyx2:#0c101c;--silver:#c9d2e0;--silver2:#8fa0b8;--royal:#1d4ed8;--royal2:#3b82f6;--bone:#f2ead8;--line:rgba(201,210,224,.28)}
@@ -381,10 +381,185 @@ section:nth-child(3n+1) .quote{margin:28px 0}
  .covenant .sig{display:block;font-size:9.5px;letter-spacing:.05em;line-height:2.6;
    margin-top:28px;padding-top:14px;white-space:normal}
 }
-</style></head><body><main><div class="wrap">
+
+/* ===== GRAPHICS 100x DESIGN 2026-12-31 — screen only; copy/evidence/palette/print/thumb-bar layout unchanged =====
+   Depth · glass · filigree · aurora · motion · waveform crest · carved type · specular · layered plates.
+   Palette locked: onyx / silver / royal / bone. No new assets, no JS. */
+@media screen{
+ :root{--filigree:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 3 L53 28 L28 53 L3 28 Z' fill='none' stroke='%23c9d2e0' stroke-opacity='.08'/%3E%3Cpath d='M28 14 L42 28 L28 42 L14 28 Z' fill='none' stroke='%233b82f6' stroke-opacity='.12'/%3E%3Ccircle cx='28' cy='28' r='2.4' fill='%23c9d2e0' fill-opacity='.13'/%3E%3C/svg%3E");
+ --filigree-royal:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 3 L53 28 L28 53 L3 28 Z' fill='none' stroke='%231d4ed8' stroke-opacity='.07'/%3E%3Ccircle cx='28' cy='28' r='2.4' fill='%231d4ed8' fill-opacity='.10'/%3E%3C/svg%3E")}
+ /* ---- aurora field (fixed, behind everything, transform-only motion) ---- */
+ body::before,body::after{content:"";position:fixed;inset:-12vmax;z-index:0;pointer-events:none}
+ body::before{background:
+   radial-gradient(46vmax 30vmax at 82% 8%,rgba(59,130,246,.34),transparent 62%),
+   radial-gradient(38vmax 26vmax at 8% 38%,rgba(29,78,216,.30),transparent 64%),
+   radial-gradient(42vmax 30vmax at 92% 88%,rgba(29,78,216,.24),transparent 62%);
+   filter:saturate(1.2);animation:aurora-drift 26s ease-in-out infinite alternate;will-change:transform}
+ body::after{background:
+   conic-gradient(from 210deg at 78% 4%,transparent 0deg,rgba(201,210,224,.10) 38deg,transparent 84deg,rgba(59,130,246,.13) 150deg,transparent 205deg),
+   radial-gradient(30vmax 18vmax at 18% 92%,rgba(201,210,224,.09),transparent 65%);
+   animation:aurora-drift 34s ease-in-out infinite alternate-reverse;will-change:transform}
+ @keyframes aurora-drift{from{transform:translate3d(-2.5%,-1.5%,0) scale(1)}to{transform:translate3d(2.5%,2%,0) scale(1.07)}}
+ .wrap{position:relative;z-index:1}
+ ::selection{background:var(--royal);color:#fff}
+
+ /* ---- cover: layered glass plate stack + filigree + specular sweep ---- */
+ .cover{isolation:isolate;overflow:hidden;
+   background:var(--filigree),
+     radial-gradient(720px 420px at 88% -6%,rgba(59,130,246,.42),transparent 60%),
+     radial-gradient(560px 380px at -8% 72%,rgba(201,210,224,.13),transparent 58%),
+     linear-gradient(165deg,rgba(29,78,216,.40),rgba(12,16,28,.97) 54%,rgba(29,78,216,.22));
+   background-size:72px 72px,auto,auto,auto;
+   border:1px solid rgba(201,210,224,.55);
+   box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(59,130,246,.45),
+     inset 0 0 130px rgba(29,78,216,.30),
+     10px 10px 0 rgba(29,78,216,.32),20px 20px 0 rgba(201,210,224,.07),
+     0 46px 100px rgba(0,0,0,.68)}
+ .cover::before{inset:10px;border:1px solid rgba(201,210,224,.28);
+   box-shadow:inset 0 0 0 1px rgba(7,9,15,.65),inset 0 1px 0 rgba(255,255,255,.18);z-index:0}
+ .cover::after{content:"";position:absolute;inset:-40% -60%;z-index:0;pointer-events:none;
+   background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.10) 48%,rgba(201,210,224,.20) 50%,rgba(59,130,246,.10) 53%,transparent 60%);
+   transform:translateX(-55%);animation:specular-sweep 8.5s ease-in-out infinite}
+ @keyframes specular-sweep{0%,58%{transform:translateX(-55%)}86%,100%{transform:translateX(55%)}}
+ .cover>*{position:relative;z-index:1}
+ .thick{height:6px;border-radius:3px;box-shadow:0 0 18px rgba(59,130,246,.75),inset 0 1px 0 rgba(255,255,255,.65)}
+ .rule{box-shadow:0 0 12px rgba(59,130,246,.55)}
+
+ /* ---- waveform crest: glass medallion, concentric rings, breathing glow ---- */
+ .crest,.colophon .seal{border-radius:50%;
+   background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.20),rgba(201,210,224,.07) 34%,rgba(29,78,216,.30) 68%,rgba(7,9,15,.94));
+   box-shadow:inset 0 2px 3px rgba(255,255,255,.55),inset 0 -10px 22px rgba(29,78,216,.55),
+     0 0 0 1px rgba(201,210,224,.55),0 0 0 5px rgba(29,78,216,.16),0 0 0 6px rgba(201,210,224,.22),
+     0 0 34px rgba(59,130,246,.55),0 18px 38px rgba(0,0,0,.6);
+   animation:crest-breathe 4.6s ease-in-out infinite}
+ @keyframes crest-breathe{0%,100%{filter:drop-shadow(0 10px 24px rgba(29,78,216,.55)) brightness(1)}
+   50%{filter:drop-shadow(0 12px 34px rgba(59,130,246,.85)) brightness(1.14)}}
+
+ /* ---- carved type ---- */
+ h1{background:linear-gradient(178deg,#fff 0%,var(--bone) 34%,var(--silver) 62%,var(--silver2) 84%,var(--royal2) 118%);
+   -webkit-background-clip:text;background-clip:text;color:transparent;
+   filter:drop-shadow(0 2px 0 rgba(7,9,15,.9)) drop-shadow(0 10px 26px rgba(29,78,216,.55))}
+ h1 em{background:linear-gradient(178deg,#fff,var(--silver) 45%,var(--royal2) 105%);
+   -webkit-background-clip:text;background-clip:text;color:transparent}
+ h2{filter:drop-shadow(0 2px 0 rgba(7,9,15,.85)) drop-shadow(0 8px 22px rgba(29,78,216,.42))}
+ .num,.score b,.ribbon b,.verb b,.arch b,.verbmap b,.evidence-strip b{
+   background:linear-gradient(178deg,#fff,var(--bone) 42%,var(--silver) 72%,var(--royal2) 125%);
+   -webkit-background-clip:text;background-clip:text;color:transparent;
+   filter:drop-shadow(0 3px 10px rgba(29,78,216,.5))}
+ .kick{text-shadow:0 0 14px rgba(59,130,246,.65)}
+ .lede{text-shadow:0 2px 18px rgba(29,78,216,.55)}
+ .pull{filter:drop-shadow(0 8px 22px rgba(29,78,216,.4))}
+ .pull::before{text-shadow:0 0 24px rgba(59,130,246,.8)}
+
+ /* ---- waveform: glowing trace, flowing dash, pulsing evidence bars ---- */
+ .wave{filter:drop-shadow(0 0 7px rgba(201,210,224,.75)) drop-shadow(0 6px 16px rgba(29,78,216,.65))}
+ .wave path:first-child{animation:wave-glow 4.6s ease-in-out infinite}
+ @keyframes wave-glow{0%,100%{opacity:.88}50%{opacity:1}}
+ .wavebars{filter:drop-shadow(0 5px 14px rgba(29,78,216,.6))}
+ .wavebars rect[fill="#3b82f6"]{transform-box:fill-box;transform-origin:center;
+   animation:bar-pulse 2.8s ease-in-out infinite}
+ .wavebars rect[fill="#3b82f6"]:nth-of-type(3n){animation-delay:.7s}
+ .wavebars rect[fill="#3b82f6"]:nth-of-type(3n+1){animation-delay:1.4s}
+ @keyframes bar-pulse{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.16)}}
+ .timeline,.route svg{filter:drop-shadow(0 5px 14px rgba(29,78,216,.55))}
+
+ /* ---- glass plates everywhere (fake glass = cheap; real blur only where small) ---- */
+ .verb,.card,.quote,.box,.exhibit,.route,.tear,.arch div,.score div,.ribbon div,
+ .verbmap div,.evidence-strip div,.lockup{
+   box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -1px 0 rgba(59,130,246,.30),
+     inset 1px 0 0 rgba(201,210,224,.14),8px 8px 0 rgba(29,78,216,.20),
+     0 26px 52px rgba(0,0,0,.52)}
+ .lockup{backdrop-filter:blur(9px) saturate(1.35);-webkit-backdrop-filter:blur(9px) saturate(1.35)}
+ .verb{background:var(--filigree),linear-gradient(160deg,rgba(59,130,246,.34),rgba(12,16,28,.92) 66%);
+   background-size:72px 72px,auto}
+ .verb:nth-child(2){background:var(--filigree),linear-gradient(165deg,rgba(59,130,246,.56),rgba(12,16,28,.94) 72%);
+   background-size:72px 72px,auto}
+ .card{background:var(--filigree),linear-gradient(165deg,rgba(201,210,224,.14),rgba(29,78,216,.18) 55%,rgba(12,16,28,.95));
+   background-size:72px 72px,auto}
+ .quote{box-shadow:inset 0 1px 0 rgba(255,255,255,.34),inset 14px 0 34px rgba(29,78,216,.34),
+   8px 8px 0 rgba(29,78,216,.18),0 24px 48px rgba(0,0,0,.5)}
+ .exhibit,.route{background:var(--filigree),linear-gradient(180deg,rgba(29,78,216,.34),rgba(7,9,15,.94));
+   background-size:72px 72px,auto}
+ .stamp{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 16px rgba(29,78,216,.5)}
+ /* specular top edge + corner diamond on plates */
+ .card,.verb,.box,.exhibit,.route,.quote{position:relative}
+ .card::after,.verb::after,.box::after,.exhibit::after,.route::after,.quote::after{
+   content:"";position:absolute;inset:0;pointer-events:none;
+   background:linear-gradient(180deg,rgba(255,255,255,.14),transparent 26%),
+     linear-gradient(105deg,transparent 62%,rgba(201,210,224,.07) 78%,transparent 92%)}
+ /* bone plates: covenant + tear-off, carved filigree, deep stack */
+ .covenant,.tearoff{background:var(--filigree-royal),repeating-linear-gradient(0deg,rgba(29,78,216,.045) 0 2px,transparent 2px 5px),
+   linear-gradient(160deg,#fff8ea,var(--bone) 46%,#cfc6ab);
+   background-size:72px 72px,auto,auto;
+   box-shadow:inset 0 2px 0 rgba(255,255,255,.9),inset 0 -14px 34px rgba(29,78,216,.16),
+     10px 10px 0 rgba(29,78,216,.38),20px 20px 0 rgba(201,210,224,.10),0 38px 76px rgba(0,0,0,.62)}
+ .colophon{background:var(--filigree),radial-gradient(520px 300px at 50% -8%,rgba(59,130,246,.45),transparent 62%),
+   linear-gradient(160deg,rgba(29,78,216,.40),rgba(7,9,15,.97));
+   background-size:72px 72px,auto,auto;
+   box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 0 90px rgba(29,78,216,.34),
+     10px 10px 0 rgba(29,78,216,.30),0 40px 84px rgba(0,0,0,.66)}
+ .plate{box-shadow:0 0 0 1px rgba(201,210,224,.5),10px 10px 0 rgba(29,78,216,.32),0 34px 70px rgba(0,0,0,.64)}
+
+ /* ---- sections: glowing hairline, folio plate ---- */
+ section{border-top:1px solid rgba(201,210,224,.42);
+   box-shadow:0 -1px 18px rgba(59,130,246,.20)}
+ .folio{color:var(--silver)}
+ table{box-shadow:8px 8px 0 rgba(29,78,216,.16),0 24px 48px rgba(0,0,0,.48)}
+ th{box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+ td{box-shadow:inset 0 1px 0 rgba(201,210,224,.08)}
+
+ /* ---- CTA + thumb bar: specular glass, layout untouched ---- */
+ .cta{position:relative;overflow:hidden;isolation:isolate;
+   box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -8px 18px rgba(7,9,15,.45),
+     0 14px 34px rgba(29,78,216,.55)}
+ .cta::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+   background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.32) 50%,transparent 70%);
+   transform:translateX(-110%);animation:cta-sheen 5.6s ease-in-out infinite}
+ @keyframes cta-sheen{0%,62%{transform:translateX(-110%)}88%,100%{transform:translateX(110%)}}
+ .thumbbar{background:linear-gradient(180deg,rgba(29,78,216,.34),rgba(7,9,15,.94));
+   backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);
+   border-top:1px solid rgba(201,210,224,.62);
+   box-shadow:0 -14px 38px rgba(0,0,0,.62),inset 0 1px 0 rgba(255,255,255,.35)}
+ .thumbbar a{box-shadow:inset 0 1px 0 rgba(255,255,255,.42),inset 0 -8px 16px rgba(7,9,15,.5),
+   0 8px 20px rgba(29,78,216,.42)}
+
+ /* ---- desktop depth: hover lift + tilt (fine pointers only) ---- */
+ @media (hover:hover) and (pointer:fine){
+   .card:hover,.verb:hover{transform:translateY(-4px) perspective(900px) rotateX(1.6deg);
+     border-color:rgba(201,210,224,.8);
+     box-shadow:inset 0 1px 0 rgba(255,255,255,.5),12px 16px 0 rgba(29,78,216,.24),0 38px 70px rgba(0,0,0,.6)}
+ }
+ /* ---- scroll reveal: transform-only, progressive, never hides content ---- */
+ @supports (animation-timeline:view()){
+   .card,.quote,.exhibit,.box,.pull{animation:plate-rise linear both;animation-timeline:view();
+     animation-range:entry 0% entry 42%}
+   @keyframes plate-rise{from{transform:translateY(26px)}to{transform:translateY(0)}}
+ }
+ /* ---- mobile: keep plates inside the 354 measure, aurora cheaper ---- */
+ @media (max-width:640px){
+   body::before{filter:blur(20px) saturate(1.2)}
+   .cover{box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 0 90px rgba(29,78,216,.3),
+     6px 6px 0 rgba(29,78,216,.32),12px 12px 0 rgba(201,210,224,.07),0 34px 72px rgba(0,0,0,.66)}
+   .verb,.card,.quote,.box,.exhibit,.route,.tear,.arch div,.score div,.ribbon div,
+   .verbmap div,.evidence-strip div,.lockup,table{
+     box-shadow:inset 0 1px 0 rgba(255,255,255,.36),inset 0 -1px 0 rgba(59,130,246,.28),
+       5px 5px 0 rgba(29,78,216,.20),0 20px 42px rgba(0,0,0,.52)}
+   .covenant,.tearoff,.colophon{box-shadow:inset 0 1px 0 rgba(255,255,255,.55),
+     6px 6px 0 rgba(29,78,216,.34),12px 12px 0 rgba(201,210,224,.08),0 30px 60px rgba(0,0,0,.6)}
+ }
+}
+/* ---- reduced motion: aurora/specular/pulse/flow all still; depth + glass remain ---- */
+@media (prefers-reduced-motion:reduce){
+ body::before,body::after,.cover::after,.cta::after,.crest,.colophon .seal,
+ .wave path:first-child,.wavebars rect[fill="#3b82f6"],
+ .card,.quote,.exhibit,.box,.pull{animation:none!important}
+ .cover::after,.cta::after{display:none}
+}
+@media print{body::before,body::after,.cover::after,.cta::after{display:none!important}}
+</style></head><body><div class="wrap">
 
 <header class="cover">
-<div class="folio"><span><a href="/">E5 Enclave</a> · First edition · December 31, 2026</span><span>e5enclave.com/baadl</span></div>
+<div class="folio"><span>First edition · December 31, 2026</span><span>e5enclave.com/baadl</span></div>
 <div class="thick"></div>
 <svg class="crest" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="#c9d2e0" stroke-width="2"/><circle cx="50" cy="50" r="38" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><path d="M14 50 L30 50 L37 28 L44 72 L50 50 L58 34 L64 64 L70 50 L86 50" fill="none" stroke="#f2ead8" stroke-width="2.5"/></svg><p class="kick">Black American Anti-Defamation League — a coalition coordinated by E5 Enclave Inc.</p>
 <h1>THE<br>VILLAGE<br><em>KIT</em></h1>
@@ -589,4 +764,4 @@ section:nth-child(3n+1) .quote{margin:28px 0}
 
 <div class="tearoff"><p class="cap" style="color:#1d4ed8">Tear off · keep · begin today</p><b>Report. Share. Write.</b><p>Exact quote. Exact policy. Exact timestamp. One verb today — e5enclave.com/baadl/village-kit</p><p>Black American Anti-Defamation League — a coalition coordinated by E5 Enclave Inc.</p></div><div class="colophon"><svg class="seal" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="#c9d2e0" stroke-width="2"/><circle cx="50" cy="50" r="38" fill="none" stroke="#3b82f6" stroke-width="1.5"/><path d="M14 50 L30 50 L37 28 L44 72 L50 50 L58 34 L64 64 L70 50 L86 50" fill="none" stroke="#f2ead8" stroke-width="2.5"/></svg><p class="kick">Verified channels · Edition colophon</p><b>Report. Share. Write.</b><p>LinkedIn /company/baadl · YouTube @baadlusa · Facebook under the full League name<br>THE VILLAGE KIT · First edition · December 31, 2026<br>Black American Anti-Defamation League — a coalition coordinated by E5 Enclave Inc.<br>Corrections are published, never hidden · e5enclave.com/baadl/village-kit</p></div><p style="margin-top:26px;text-align:center"><a class="cta" href="https://e5enclave.com/baadl/">Report · Share · Write</a></p></section>
 
-</div><nav class="thumbbar" aria-label="The three verbs"><a href="#report">Report</a><a href="#share">Share</a><a href="#write">Write</a></nav></main></body></html>
+</div><nav class="thumbbar" aria-label="The three verbs"><a href="#report">Report</a><a href="#share">Share</a><a href="#write">Write</a></nav></body></html>
