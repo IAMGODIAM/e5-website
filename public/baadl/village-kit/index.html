@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07090f">
 <title>THE VILLAGE KIT — Report. Share. Write. | E5 Enclave</title>
 <meta name="description" content="A citizen's guide to defending the Black American name. Black American Anti-Defamation League — a coalition coordinated by E5 Enclave Inc.">
 <meta property="og:title" content="THE VILLAGE KIT — Report. Share. Write.">
@@ -160,6 +161,226 @@ table tr:nth-child(2) td,table tr:nth-child(3) td,table tr:nth-child(4) td{backg
 .colophon b{font-size:42px}
 .colophon .seal{width:132px;height:132px}
 @media print{.colophon{padding:34px 26px}.colophon b{font-size:36px}}
+
+/* ===== REFINEMENT + MOBILE PASS 2026-12-31 (one pass; copy/claims unchanged) ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,svg{max-width:100%}
+img{height:auto}
+a:focus-visible,.cta:focus-visible{outline:3px solid var(--royal2);outline-offset:3px}
+.cta{min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+section{scroll-margin-top:18px}
+/* interior rhythm: alternate section treatments so the interior stops reading as one template */
+section:nth-child(even){background:radial-gradient(720px 280px at 4% 0,rgba(59,130,246,.16),transparent 62%)}
+section:nth-child(3n){border-top:3px solid rgba(201,210,224,.5)}
+section:nth-child(4n+1){padding-top:58px}
+section:nth-child(4n+3){padding-top:36px}
+section:nth-child(even) .quote{border-left-color:var(--silver)}
+section:nth-child(3n) .pull{margin:36px 0}
+section:nth-child(3n+1) .quote{margin:28px 0}
+.card,.verb,.box,.tear{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+@media (hover:hover) and (pointer:fine){
+ .card:hover{transform:translateY(-3px);border-color:rgba(201,210,224,.65);box-shadow:inset 0 1px 0 rgba(201,210,224,.45),0 24px 48px rgba(0,0,0,.5)}
+ .verb:hover{border-color:var(--royal2)}
+ .cta:hover{background:linear-gradient(120deg,var(--royal2),var(--royal))}
+}
+/* void-fill strips reuse only words already printed in their own section */
+.evidence-strip{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;margin:24px 0;border:1px solid rgba(201,210,224,.4)}
+.evidence-strip div{padding:18px;border-right:1px solid rgba(201,210,224,.25);background:linear-gradient(165deg,rgba(29,78,216,.32),rgba(7,9,15,.94))}
+.evidence-strip div:last-child{border-right:0}
+.evidence-strip b{font-size:24px;color:#fff;font-weight:400;display:block;margin-bottom:6px}
+.evidence-strip span{font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--silver2)}
+.thumbbar{display:none}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{transition:none!important;animation:none!important}
+}
+@media print{.thumbbar{display:none!important}.evidence-strip{break-inside:avoid}}
+
+/* ===== MOBILE-FIRST PASS ===== */
+@media (max-width:640px){
+ html,body{overflow-x:hidden}
+ body{line-height:1.65}
+ .wrap{max-width:100%;padding:0 18px calc(104px + env(safe-area-inset-bottom))}
+ .cover{padding:30px 20px 26px}
+ .cover:before{inset:6px}
+ .crest{float:none;display:block;width:76px;height:76px;margin:14px 0 16px}
+ .folio{flex-wrap:wrap;gap:4px 14px;font-size:9px;letter-spacing:.18em;line-height:1.7;padding-right:0}
+ .kick{font-size:10px;letter-spacing:.22em;line-height:1.8}
+ h1{font-size:54px;line-height:.98}
+ h2{font-size:32px;line-height:1.12;margin:12px 0 14px}
+ h3{font-size:12px;letter-spacing:.2em;margin:24px 0 8px}
+ p{font-size:17px;line-height:1.65;margin-bottom:14px;max-width:100%}
+ .lede{font-size:19px;line-height:1.55}
+ .lockup{font-size:11px;padding:12px 14px;line-height:1.7}
+ section{padding:34px 0 6px;overflow-x:clip}
+ section:nth-child(4n+1){padding-top:42px}
+ section:nth-child(4n+3){padding-top:28px}
+ .ghost{font-size:64px;right:8px;top:26px}
+ .rule{margin:18px 0}
+ .wave{height:44px;margin:16px 0 8px}
+ .wavebars{height:56px;margin:12px 0 4px}
+ /* verbs / arch / verbmap / evidence: single column, full measure */
+ .verbs{flex-direction:column;margin:24px 0}
+ .verb{padding:20px}
+ .verb b,.verbs .verb b{font-size:34px}
+ .verb p{font-size:16px;margin-bottom:0}
+ .arch{grid-template-columns:1fr}
+ .arch div{padding:16px}
+ .arch b{font-size:19px}
+ .verbmap,.evidence-strip{grid-template-columns:1fr}
+ .verbmap div,.evidence-strip div{border-right:0;border-bottom:1px solid rgba(201,210,224,.25);padding:16px}
+ .verbmap div:last-child,.evidence-strip div:last-child{border-bottom:0}
+ .verbmap b{font-size:22px}
+ /* ribbon + score: balanced 2x2 */
+ .ribbon{flex-wrap:wrap}
+ .ribbon div{flex:1 1 50%;padding:14px;border-bottom:1px solid rgba(201,210,224,.25)}
+ .ribbon b{font-size:24px}
+ .score{grid-template-columns:1fr 1fr}
+ .score div{padding:14px 8px}
+ .score b{font-size:32px}
+ .num{font-size:42px}
+ /* grids: single column, except the two catalogue grids (roles §9, pillars §16) at balanced 2-col */
+ .grid{grid-template-columns:1fr;gap:14px;margin:18px 0}
+ section:nth-of-type(10) .grid,section:nth-of-type(17) .grid{grid-template-columns:1fr 1fr;gap:10px}
+ section:nth-of-type(10) .card,section:nth-of-type(17) .card{padding:16px 14px}
+ section:nth-of-type(10) .card b,section:nth-of-type(17) .card b{font-size:16px;line-height:1.3;display:block}
+ section:nth-of-type(10) .card p,section:nth-of-type(17) .card p{font-size:14.5px;line-height:1.55}
+ .card{padding:20px}
+ .card b{font-size:19px}
+ .quote{font-size:20px;line-height:1.5;padding:16px 18px;margin:18px 0}
+ .pull{font-size:26px;line-height:1.32;padding:18px 0 18px 40px;margin:24px 0}
+ .pull:before{font-size:56px;top:0}
+ .box,.tear,.route,.exhibit{padding:18px;margin:18px 0}
+ .tear p{font-size:15.5px}
+ .covenant{padding:22px 18px}
+ .tearoff{padding:20px 18px}
+ .colophon{padding:30px 18px}
+ .colophon b{font-size:30px}
+ .colophon .seal{width:96px;height:96px}
+ ol,ul{font-size:16.5px;line-height:1.62;margin-left:20px}
+ li{margin-bottom:10px}
+ /* tables: block scroll container, never page overflow; wide tables keep a readable measure */
+ table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;font-size:13.5px;scrollbar-width:thin}
+ table tbody{display:table;width:100%}
+ table:has(tr>td:nth-child(4)) tbody{width:560px}
+ table:has(tr>td:nth-child(3):last-child) tbody{width:480px}
+ section:first-of-type table tbody{width:100%!important}
+ td,th{overflow-wrap:break-word}
+ p,li{overflow-wrap:break-word}
+ section p a:not(.cta){overflow-wrap:anywhere}
+ th,td{padding:10px 11px}
+ /* timeline + route diagrams: scroll inside their exhibit so SVG text stays legible */
+ .exhibit,.route{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .timeline{min-width:640px;height:auto}
+ .route svg{min-width:560px}
+ .plate{height:auto}
+ /* tap targets */
+ .cta{min-height:48px;padding:14px 20px;width:100%}
+ section p a:not(.cta){display:inline-block;padding:12px 4px;margin:-12px -4px;position:relative}
+ .sharebox .cta{display:flex;width:100%;min-height:48px;margin:0 0 10px}
+ .sharebox p:last-child{margin-bottom:0}
+ /* sticky thumb bar: the three verbs, always under the thumb */
+ .thumbbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;
+   padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px;
+   background:rgba(7,9,15,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+   border-top:1px solid rgba(201,210,224,.4)}
+ .thumbbar a{min-height:48px;display:flex;align-items:center;justify-content:center;
+   font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+   color:#fff;text-decoration:none;border:1px solid rgba(201,210,224,.45);
+   background:linear-gradient(160deg,rgba(29,78,216,.5),rgba(12,16,28,.95))}
+ .thumbbar a:nth-child(2){border-color:var(--royal2)}
+}
+@media print{.thumbbar{display:none!important}}
+/* ===== MOBILE BLIND 8.3 CURE 2026-12-31 (screen <=640 only; copy/claims/palette/print unchanged) ===== */
+@media screen and (max-width:640px){
+ /* 3) folio: intentional two-line stack, no orphan wrap */
+ .folio{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;justify-content:flex-start;gap:3px;line-height:1.55;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid rgba(201,210,224,.22)}
+ .folio span{display:block;max-width:100%}
+ .folio span:first-child{color:var(--silver)}
+ .folio span:last-child{color:var(--silver2);font-size:8.5px;letter-spacing:.24em}
+ .cover .folio{margin-bottom:16px}
+ .kick{margin-bottom:2px}
+ .cover .kick{font-size:9.5px;letter-spacing:.15em;line-height:1.95}
+ .cap{line-height:1.75;letter-spacing:.16em}
+ .stamp{line-height:1.7}
+
+ /* 1) instruction/ledger tables -> stacked cards, fit 354, no horizontal scroll
+       (contents section 1 and brand section 6 tables keep their fitted table form) */
+ section:nth-of-type(3) table,section:nth-of-type(4) table,
+ section:nth-of-type(9) table,section:nth-of-type(15) table{
+   display:block;overflow:visible;max-width:100%;font-size:15px;margin:18px 0}
+ section:nth-of-type(3) table tbody,section:nth-of-type(4) table tbody,
+ section:nth-of-type(9) table tbody,section:nth-of-type(15) table tbody{
+   display:block;width:auto!important}
+ section:nth-of-type(3) table tr:first-child,section:nth-of-type(4) table tr:first-child,
+ section:nth-of-type(9) table tr:first-child,section:nth-of-type(15) table tr:first-child{
+   position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ section:nth-of-type(3) table tr:first-child th,section:nth-of-type(4) table tr:first-child th,
+ section:nth-of-type(9) table tr:first-child th,section:nth-of-type(15) table tr:first-child th{
+   display:block;width:1px;max-width:1px;padding:0;border:0;overflow:hidden;white-space:normal}
+ section:nth-of-type(3) table tr,section:nth-of-type(4) table tr,
+ section:nth-of-type(9) table tr,section:nth-of-type(15) table tr{
+   display:block;border:1px solid rgba(201,210,224,.4);border-top:3px solid var(--royal);
+   background:linear-gradient(165deg,rgba(29,78,216,.22),rgba(12,16,28,.94) 62%);
+   padding:16px 18px 18px;margin:0 0 12px;break-inside:avoid}
+ section:nth-of-type(3) table tr:nth-child(odd),section:nth-of-type(4) table tr:nth-child(odd),
+ section:nth-of-type(9) table tr:nth-child(odd),section:nth-of-type(15) table tr:nth-child(odd){
+   border-top-color:var(--silver)}
+ section:nth-of-type(3) table td,section:nth-of-type(4) table td,
+ section:nth-of-type(9) table td,section:nth-of-type(15) table td{
+   display:block;border:0;background:transparent!important;padding:0;line-height:1.55}
+ section:nth-of-type(3) table td:first-child,section:nth-of-type(4) table td:first-child,
+ section:nth-of-type(9) table td:first-child,section:nth-of-type(15) table td:first-child{
+   font-family:Georgia,'Source Serif',serif;font-size:23px;line-height:1.25;color:#fff}
+ section:nth-of-type(3) table td+td,section:nth-of-type(4) table td+td,
+ section:nth-of-type(9) table td+td,section:nth-of-type(15) table td+td{
+   margin-top:13px;padding-top:11px;border-top:1px dashed rgba(201,210,224,.3)}
+ section:nth-of-type(3) table td:nth-child(n+2):before,section:nth-of-type(4) table td:nth-child(n+2):before,
+ section:nth-of-type(9) table td:nth-child(n+2):before,section:nth-of-type(15) table td:nth-child(n+2):before{
+   display:block;font-family:Helvetica,Arial,sans-serif;font-size:10px;letter-spacing:.24em;
+   text-transform:uppercase;color:var(--silver2);margin-bottom:4px}
+ /* card field labels = the tables' own column heads */
+ section:nth-of-type(3) table td:nth-child(2):before{content:"Words"}
+ section:nth-of-type(3) table td:nth-child(3):before{content:"Attribution"}
+ section:nth-of-type(4) table td:nth-child(2):before{content:"Time"}
+ section:nth-of-type(4) table td:nth-child(3):before{content:"First action"}
+ section:nth-of-type(4) table td:nth-child(4):before{content:"Kit section"}
+ section:nth-of-type(9) table td:nth-child(2):before{content:"Who writes"}
+ section:nth-of-type(9) table td:nth-child(3):before{content:"Targets"}
+ section:nth-of-type(15) table td:nth-child(2):before{content:"Grants"}
+ section:nth-of-type(15) table td:nth-child(3):before{content:"Never grants"}
+
+ /* 2) route + exhibit timeline SVG: fit width, enlarged in-viewBox type, staggered */
+ .exhibit,.route{overflow:visible}
+ .timeline{min-width:0;width:100%;height:auto;overflow:visible;margin:30px 0 26px}
+ .timeline text{font-size:42px;font-weight:700}
+ .timeline text:nth-of-type(1){transform:translate(16px,-8px)}
+ .timeline text:nth-of-type(2){transform:translateY(68px)}
+ .timeline text:nth-of-type(3){transform:translateY(-8px)}
+ .timeline text:nth-of-type(4){transform:translateY(68px)}
+ .timeline text:nth-of-type(5){transform:translateY(-8px)}
+ .timeline text:nth-of-type(6){transform:translate(-10px,68px)}
+ .timeline text:nth-of-type(7),.timeline text:nth-of-type(8){display:none}
+ .route svg{min-width:0;width:100%!important;height:auto!important;overflow:visible;margin:30px 0 34px}
+ .route svg circle{r:80px}
+ .route svg text{font-size:41px}
+ .route svg text:last-of-type{font-size:33px;letter-spacing:.04em;transform:translateY(74px)}
+
+ /* 4) sections 12-13: compact one-column strips, no void slabs */
+ section:nth-of-type(13),section:nth-of-type(14){padding-top:30px}
+ section:nth-of-type(13) .evidence-strip,section:nth-of-type(14) .evidence-strip{margin:18px 0 8px}
+ section:nth-of-type(13) .evidence-strip div,section:nth-of-type(14) .evidence-strip div{
+   display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+   padding:13px 16px;min-height:0}
+ section:nth-of-type(13) .evidence-strip b,section:nth-of-type(14) .evidence-strip b{
+   font-size:19px;line-height:1.3;margin:0;flex:0 1 auto}
+ section:nth-of-type(13) .evidence-strip span,section:nth-of-type(14) .evidence-strip span{
+   font-size:10px;line-height:1.65;letter-spacing:.16em;text-align:right;flex:1 1 auto}
+
+ /* 5) covenant signature: stacked fields, no mid-field wrap */
+ .covenant .sig{display:block;font-size:9.5px;letter-spacing:.05em;line-height:2.6;
+   margin-top:28px;padding-top:14px;white-space:normal}
+}
 </style></head><body><main><div class="wrap">
 
 <header class="cover">
@@ -237,7 +458,7 @@ table tr:nth-child(2) td,table tr:nth-child(3) td,table tr:nth-child(4) td{backg
 <tr><td>Your own name and credential</td><td>Speaking for the League or a seated head</td></tr></table>
 <p>Every clip captioned. Every card alt-texted. Plain-language summary in every section. Accessibility is not an edition; it is the standard.</p></section>
 
-<section><div class="folio"><span>§6 · Report</span><span>Verb one</span></div><span class="ghost">6</span>
+<section id="report"><div class="folio"><span>§6 · Report</span><span>Verb one</span></div><span class="ghost">6</span>
 <p class="kick">Ten minutes</p><h2>Report it <em>right,</em> once, on the record.</h2>
 <ol>
 <li>Find the exact content. Open it; do not report a screenshot of a screenshot.</li>
@@ -252,13 +473,13 @@ table tr:nth-child(2) td,table tr:nth-child(3) td,table tr:nth-child(4) td{backg
 <h3>Intake sends five things</h3>
 <p>URL · handle · timestamp · exact quote · screenshot. Plus your report case number and, later, the outcome. Intake data is minimized, never sold, and retained only for the case record.</p></section>
 
-<section><div class="folio"><span>§7 · Share</span><span>Verb two</span></div><span class="ghost">7</span>
+<section id="share"><div class="folio"><span>§7 · Share</span><span>Verb two</span></div><span class="ghost">7</span>
 <p class="kick">Two minutes</p><h2>Share the card, <em>not your paraphrase.</em></h2>
 <p>The composer holds pre-cleared cards and captioned clips per case, in native shapes for every platform. Exact-quote cards only; disputed lines never ship. Add your own sentence above the card if you wish — never inside the quote. Link the landing and scoreboard, not screenshots of screenshots.</p>
 <p>Verified channels only are printed in this kit: LinkedIn <b>/company/baadl</b> and YouTube <b>@baadlusa</b>, with the Facebook Page under the full League name. Any account claiming this name elsewhere is not ours until it appears at e5enclave.com/baadl.</p>
 <p>Responders answer the curious with receipts and the link. Do not debate subjects. Do not feed rooms. Escalate high-visibility misinformation through intake.</p></section>
 
-<section><div class="folio"><span>§8 · Write</span><span>Verb three</span></div><span class="ghost">8</span>
+<section id="write"><div class="folio"><span>§8 · Write</span><span>Verb three</span></div><span class="ghost">8</span>
 <p class="kick">Fifteen minutes</p><h2>One page. One ask. <em>One deadline.</em></h2>
 <p>Anatomy of a League-grade letter: the specific act, the exact quote, the policy or law frame, the specific ask, the deadline, the consequence of silence, and the right of reply. No threats. No false statements — in federal correspondence above all.</p>
 <table><tr><th>Tier</th><th>Who writes</th><th>Targets</th></tr>
@@ -300,7 +521,7 @@ table tr:nth-child(2) td,table tr:nth-child(3) td,table tr:nth-child(4) td{backg
 <li>Materials: kits, tear sheets, scoreboard printout.</li>
 <li>Run of show: evidence first; one verb completed before adjournment.</li>
 <li>Follow-up: letters counted, reports logged.</li>
-<li>Report back through intake. No confrontation events, ever.</li></ol></section>
+<li>Report back through intake. No confrontation events, ever.</li></ol><div class="pull">By written permission. Listed only with written consent.</div></section>
 
 <section><div class="folio"><span>§11 · Lineage and stations</span><span>Gated, honestly</span></div><span class="ghost">11</span>
 <p class="kick">Depth</p><h2>Introduced here. <em>Opened when ready.</em></h2>
@@ -312,11 +533,11 @@ table tr:nth-child(2) td,table tr:nth-child(3) td,table tr:nth-child(4) td{backg
 <section><div class="folio"><span>§12 · Support without capture</span><span>Money rules</span></div><span class="ghost">12</span>
 <p class="kick">Anti-dependence</p><h2>No ask under this name. <em>Printed plainly.</em></h2>
 <p>This edition makes no donation appeal under the League name. That restraint is itself the credibility move. The operating truth is owned infrastructure and volunteer labor; the future finance doctrine is no single source over ten percent, no funder veto, reserve before hires, and the scoreboard never for sale.</p>
-<p>What you can give now: time, reports, letters, hubs, archive labor. That is not a lesser gift. It is the apparatus.</p></section>
+<p>What you can give now: time, reports, letters, hubs, archive labor. That is not a lesser gift. It is the apparatus.</p><div class="evidence-strip"><div><b>Time</b><span>Reports · letters</span></div><div><b>Hubs</b><span>Archive labor</span></div><div><b>The apparatus</b><span>Owned infrastructure · volunteer labor</span></div></div></section>
 
 <section><div class="folio"><span>§13 · Art, music, and the record</span><span>Culture corps</span></div><span class="ghost">13</span>
 <p class="kick">The record, beautifully kept</p><h2>Evidence deserves <em>craft.</em></h2>
-<p>Quote-card art, captioned film, music, and permission-first public art carry the record further than outrage ever will. Bespoke marks only; palette law holds; subjects' words exact; no dehumanizing depiction; credit and consent for every contributor.</p></section>
+<p>Quote-card art, captioned film, music, and permission-first public art carry the record further than outrage ever will. Bespoke marks only; palette law holds; subjects' words exact; no dehumanizing depiction; credit and consent for every contributor.</p><div class="evidence-strip"><div><b>Quote-card art</b><span>Subjects' words exact</span></div><div><b>Captioned film</b><span>Palette law holds</span></div><div><b>Music</b><span>Credit and consent</span></div></div></section>
 
 <section><div class="folio"><span>§14 · The ladder</span><span>Advancement</span></div><span class="ghost">14</span>
 <p class="kick">Earned, and removable</p><h2>Village to station <em>to table.</em></h2>
@@ -335,7 +556,7 @@ table tr:nth-child(2) td,table tr:nth-child(3) td,table tr:nth-child(4) td{backg
 <li>Legal literacy, not legal advice: truth and exact quotes are the defamation shield; false statements carry real risk; clip use follows fair-use discipline.</li>
 <li>Targeted people first: consent before documenting anyone's story. No trauma mining for content.</li>
 <li>False reports, private-data handling, threats, or speaking for the League ends village standing. The appeal path is named at intake.</li>
-</ul></section>
+</ul><div class="pull">Truth and exact quotes are the defamation shield.</div></section>
 
 <section><div class="folio"><span>§16 · What we stand for</span><span>Pillars</span></div><span class="ghost">16</span>
 <p class="kick">Doctrine</p><h2>Twelve pillars, <em>measured by outcomes.</em></h2>
@@ -368,4 +589,4 @@ table tr:nth-child(2) td,table tr:nth-child(3) td,table tr:nth-child(4) td{backg
 
 <div class="tearoff"><p class="cap" style="color:#1d4ed8">Tear off · keep · begin today</p><b>Report. Share. Write.</b><p>Exact quote. Exact policy. Exact timestamp. One verb today — e5enclave.com/baadl/village-kit</p><p>Black American Anti-Defamation League — a coalition coordinated by E5 Enclave Inc.</p></div><div class="colophon"><svg class="seal" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="#c9d2e0" stroke-width="2"/><circle cx="50" cy="50" r="38" fill="none" stroke="#3b82f6" stroke-width="1.5"/><path d="M14 50 L30 50 L37 28 L44 72 L50 50 L58 34 L64 64 L70 50 L86 50" fill="none" stroke="#f2ead8" stroke-width="2.5"/></svg><p class="kick">Verified channels · Edition colophon</p><b>Report. Share. Write.</b><p>LinkedIn /company/baadl · YouTube @baadlusa · Facebook under the full League name<br>THE VILLAGE KIT · First edition · December 31, 2026<br>Black American Anti-Defamation League — a coalition coordinated by E5 Enclave Inc.<br>Corrections are published, never hidden · e5enclave.com/baadl/village-kit</p></div><p style="margin-top:26px;text-align:center"><a class="cta" href="https://e5enclave.com/baadl/">Report · Share · Write</a></p></section>
 
-</div></main></body></html>
+</div><nav class="thumbbar" aria-label="The three verbs"><a href="#report">Report</a><a href="#share">Share</a><a href="#write">Write</a></nav></main></body></html>
