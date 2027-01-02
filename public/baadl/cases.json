@@ -1,0 +1,387 @@
+{
+  "as_of": "2027-01-02T00:28:00Z",
+  "cases": [
+    {
+      "archive": {
+        "as_of": "2027-01-02T00:28:00Z",
+        "hours_preserved": 234.6,
+        "note": "Ludwig archive preserved 52 rooms / 234.6h; transcription is the moving number — update rooms_transcribed + as_of here and every surface follows. Any other N/52 on a public surface is stale by definition.",
+        "rooms_preserved": 52,
+        "rooms_total": 52,
+        "rooms_transcribed": 17,
+        "transcribed_fraction": "17/52"
+      },
+      "audio": {
+        "clip": "clip-852",
+        "duration": "8:52",
+        "m4a_url": "https://e5enclave.com/baadl/case-001/clip-852.m4a",
+        "mp3_url": "https://e5enclave.com/baadl/case-001/clip-852.mp3",
+        "status": "live",
+        "verified": "2027-01-02 (HEAD 200, audio/mp4 + audio/mpeg)"
+      },
+      "deadlines": {
+        "accounting": "2027-01-07",
+        "acknowledgment": "2027-01-06",
+        "derivation": "Filed Fri Jan 1, 2027; acknowledgment three business days after window close (Jan 6), accounting the first business day after (Jan 7). Wave 1 invitation deadline Jan 8 is separate.",
+        "silence_rule": "Silence past deadline is recorded, escalated to congressional oversight, and published in the registry accounting — by name and by days.",
+        "wave1_answer_by": "2027-01-08"
+      },
+      "featured": true,
+      "featured_rank": 1,
+      "filings": [
+        {
+          "channel": "https://civilrights.justice.gov/report/",
+          "filed": "2027-01-01",
+          "front": 1,
+          "recipient": "DOJ Civil Rights Division",
+          "reference": "889853-KRF",
+          "status": "filed"
+        },
+        {
+          "channel": "https://tips.fbi.gov",
+          "filed": "2027-01-01",
+          "front": 1,
+          "recipient": "FBI",
+          "reference": null,
+          "status": "filed"
+        },
+        {
+          "channel": "online HSI tip form via https://www.ice.gov/contact",
+          "filed": "2027-01-01",
+          "front": 1,
+          "recipient": "DHS / Homeland Security Investigations",
+          "reference": null,
+          "status": "filed"
+        },
+        {
+          "channel": "in-product hateful-conduct reports + Help Center abuse form",
+          "filed": "2027-01-01",
+          "front": 4,
+          "recipient": "X",
+          "reference": null,
+          "status": "filed"
+        },
+        {
+          "channel": "support@buymeacoffee.com + help-center report-a-page form",
+          "filed": "2027-01-01",
+          "front": 4,
+          "recipient": "Buy Me a Coffee",
+          "reference": null,
+          "status": "filed"
+        }
+      ],
+      "headline": "They said it out loud. For hours.",
+      "id": "case-001",
+      "metrics": {
+        "cohost_seat_checks": "27/27",
+        "fronts_of_demand": 4,
+        "hosted_spaces_catalogued": 1721,
+        "hosted_spaces_note": "index count, not de-duplicated",
+        "listeners_ended_roster": 740,
+        "responses_entered": 0
+      },
+      "number": "001",
+      "reader_documents": [
+        {
+          "file": "01-dossiers-human-readable.html",
+          "n": "01",
+          "title": "Dossiers — human readable"
+        },
+        {
+          "file": "02-archive-mining-dossiers.html",
+          "n": "02",
+          "title": "Archive-mining dossiers"
+        },
+        {
+          "file": "03-dossiers-all-tracked.html",
+          "n": "03",
+          "title": "Dossiers — all tracked"
+        },
+        {
+          "file": "04-case-001.html",
+          "n": "04",
+          "title": "Case 001"
+        },
+        {
+          "file": "05-founding-brief.html",
+          "n": "05",
+          "title": "Founding brief"
+        },
+        {
+          "file": "dig-in.html",
+          "n": "dig-in",
+          "title": "Dig in — all five documents"
+        }
+      ],
+      "scoreboard_fronts": [
+        {
+          "addressed_to": "The agencies charged with homeland security and civil rights",
+          "demanded": "Assessment of the threats evidenced in Case 001; preservation of the full recording",
+          "front": 1,
+          "name": "Federal",
+          "status": "filed",
+          "status_line": "Filed Jan 1 · acknowledgment Jan 6"
+        },
+        {
+          "addressed_to": "Black advocacy institutions",
+          "demanded": "A specific public act, by a named date",
+          "front": 2,
+          "name": "Advocacy",
+          "status": "sent",
+          "status_line": "Wave 1 sent Jan 1 · answer by Jan 8"
+        },
+        {
+          "addressed_to": "Voices with platforms",
+          "demanded": "A specific public act, by a named date",
+          "front": 3,
+          "name": "Prominent figures",
+          "status": "prepared",
+          "status_line": "Prepared · not yet sent"
+        },
+        {
+          "addressed_to": "The platform; the public record",
+          "demanded": "Enforce stated policy; publish the record",
+          "front": 4,
+          "name": "Platform & press",
+          "status": "filed",
+          "status_line": "Filed Jan 1 · acknowledgment Jan 6"
+        }
+      ],
+      "slug": "case-001",
+      "space_date": "2026-12-31",
+      "space_id": "1peaJABPebkvRe",
+      "space_title": "New Year Resolution, Year in Review #2519 Brotherhood & Solidarity",
+      "status": "filed",
+      "subjects": [
+        {
+          "display": "Prophet_Ludwig",
+          "handle": "@Prof_Ludwig022",
+          "role": "host"
+        },
+        {
+          "display": "YOURREMEDY",
+          "handle": "@gormimi20",
+          "note": "Shown by X as unavailable under its hateful-profile policy yet functioning and repeatedly co-hosting; enforcement-gap exhibit. Seat held at 27 of 27 measured checks.",
+          "role": "co-host"
+        },
+        {
+          "display": "aappiah",
+          "handle": "@nanakojoadu",
+          "note": "Handle measured in the ended-state AudioSpace roster.",
+          "role": "main speaker"
+        }
+      ],
+      "summary": "A room of hundreds listened while men described what should be done to Black Americans — calmly, in turn, as a program. Read what was said, in verified quotes, and what happens next.",
+      "ticker_note": "7 verified lines, audio-checked; disputed lines excluded; no diarization — attribution grades travel with every quote, ticker and share text alike. The case page counts 8 exact quotes in its interactive layer; the ticker set is these 7. Reconcile here before either number changes.",
+      "ticker_quotes": [
+        {
+          "attribution": "verified against the audio",
+          "speaker": "aappiah · @nanakojoadu",
+          "t": "0:07",
+          "text": "buy them “for some crumbs and put them on farms and they’ll be worse than chattel slavery”"
+        },
+        {
+          "attribution": "verified against the audio",
+          "speaker": "aappiah · @nanakojoadu",
+          "t": "0:21",
+          "text": "“grind their teeth off”"
+        },
+        {
+          "attribution": "verified against the audio",
+          "speaker": "aappiah · @nanakojoadu",
+          "t": "0:51",
+          "text": "“You may be here 400 or 500 years. Sir, you’re not from here.”"
+        },
+        {
+          "attribution": "best-effort",
+          "speaker": "Host · @Prof_Ludwig022",
+          "t": "4:36",
+          "text": "“they will not come back from the incinerator… I can’t wait to see it happen”"
+        },
+        {
+          "attribution": "verified words; speaker split inferred",
+          "speaker": "Exchange",
+          "t": "6:56",
+          "text": "“broken down farm equipment”"
+        },
+        {
+          "attribution": "verified words; speaker split inferred",
+          "speaker": "Exchange",
+          "t": "7:32",
+          "text": "“feed the lions”"
+        },
+        {
+          "attribution": "verified words; speaker split inferred",
+          "speaker": "Exchange",
+          "t": "8:32",
+          "text": "give Somalis guns — “call it a tribal war”"
+        }
+      ],
+      "title": "Case 001 — Space #2519",
+      "urls": {
+        "case": "https://e5enclave.com/baadl/case-001/",
+        "landing": "https://e5enclave.com/baadl/",
+        "landing_featured_anchor": "https://e5enclave.com/baadl/#featured",
+        "landing_scoreboard_anchor": "https://e5enclave.com/baadl/#scoreboard",
+        "reader": "https://e5enclave.com/baadl/reader/",
+        "reader_case_doc": "https://e5enclave.com/baadl/reader/04-case-001.html",
+        "reader_dig_in": "https://e5enclave.com/baadl/reader/dig-in.html",
+        "reader_pdf": "https://e5enclave.com/baadl/reader/index.pdf"
+      },
+      "wave1": {
+        "answer_by": "2027-01-08",
+        "note": "Wave 1 invitations sent Jan 1; further invitations staged, none claimed sent without a verified address and a send receipt.",
+        "recipients_sent": [
+          "Kamau Franklin",
+          "Zeek Williams"
+        ],
+        "sent": "2027-01-01"
+      }
+    }
+  ],
+  "organization": {
+    "form": "coalition coordinated by E5 Enclave Inc.",
+    "founded": "2026-12-31",
+    "landing_url": "https://e5enclave.com/baadl/",
+    "motto": "Document. Challenge. Compel Response.",
+    "name": "Black American Anti-Defamation League",
+    "short": "BAADL"
+  },
+  "publish_gate": {
+    "allowlist": [
+      {
+        "pattern_id": "in-preparation-dossier",
+        "context_contains": "full treatment is in preparation",
+        "surfaces": [
+          "https://e5enclave.com/baadl/"
+        ],
+        "reason": "True survivor, provisional: same unpublished seven-part full treatment, stated beside the filed evidence. Strike when it ships or the phrase is retired.",
+        "review_by": "2027-01-08"
+      },
+      {
+        "context_contains": "Full treatment in preparation",
+        "pattern_id": "in-preparation-dossier",
+        "reason": "True survivor, provisional: the seven-part full treatment is genuinely unpublished; the filed case and reader stand on the 8:52 recording and say so in the same breath. Strike this entry the day the full treatment ships — or sooner if the desk rules the phrase itself retired.",
+        "review_by": "2027-01-08",
+        "surfaces": [
+          "https://e5enclave.com/baadl/",
+          "https://e5enclave.com/baadl/case-001/"
+        ]
+      },
+      {
+        "context_contains": "The Full Dossier",
+        "pattern_id": "in-preparation-dossier",
+        "reason": "True survivor, provisional: same unpublished full dossier, named as such beside the published breakdown. Same strike condition as above.",
+        "review_by": "2027-01-08",
+        "surfaces": [
+          "https://e5enclave.com/baadl/"
+        ]
+      },
+      {
+        "context_contains": "nothing sent by this ruling",
+        "pattern_id": "nothing-sent",
+        "reason": "True survivor: dated historical record of the Dec 31, 2026 coalition ruling inside the case document — accurate about that ruling, not a claim about the Jan 1 volley.",
+        "review_by": "2027-01-31",
+        "surfaces": [
+          "04-case-001.html"
+        ]
+      },
+      {
+        "context_contains": "nothing sent, posted, or filed without the founder",
+        "pattern_id": "nothing-sent",
+        "reason": "True survivor: the standing guardrail as written in the Dec 31 case record, quoted in the document that records it. Historical, dated, and still the rule for future sends.",
+        "review_by": "2027-01-31",
+        "surfaces": [
+          "04-case-001.html"
+        ]
+      },
+      {
+        "pattern_id": "stale-transcription-fraction",
+        "context_contains": "Transcribed Jan 1",
+        "surfaces": [
+          "02-archive-mining-dossiers.html"
+        ],
+        "reason": "True survivor: dated figure inside a document whose record line reads 'as of January 1, 2027, evening' — accurate for its date. Cure at next reader rebuild; headline strips without a date get no such pass.",
+        "review_by": "2027-01-08"
+      },
+      {
+        "pattern_id": "stale-transcription-fraction",
+        "context_contains": "at January 1 evening",
+        "surfaces": [
+          "02-archive-mining-dossiers.html"
+        ],
+        "reason": "True survivor: same dated Jan 1 evening transcription count, with its composition stated. Cure at next reader rebuild.",
+        "review_by": "2027-01-08"
+      }
+    ],
+    "checker": "stale-check.py",
+    "expected_present": [
+      {
+        "must_contain": "889853-KRF",
+        "surface_contains": "/baadl/",
+        "why": "DOJ record number is the filed receipt; landing and reader carry it."
+      },
+      {
+        "must_contain": "889853-KRF",
+        "surface_contains": "/baadl/reader/",
+        "why": "Reader carries the filed ledger."
+      }
+    ],
+    "gate_script": "publish-gate.sh",
+    "live_surfaces": [
+      "https://e5enclave.com/baadl/",
+      "https://e5enclave.com/baadl/case-001/",
+      "https://e5enclave.com/baadl/reader/",
+      "https://e5enclave.com/baadl/reader/dig-in.html",
+      "https://e5enclave.com/baadl/reader/04-case-001.html"
+    ],
+    "local_html_dirs": [
+      "../baadl-reader-final-2027-01-01"
+    ],
+    "stale_patterns": [
+      {
+        "id": "in-preparation-dossier",
+        "pattern": "(full (treatment|dossier)[^<]{0,60}in preparation|in preparation[^<]{0,60}(dossier|treatment))",
+        "why": "Pre-filing framing. The case is filed and the reader is live; 'in preparation' survives only where it names work genuinely unpublished (allowlist, narrow context, review date)."
+      },
+      {
+        "id": "stale-transcription-fraction",
+        "pattern": "\\b(?!17/52\\b)\\d+/52\\b",
+        "why": "Registry archive.transcribed_fraction is 17/52 as of 2027-01-02T00:28Z. Any other N/52 (14/52 was the Jan 1 figure) is stale. When transcription advances, update the registry fraction and this pattern's lookahead together."
+      },
+      {
+        "id": "stale-transcription-derived",
+        "pattern": "\\b38 left\\b",
+        "why": "Derived from the superseded 14/52 (52-14). At 17/52 the remainder is 35 left / 33%. Update this pattern with the fraction whenever transcription advances."
+      },
+      {
+        "id": "nothing-sent",
+        "pattern": "nothing (was |has been )?sent",
+        "why": "The volley was filed Jan 1, 2027. 'Nothing sent' was cured once already as a contradiction; it survives only as dated historical record (allowlist)."
+      },
+      {
+        "id": "awaiting-filing",
+        "pattern": "awaiting filing|filing (is )?awaited|to be filed",
+        "why": "Status is filed. Pre-filing language on a public surface contradicts the filed ledger."
+      },
+      {
+        "id": "demand-framed",
+        "pattern": "demand (is|was) (being )?framed|framing the demand",
+        "why": "The demand is filed with a deadline, not being framed. Internal process language does not ship."
+      },
+      {
+        "id": "chairman-internal",
+        "pattern": "\\bChairman\\b",
+        "why": "Internal title. Public surfaces carry the institution's voice, never internal forms of address."
+      },
+      {
+        "id": "orphan-attribute",
+        "pattern": "(?<=[\\s>])=\"[^\"]*\"",
+        "why": "Orphan HTML attribute (a value with no attribute name, e.g. =\"ghost\") — broken markup that shipped once; the gate keeps it out."
+      }
+    ]
+  },
+  "registry": "baadl-evergreen-case-registry",
+  "single_source_rule": "Every public BAADL surface (landing featured/archive/scoreboard/ticker, reader, case page) renders from this file. A number, date, status, quote, or URL changes here first; surfaces are then regenerated or cured to match. stale-check.py enforces the match and fails the publish gate on drift.",
+  "version": 1
+}
