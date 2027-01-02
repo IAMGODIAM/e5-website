@@ -1,0 +1,301 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Case 001 · three records, one ledger — Black American Anti-Defamation League, coordinated by E5 Enclave Inc.">
+<title>Dossiers — All Tracked Nodes — BAADL</title><style>
+:root{--onyx:#06080e;--panel:#0c1222;--silver:#c7cedb;--silver2:#8f9bb3;
+--royal:#2456e6;--royal2:#6f9bff;--bone:#f2ecdf;--line:#2a3d6e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--bone);font:19px/1.74 Georgia,'Times New Roman',serif;
+-webkit-text-size-adjust:100%;background:
+radial-gradient(1200px 560px at 88% -120px,rgba(36,86,230,.5),transparent 62%),
+radial-gradient(900px 500px at -12% 30%,rgba(36,86,230,.22),transparent 60%),
+radial-gradient(700px 420px at 55% 108%,rgba(36,86,230,.16),transparent 65%),
+repeating-linear-gradient(0deg,rgba(199,206,219,.04) 0 1px,transparent 1px 36px),
+repeating-linear-gradient(90deg,rgba(199,206,219,.03) 0 1px,transparent 1px 36px),
+linear-gradient(180deg,#04060a,#070a13 40%,#04060a)}
+a{color:var(--royal2)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px 90px}
+.top{position:sticky;top:0;z-index:30;background:rgba(4,6,10,.93);
+backdrop-filter:blur(16px);border-bottom:1px solid var(--line);
+box-shadow:0 12px 34px rgba(0,0,0,.55)}
+.topin{max-width:1060px;margin:auto;padding:13px 20px;display:flex;
+justify-content:space-between;align-items:center;gap:14px;
+font:800 12px/1.3 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;
+color:var(--silver)}
+.top a{text-decoration:none;color:var(--bone)}
+.chrome{background:linear-gradient(178deg,#fff 0%,#d7deeb 26%,#8b97ad 47%,
+#f4f7fc 54%,#a7b2c6 74%,#e8edf6 100%);-webkit-background-clip:text;
+background-clip:text;color:transparent;filter:drop-shadow(0 2px 1px rgba(0,0,0,.85))
+drop-shadow(0 10px 26px rgba(111,155,255,.28))}
+.hero{position:relative;overflow:hidden;margin-top:28px;border-radius:30px;
+border:1px solid #4668bd;outline:1px solid rgba(199,206,219,.55);outline-offset:-11px;
+padding:52px 34px 36px;background:
+linear-gradient(118deg,rgba(255,255,255,.14),transparent 34%,rgba(255,255,255,.05) 52%,transparent 68%),
+radial-gradient(760px 420px at 92% 0%,rgba(111,155,255,.5),transparent 62%),
+linear-gradient(150deg,rgba(36,86,230,.42),rgba(10,15,28,.97) 55%,rgba(199,206,219,.16));
+box-shadow:0 34px 90px rgba(0,0,0,.66),inset 0 2px 0 rgba(255,255,255,.5),
+inset 0 -18px 44px rgba(0,0,0,.55)}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:
+linear-gradient(105deg,transparent 30%,rgba(255,255,255,.13) 45%,transparent 60%);
+background-size:260% 100%;animation:sheen 9s ease-in-out infinite}
+@keyframes sheen{0%,100%{background-position:120% 0}50%{background-position:-60% 0}}
+@media(prefers-reduced-motion:reduce){.hero:after{animation:none}}
+.hero .art{position:absolute;right:10px;top:50%;transform:translateY(-50%);
+width:min(380px,38%);opacity:.96;pointer-events:none;
+filter:drop-shadow(0 22px 44px rgba(0,0,0,.6))}
+.hero>*{position:relative;z-index:2}
+.hero.flip .art{right:auto;left:-56px}
+.hero.center{text-align:center}
+.hero.center .art{right:50%;transform:translate(50%,-50%);opacity:.34;width:min(620px,96%)}
+.hero.center .meta,.hero.center .kicker{justify-content:center}
+.kicker{display:flex;align-items:center;gap:14px;font:900 12px/1.5 system-ui;
+letter-spacing:.3em;text-transform:uppercase;color:#b9cfff;
+text-shadow:0 0 22px rgba(111,155,255,.8)}
+.kicker:before,.kicker:after{content:"";height:2px;width:44px;
+background:linear-gradient(90deg,transparent,#c7cedb,#6f9bff)}
+.kicker:after{background:linear-gradient(90deg,#6f9bff,#c7cedb,transparent)}
+h1{font-size:clamp(46px,9vw,80px);line-height:.96;letter-spacing:-.028em;
+margin:22px 0 18px;font-weight:900;max-width:62%}
+.hero.center h1{max-width:100%}
+.sub{font-size:clamp(21px,4.4vw,28px);line-height:1.34;color:#e6ebf5;
+font-style:italic;margin:0;max-width:58%;text-shadow:0 2px 14px rgba(0,0,0,.8)}
+.hero.center .sub{max-width:88%;margin:auto}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px;
+font:800 12px system-ui;letter-spacing:.1em;text-transform:uppercase}
+.pill{border:1px solid #4668bd;padding:10px 15px;border-radius:999px;color:var(--silver);
+background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(17,26,48,.88) 55%);
+box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 8px 20px rgba(0,0,0,.45)}
+.pill b{color:#fff}
+.ledger{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0}
+.ledger .cell{border-top:4px solid rgba(242,236,223,.75);position:relative;overflow:hidden;border:1px solid #4668bd;
+border-radius:20px;padding:22px 18px;text-align:center;background:
+linear-gradient(160deg,rgba(111,155,255,.34),rgba(9,13,24,.96) 58%);
+box-shadow:inset 0 2px 0 rgba(255,255,255,.5),0 20px 44px rgba(0,0,0,.5)}
+.ledger b{display:block;font:900 clamp(34px,7vw,54px)/1 Georgia,serif}
+.ledger span{font:800 11px system-ui;letter-spacing:.2em;text-transform:uppercase;
+color:#b9cfff}
+.notice{margin:30px 0;padding:24px 26px;border:1px solid #4668bd;
+border-left:8px solid var(--royal);border-radius:20px;font-size:17.5px;background:
+linear-gradient(135deg,rgba(36,86,230,.3),rgba(11,16,30,.95));
+box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 22px 50px rgba(0,0,0,.5)}
+.notice strong{color:#fff}.notice p{margin:.4em 0}
+.toc{border-top:4px solid rgba(242,236,223,.75);margin:34px 0;padding:26px;border:1px solid var(--line);border-radius:22px;
+background:linear-gradient(165deg,rgba(36,86,230,.2),rgba(10,15,28,.94));
+box-shadow:inset 0 1px 0 rgba(199,206,219,.4),0 22px 50px rgba(0,0,0,.48);
+counter-reset:toc}
+.toc h2{margin:0 0 14px!important;font:900 14px system-ui!important;
+letter-spacing:.3em;text-transform:uppercase;color:var(--silver);
+border:0!important;background:none!important;padding:0!important}
+.toc a{counter-increment:toc;display:flex;align-items:center;gap:16px;
+padding:12px 2px;border-top:1px solid rgba(42,61,110,.7);text-decoration:none;
+color:var(--bone);font-size:18.5px;line-height:1.35}
+.toc a:before{content:counter(toc,decimal-leading-zero);flex:0 0 46px;height:46px;
+display:grid;place-items:center;border-radius:50%;color:#07090f;
+font:900 14px system-ui;border:1px solid #dbe6ff;
+background:radial-gradient(circle at 32% 26%,#fff,#c7cedb 38%,#77839a 72%,#e8edf6);
+box-shadow:inset 0 2px 3px rgba(255,255,255,.9),0 8px 18px rgba(0,0,0,.55)}
+.toc a span{flex:1}
+main{counter-reset:sec}
+main h2{counter-increment:sec;position:relative;font-size:clamp(32px,6.4vw,48px);
+line-height:1.08;margin:72px 0 20px;padding:34px 0 16px 22px;letter-spacing:-.02em;
+border-left:9px solid var(--royal);border-top:1px solid var(--line);
+background:linear-gradient(90deg,rgba(36,86,230,.28),transparent 68%)}
+main h2:before{content:counter(sec,decimal-leading-zero);position:absolute;
+right:0;top:-6px;font:900 clamp(64px,13vw,118px)/1 Georgia,serif;color:transparent;
+-webkit-text-stroke:1.5px rgba(157,189,255,.34);pointer-events:none}
+main h3{font-size:26px;line-height:1.25;margin:42px 0 12px;color:#fff}
+main h4{font:900 15px system-ui;letter-spacing:.18em;text-transform:uppercase;
+color:#9dbdff;margin:32px 0 10px}
+main h2+p::first-letter{font-size:3.1em;line-height:.86;float:left;
+padding:6px 12px 0 4px;font-weight:900;color:#dbe6ff;
+text-shadow:0 3px 0 #2456e6,0 12px 26px rgba(0,0,0,.7)}
+p{margin:0 0 1.08em}strong{color:#fff}em{color:var(--silver)}
+code{font:15px ui-monospace,monospace;color:#cfe0ff;background:#101a33;
+padding:2px 7px;border-radius:6px;overflow-wrap:anywhere}
+ul,ol{padding-left:1.35em;margin:0 0 1.25em}li{margin:.52em 0}
+li::marker{color:var(--royal2);font-weight:900}
+blockquote{position:relative;margin:32px 0;padding:30px 30px 26px 64px;
+border:1px solid #4668bd;border-left:8px solid var(--royal);
+border-radius:0 22px 22px 0;font-size:21.5px;line-height:1.56;background:
+linear-gradient(140deg,rgba(36,86,230,.32),rgba(12,18,34,.96) 60%);
+box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 24px 54px rgba(0,0,0,.52)}
+blockquote:before{content:"\201C";position:absolute;left:16px;top:2px;
+font:900 74px Georgia,serif;color:#9dbdff;text-shadow:0 4px 18px rgba(36,86,230,.8)}
+hr{border:0;height:2px;margin:50px 0;background:linear-gradient(90deg,
+transparent,#c7cedb,#2456e6,#c7cedb,transparent)}
+.tablewrap{overflow-x:auto;margin:28px -4px;border:1px solid #4668bd;
+border-radius:18px;background:rgba(9,13,24,.96);-webkit-overflow-scrolling:touch;
+box-shadow:0 24px 54px rgba(0,0,0,.5)}
+table{border-collapse:collapse;min-width:700px;width:100%;
+font:16px/1.52 system-ui,sans-serif}
+th{color:#fff;text-align:left;padding:16px;background:
+linear-gradient(180deg,#2c4fa3,#16264d);letter-spacing:.04em;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+td{padding:15px 16px;border-top:1px solid var(--line);vertical-align:top;color:#ece5d6}
+tr:nth-child(even) td{background:rgba(36,86,230,.09)}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin:32px 0}
+.card{position:relative;overflow:hidden;display:block;text-decoration:none;
+color:var(--bone);padding:28px;border:1px solid #4668bd;border-radius:24px;background:
+linear-gradient(155deg,rgba(111,155,255,.3),rgba(10,15,28,.97) 56%,rgba(199,206,219,.12));
+box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 26px 58px rgba(0,0,0,.55)}
+.card .ghost{position:absolute;right:8px;top:-18px;font:900 110px Georgia,serif;
+color:transparent;-webkit-text-stroke:1.5px rgba(157,189,255,.4)}
+.card .n{font:900 12px system-ui;letter-spacing:.3em;color:#9dbdff}
+.card h3{margin:14px 0 9px;font-size:29px;line-height:1.14;position:relative}
+.card p{color:var(--silver);font-size:17px;margin:0;position:relative}
+.card .go{margin-top:18px;color:#9dbdff;font:800 14px system-ui;letter-spacing:.06em}
+.c0{grid-column:span 6;padding:40px}.c0 h3{font-size:clamp(34px,6vw,50px);max-width:80%}
+.c1{grid-column:span 3}.c2{grid-column:span 3;transform:translateY(18px)}
+.c3{grid-column:span 2}.c4{grid-column:span 4}
+.clocks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:30px 0}
+.clock{border:1px solid #4668bd;border-radius:22px;padding:26px;text-align:center;
+background:radial-gradient(420px 220px at 50% -40px,rgba(111,155,255,.45),transparent),
+linear-gradient(165deg,rgba(36,86,230,.3),rgba(9,13,24,.97));
+box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 24px 54px rgba(0,0,0,.52)}
+.clock b{display:block;font:900 clamp(38px,8vw,60px)/1 Georgia,serif}
+.clock span{font:800 12px system-ui;letter-spacing:.22em;text-transform:uppercase;color:#b9cfff}
+.hero.monument{border-radius:8px;outline-offset:-16px;padding:76px 40px 48px;
+border-top:6px solid #f2ecdf;border-bottom:6px solid #f2ecdf}
+.hero.monument .art{width:min(480px,46%)}
+.hero.monument h1{font-size:clamp(58px,10vw,104px)}
+.limitline{font:600 15.5px/1.6 system-ui,sans-serif;color:var(--silver);
+border-left:5px solid #f2ecdf;padding:4px 0 4px 16px;margin:0 0 8px}
+.kicker:before,.kicker:after{background:linear-gradient(90deg,transparent,#f2ecdf,#6f9bff)}
+main h2:before{-webkit-text-stroke:1.5px rgba(242,236,223,.4);right:6px}
+.card{border-top:4px solid rgba(242,236,223,.75)}
+.foot{margin-top:80px;padding-top:26px;border-top:1px solid var(--line);
+color:var(--silver2);font:14.5px/1.65 system-ui}
+@media(max-width:640px){
+ body{font-size:18px;line-height:1.7}.wrap{padding:0 16px 76px}
+ .topin span{display:none}
+ .hero{padding:34px 20px 26px;display:flex;flex-direction:column;border-top:5px solid #f2ecdf}
+ .hero .kicker{order:1}.hero h1{order:2}.hero .sub{order:3}
+ .hero .art{order:4;display:block;position:relative;width:82%;right:auto;top:auto;bottom:auto;transform:none;opacity:1;margin:22px auto 4px}
+ .hero .meta{order:5;justify-content:center}
+ .hero.monument{padding:44px 20px 30px}.hero.monument .art{width:72%}
+ h1{font-size:clamp(38px,11vw,52px);margin:16px 0 12px}
+ .sub{font-size:19px}
+ .meta{margin-top:20px;gap:7px;max-width:100%}.pill{font-size:10px;padding:7px 10px;white-space:nowrap}
+ .ledger{margin:20px 0 14px}.ledger .cell{padding:13px 6px}
+ .hero.center .art{opacity:.26;bottom:auto;top:50%;transform:translate(50%,-50%)}
+ .kicker{font-size:10.5px;letter-spacing:.16em;white-space:nowrap}
+ .kicker:before,.kicker:after{width:20px}
+ .notice{padding:17px 19px;font-size:15.5px;line-height:1.58;margin:20px 0}
+ .pill{padding:8px 13px}
+ h1{max-width:100%}.sub{max-width:100%}
+ .ledger{gap:9px;grid-template-columns:1.35fr 1fr 1fr}.ledger .cell{padding:16px 8px}.ledger span{font-size:9px;letter-spacing:.05em;line-height:1.35;display:block}
+ .ledger b{font-size:clamp(24px,8vw,34px);white-space:nowrap}
+ .mosaic{grid-template-columns:1fr}.c0,.c1,.c2,.c3,.c4{grid-column:span 1;transform:none}
+ .clocks{grid-template-columns:1fr 1fr;gap:10px}.clock{padding:18px 10px}
+ table{min-width:620px}blockquote{font-size:19.5px;padding-left:52px}
+ main h2{padding-left:16px}}
+@media print{@page{size:Letter;margin:.5in}.top{display:none}
+ body{background:#06080e!important;-webkit-print-color-adjust:exact;
+ print-color-adjust:exact;font-size:11.5pt;line-height:1.55}
+ .wrap{max-width:none;padding:0}.hero{padding:34px 26px 26px}
+ .hero:after{animation:none}h1{font-size:40pt}
+ main h2{font-size:23pt;margin-top:36px;break-after:avoid}
+ main h3{break-after:avoid}.tablewrap{overflow:visible}
+ table{min-width:0;font-size:9pt}.toc a{font-size:11pt}
+ .card,.clock,.ledger .cell,blockquote{break-inside:avoid}
+ .c2{transform:none}}
+
+html,body{overflow-x:clip}
+body,a,code,td,th,li,p,h1,h2,h3{overflow-wrap:anywhere}
+a,code{word-break:break-word}
+table{max-width:100%}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:repeating-linear-gradient(90deg,rgba(111,155,255,.06) 0 1px,transparent 1px 72px),radial-gradient(820px 480px at 88% -6%,rgba(111,155,255,.34),transparent 62%),linear-gradient(180deg,transparent 70%,rgba(36,86,230,.16))}
+.wrap{position:relative;z-index:2}
+@media(max-width:640px){.topin{flex-wrap:wrap}table{display:block;overflow-x:auto}}
+@media print{body::before{display:none}}
+
+.hero{background:repeating-radial-gradient(circle at 90% 6%,rgba(157,189,255,.16) 0 1px,transparent 1px 24px),linear-gradient(158deg,#0a1736,#03050b 72%)}
+.hero .art{filter:drop-shadow(0 26px 44px rgba(0,0,0,.65))}
+.hero .sub{background:linear-gradient(100deg,rgba(4,7,14,.78),rgba(4,7,14,.35));border-left:4px solid #f2ecdf;padding:12px 18px;border-radius:0 16px 16px 0}
+.cell:nth-child(1){background:linear-gradient(150deg,rgba(255,255,255,.22),rgba(8,12,24,.95) 58%)}
+.cell:nth-child(2){background:repeating-linear-gradient(0deg,rgba(242,236,223,.09) 0 1px,transparent 1px 20px),linear-gradient(160deg,#12265c,#05080f)}
+.cell:nth-child(3){background:radial-gradient(220px 120px at 50% 0%,rgba(111,155,255,.55),transparent),linear-gradient(165deg,#0b1738,#04060c)}
+@media(max-width:640px){.hero .art{width:100%}}
+@media print{.hero{background:linear-gradient(160deg,#14224a,#070a13)!important}}
+
+</style></head><body>
+<header class="top"><div class="topin"><a href="index.html">← BAADL Reader</a>
+<span>Document · Challenge · Compel response</span><svg width="30" height="36" viewBox="0 0 34 40" aria-hidden="true"><path d="M17 1 31 6v13c0 10-6 16-14 20C9 35 3 29 3 19V6Z" fill="rgba(36,86,230,.35)" stroke="#c7cedb" stroke-width="2.4"/><path d="M17 7v24M8 13h18" stroke="#f2ecdf" stroke-width="2.4"/></svg></div></header>
+<div class="wrap"><section class="hero "><svg class="art" viewBox="0 0 660 440" aria-hidden="true"><defs><linearGradient id="chr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".28" stop-color="#aeb9cc"/><stop offset=".5" stop-color="#eef2f8"/><stop offset=".72" stop-color="#77839a"/><stop offset="1" stop-color="#dfe6f2"/></linearGradient><linearGradient id="roy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f9bff"/><stop offset=".55" stop-color="#2456e6"/><stop offset="1" stop-color="#0d2a75"/></linearGradient></defs><circle cx="330" cy="220" r="168" fill="none" stroke="url(#chr)" stroke-width="2" opacity=".6"/><circle cx="330" cy="220" r="104" fill="none" stroke="#6f9bff" stroke-width="1.5" opacity=".6"/><line x1="330" y1="220" x2="150" y2="110" stroke="#6f9bff" stroke-width="2" opacity=".75"/><line x1="330" y1="220" x2="510" y2="100" stroke="#6f9bff" stroke-width="2" opacity=".75"/><line x1="330" y1="220" x2="120" y2="320" stroke="#6f9bff" stroke-width="2" opacity=".75"/><line x1="330" y1="220" x2="540" y2="330" stroke="#6f9bff" stroke-width="2" opacity=".75"/><line x1="330" y1="220" x2="330" y2="56" stroke="#6f9bff" stroke-width="2" opacity=".75"/><line x1="330" y1="220" x2="210" y2="386" stroke="#6f9bff" stroke-width="2" opacity=".75"/><line x1="330" y1="220" x2="460" y2="392" stroke="#6f9bff" stroke-width="2" opacity=".75"/><line x1="330" y1="220" x2="64" y2="214" stroke="#6f9bff" stroke-width="2" opacity=".75"/><line x1="330" y1="220" x2="596" y2="212" stroke="#6f9bff" stroke-width="2" opacity=".75"/><line x1="150" y1="110" x2="510" y2="100" stroke="#c7cedb" stroke-width="1.4" opacity=".55"/><line x1="510" y1="100" x2="120" y2="320" stroke="#c7cedb" stroke-width="1.4" opacity=".55"/><line x1="120" y1="320" x2="540" y2="330" stroke="#c7cedb" stroke-width="1.4" opacity=".55"/><line x1="540" y1="330" x2="330" y2="56" stroke="#c7cedb" stroke-width="1.4" opacity=".55"/><line x1="330" y1="56" x2="210" y2="386" stroke="#c7cedb" stroke-width="1.4" opacity=".55"/><line x1="210" y1="386" x2="460" y2="392" stroke="#c7cedb" stroke-width="1.4" opacity=".55"/><line x1="460" y1="392" x2="64" y2="214" stroke="#c7cedb" stroke-width="1.4" opacity=".55"/><line x1="64" y1="214" x2="596" y2="212" stroke="#c7cedb" stroke-width="1.4" opacity=".55"/><circle cx="330" cy="220" r="26" fill="#f2ecdf" stroke="#2456e6" stroke-width="4"/><circle cx="150" cy="110" r="17" fill="url(#chr)" stroke="#2456e6" stroke-width="4"/><circle cx="510" cy="100" r="17" fill="url(#chr)" stroke="#2456e6" stroke-width="4"/><circle cx="120" cy="320" r="15" fill="url(#chr)" stroke="#2456e6" stroke-width="4"/><circle cx="540" cy="330" r="15" fill="url(#chr)" stroke="#2456e6" stroke-width="4"/><circle cx="330" cy="56" r="13" fill="url(#chr)" stroke="#2456e6" stroke-width="4"/><circle cx="210" cy="386" r="12" fill="url(#chr)" stroke="#2456e6" stroke-width="4"/><circle cx="460" cy="392" r="12" fill="url(#chr)" stroke="#2456e6" stroke-width="4"/><circle cx="64" cy="214" r="11" fill="url(#chr)" stroke="#2456e6" stroke-width="4"/><circle cx="596" cy="212" r="11" fill="url(#chr)" stroke="#2456e6" stroke-width="4"/></svg>
+<div class="kicker">Black American Anti-Defamation League</div>
+<h1 class="chrome">Dossiers — All Tracked Nodes</h1><p class="sub">Case 001 · three records, one ledger</p>
+<div class="meta"><span class="pill"><b>Coordinated by</b> E5 Enclave Inc.</span>
+<span class="pill"><b>January 1, 2027</b></span>
+<span class="pill">Evidence-graded record</span></div></section>
+<div class="ledger"><div class="cell"><b class="chrome">1,722</b><span>Rooms indexed</span></div><div class="cell"><b class="chrome">6</b><span>Nodes tracked</span></div><div class="cell"><b class="chrome">0</b><span>Quotes invented</span></div></div><p class="limitline">Record as of January 1, 2027, evening, per the evidence ledger: December 7 NSM room complete; 14 of 52 transcribed, 38 remain (December 7 pull: 7,366/7,366 segments, hash-verified). Attribution not measured where stated; machine quotes unverified until checked against audio.</p>
+<nav class="toc"><h2>In this document</h2><a href="#method-three-records-one-ledger"><span>Method — three records, one ledger</span><b aria-hidden="true">›</b></a><a href="#1-prophet-ludwig-prof-ludwig022-alt-chain-the-stage-and-the-clock"><span>1. Prophet_Ludwig — @Prof_Ludwig022 (+ alt chain) — THE STAGE AND THE CLOCK</span><b aria-hidden="true">›</b></a><a href="#2-yourremedy-gormimi20-the-enforcement-gap"><span>2. YOURREMEDY — @gormimi20 — THE ENFORCEMENT GAP</span><b aria-hidden="true">›</b></a><a href="#3-aappiah-nanakojoadu-the-legitimating-voice"><span>3. aappiah — @nanakojoadu — THE LEGITIMATING VOICE</span><b aria-hidden="true">›</b></a><a href="#4-will-conti-williamconti21-the-text-curator"><span>4. Will Conti — @WilliamConti21 — THE TEXT CURATOR</span><b aria-hidden="true">›</b></a><a href="#5-beardvandamme-beardman-the-widest-bridge"><span>5. @BeardVanDamme (&quot;Beardman&quot;) — THE WIDEST BRIDGE</span><b aria-hidden="true">›</b></a><a href="#6-nsmcommander-burt-colucci-the-institution"><span>6. @NSMCommander / &quot;Burt Colucci&quot; — THE INSTITUTION</span><b aria-hidden="true">›</b></a><a href="#7-thewhitehub1488-the-branded-hub"><span>7. @TheWhiteHub1488 — THE BRANDED HUB</span><b aria-hidden="true">›</b></a><a href="#8-biglgwh-the-scale-node"><span>8. @BigLGWH — THE SCALE NODE</span><b aria-hidden="true">›</b></a><a href="#9-2519-roster-speakers-names-no-invented-lines"><span>9. #2519 ROSTER SPEAKERS — NAMES, NO INVENTED LINES</span><b aria-hidden="true">›</b></a><a href="#10-the-machine-whole-synthesis"><span>10. THE MACHINE, WHOLE — SYNTHESIS</span><b aria-hidden="true">›</b></a></nav><main><p><strong>Black American Anti-Defamation League, coordinated by E5 Enclave Inc. Filed 2027-01-01.</strong> <strong>Nothing sent. Public/self-disclosed evidence only. Disputed quotes held out entirely.</strong></p>
+<h2 id="method-three-records-one-ledger">Method — three records, one ledger</h2>
+<ul><li><strong>observation (systems/anatomy):</strong> the network dissected as a machine — each node&#x27;s organ function, connections, redundancy, what fails when the part is removed. Spread order already measured: BeardVanDamme bridge, NSMCommander institutional, Ludwig chain persistence, gormimi20 enforcement gap, WhiteHub/BigLGWH secondary.</li><li><strong>observation (patient detail/contradiction):</strong> &quot;just one more thing&quot; — the small inconsistency the subject left in plain sight: a bio disclaimer against his own titles, a passport claimed for self while birth is denied to others, an unavailable profile seated at the microphone.</li><li><strong>observation (obsessive observation):</strong> the birdwatcher&#x27;s patience — counts, timestamps, roster arithmetic, title typography, succession numbering. The detail nobody else bothered to write down is the one that closes the identification.</li></ul>
+<p><strong>Evidence grades, binding in every section:</strong> CLIP-VERIFIED (29 checked, 22 verified, 3 corrected, 3 disputed held out, 1 verified-in-substance) · MACHINE-ONLY (full-tape Whisper, 4,524 segments, no diarization, audio-verify before evidentiary use) · TITLE/BIO (subject&#x27;s own words, metadata-preserved) · MEASURED / SELF-CLAIM / INFERENCE / NOT MEASURED. Speaker named only where clip-verified or roster-measured. No legal name, residence, license, employer, or immigration status asserted for anyone — none is measured for any node except as graded below.</p>
+<p><strong>The room:</strong> Space #2519 <code>1peaJABPebkvRe</code>, Dec 31 2026, 9:29 AM EST, 4:48:32 wall, 740 listeners, 28–30 speakers. Full audio + transcript held. Peak severity 1:37–1:46 in-Space. Network scale: <strong>1,722 hosted Spaces indexed across six handles, not de-duplicated</strong> (Ludwig 256, gormimi20 327, BeardVanDamme 187, NSMCommander 116, WhiteHub 103, BigLGWH 733).</p>
+<p><strong>Honest headline before the dossiers:</strong> exact spoken quotes are measured for the #2519 principals (Ludwig, aappiah). For BeardVanDamme, NSMCommander, WhiteHub, BigLGWH, <strong>no spoken quote with timestamp is yet measured</strong> — archive index transcripts indexed but unavailable at check, December rooms replay=false, NSM Dec 7 pull complete January 1 (7,366/7,366 segments, hash-verified; transcription queued). Their dossiers prove who connects to whom, how often, under what titles. That gap is named, never papered over.</p>
+<hr>
+<h2 id="1-prophet-ludwig-prof-ludwig022-alt-chain-the-stage-and-the-clock">1. Prophet_Ludwig — @Prof_Ludwig022 (+ alt chain) — THE STAGE AND THE CLOCK</h2>
+<h3 id="identity">Identity</h3>
+<ul><li><strong>MEASURED:</strong> display Prophet_Ludwig, rest_id 2082634773835513856, created <strong>2026-07-30</strong>, 1,322 followers, <strong>6,305 tweets (~41/day, 154 days)</strong>, location field &quot;Reich&quot;, bio: &quot;You May Hate What I say , that don&#x27;t Make What I say Hateful . / Perspective is the Key to Life / The Prophet of Truth&quot;. Link buymeacoffee.com/sirludwig1q.</li><li><strong>Alt chain — 11 PROBABLE, none measured same-operator:</strong> @Sir_Ludwig__ (651 hosted indexed), @Sir_Ludwig10 (strongest historical, 4k followers, location &quot;Fatherland&quot;, BMC sirludwig0w), _04, _09, _11, _16, _17, _19, @sirludwig021 (display &quot;Prof.Ludwig022&quot;), and two underscore variants. Convergent: bio stem, name stem, BMC slug stem, sequential numbering. Ban-evasion is inference for platform assessment, not asserted fact. observation detail: Dec 21 2026, @Sir_Ludwig_11 on stage self-identifying as Ludwig&#x27;s backup — &quot;my other account&#x27;s on timeout for 12 hours&quot; (transcript-asserted). The chain is operational, not historical.</li><li><strong>Self-claims in-room, machine-only, probable host attribution:</strong> &quot;I&#x27;m German&quot; [0:17:50]; &quot;I&#x27;m not white. I&#x27;m German&quot; [1:15:00]; &quot;since I&#x27;m a dual citizen, America is also my home&quot; [1:15:10]; &quot;my passport says germany&quot; [1:16:58]; mother in Hitler Youth [3:29:34]. Citizenship NOT MEASURED. &quot;I&#x27;m in Illinois&quot; [1:08:19] probable, presence that day only; &quot;I&#x27;m in Chicago&quot; [2:05:25] unattributed across a transcript gap — held out.</li><li><strong>NOT MEASURED:</strong> legal name, residence, trade/employer/license, confirmed off-X account.</li></ul>
+<h3 id="most-egregious-clip-verified">Most egregious — clip-verified</h3>
+<ul><li>[clip 4:33–4:49] &quot;Listen, I wish they&#x27;d go. I know they will not come back from the incinerator in five seconds. They will grind all of them. They will use them as bait to catch some fishes. I can&#x27;t wait to see it happen. I just can&#x27;t wait.&quot;</li><li>[clip 4:59] &quot;Look, if I can team with the Jews for five seconds just to ostracize them, I&#x27;ll do it and back up right after.&quot;</li><li>[clip 5:07] &quot;Because they are destruction to humanity… They&#x27;re just a burden. They&#x27;re just a waste on the economy. They add no value.&quot;</li><li>Exchange lines verified as words, split inferred: &quot;broken down farm equipment&quot; [6:50], chains/profit [7:18, addressed <strong>to</strong> Appiah — consistent with host delivery], lions [7:32], Congo gold mines [7:44], &quot;America don&#x27;t love you and Africa don&#x27;t want you&quot; [8:06], Somali guns/&quot;tribal war&quot; [8:32].</li></ul>
+<h3 id="most-egregious-machine-only-archive-index-audio-verify-first">Most egregious — machine-only / archive index (audio-verify first)</h3>
+<ul><li>Enslavement cruise-liner pitch [1:34:20]: &quot;Apaya hear me out you got the connections in mother Africa / I got the connections in America… we&#x27;ll put the FBAs on the cruise liner… say that they&#x27;re getting a free trip to Africa / and then you be at the African end / and you sell them into slavery / and Mauritania or something. And then we split it.&quot; Most plan-shaped passage on tape; jocular frame, no step measured.</li><li>Citizenship-stripping [1:31:57]; &quot;2027 big kickoff for the fight back against the Jews&quot; [3:36:33]; defiance [3:02:03] &quot;You have to kill me to stop me… until our people win&quot;; [4:43:33] &quot;I&#x27;m going to continue to spread more hatred towards Jews and blacks… spread white power throughout the community.&quot;</li><li>Dec 17 co-host room: &quot;find a Jew that&#x27;s living in your area…&quot; monitoring advice [2:35:18]; depopulation/bioweapon conspiracies; prepper/firearms preparation [2:41:37].</li><li><strong>Negative findings:</strong> sedition §§2384/2385 NOT REACHED; abstract conditional doctrine, &quot;peaceful, if possible&quot;; no named government target, agreement, or operational step. §875(c) arguable; §241 nearest, evidence-short; §249/§3631/RICO NOT REACHED.</li></ul>
+<h3 id="pattern">Pattern</h3>
+<p>256 hosted indexed; series to <strong>#2519 on a 154-day-old account</strong> — arithmetic impossibility proving carried series/network count and alt succession (651 hosted on @Sir_Ludwig__ alone). Median session ~4h50m, later pulls to 13h08m; 52 Spaces #2457–#2518 landed Jan 1, 234.6 hours audio, transcription queue running. Titles in his own words: &quot;USA is Gay &amp; Jewish&quot;, &quot;National Socialist University / European Excellence&quot;, &quot;Do Jews Run the 🌎&quot;, &quot;black Problems White Solutions&quot;, &quot;Never Forget Never Forgive THE JEWS&quot;, &quot;MultiRacialism has Failed , Slave Baby Reservations #FBA #WhipEm&quot;, &quot;Debate Sterilize black PPL &amp; put them on Reservations&quot;, &quot;Reparations or Reservations&quot;, &quot;bring back the Whip&quot;. Money: BMC sirludwig0w ($200 visible window) + sirludwig1q; payout identity NOT MEASURED, reachable by lawful process. Prior notice: reported, <strong>cleared by X Oct 3 2026</strong> automated Violent Speech — then hosted #2519 Dec 31.</p>
+<h3 id="details">Details</h3>
+<p>Bio says &quot;that don&#x27;t Make What I say Hateful&quot; while his titles say &quot;Never Forget Never Forgive THE JEWS&quot; — the disclaimer is the tell. Belonging claimed by passport for self, denied by 400–500 years of birth to Black Americans, same room. Fresh BMC slug per X era — succession hygiene that documents persistence across account deaths. &quot;Prophet of Truth&quot; / &quot;Promoting Truth&quot; identical stem across bio, alts, donation page: the brand is the fingerprint.</p>
+<h3 id="levers">Levers</h3>
+<p>X Hateful Conduct/Violent Speech STRONG, whole chain named so removal is not a rename · BMC both pages, letter sent Jan 1, demand Jan 6 · DHS/FBI/DOJ assessment volley fired, ack Jan 6, accounting Jan 7 · German Embassy report prepared · Doe unmasking/C&amp;D counsel-gated. X-native: removal genuinely disables the stage.</p>
+<hr>
+<h2 id="2-yourremedy-gormimi20-the-enforcement-gap">2. YOURREMEDY — @gormimi20 — THE ENFORCEMENT GAP</h2>
+<h3 id="identity-2">Identity</h3>
+<ul><li><strong>MEASURED:</strong> one account, display YOURREMEDY, 4,677 followers, <strong>32,158 tweets</strong>, created 2023-08-15, <strong>327 hosted Spaces indexed</strong> — out-hosts Ludwig. Co-host/admin of #2519 in <strong>13/13 monitor checks</strong> Dec 31, admins always [Prof_Ludwig022, gormimi20]. One historical co-host measured Dec 21 2023.</li><li><strong>The exhibit:</strong> profile simultaneously unavailable under X&#x27;s Hateful Profile policy while seated co-host with moderation powers — manage requests, remove/mute, edit name, pin posts. Functional participation, not passive presence. Screenshot capture still owed; state the basis exactly.</li><li><strong>NOT MEASURED:</strong> any spoken line (none attributed — explicitly), recurrence inside numbered series, bio/location/link, legal name, license, cross-platform account, hosted-list contents (327 count, zero titles logged-out).</li></ul>
+<h3 id="most-egregious">Most egregious</h3>
+<p><strong>None measured.</strong> She is a report target on the enforcement-gap basis, not quoted speech. Inventing a voice for her would wound the credible exhibits. Diarization of the full tape and enumeration of her 327 rooms are the owed evidence moves.</p>
+<h3 id="details-2">Details</h3>
+<p>Unavailable as hateful <strong>and</strong> at the microphone with admin powers, 13 checks running — X&#x27;s system contradicting itself in public is the exhibit. Display name YOURREMEDY on an account X itself flags. Largest host count of the founding three, least documented surface — measurement artifact of login wall + unavailable profile, not evidence of quiet. Her Dec 2023 co-host appearance predates the current Ludwig account by ~2.5 years: the pairing is older than the handle hosting #2519.</p>
+<h3 id="levers-2">Levers</h3>
+<p>X enforcement-gap report first, hateful-conduct second (volley built that way) · preservation ask covers her account · enumeration of the 327 before replay expiries. Removing Ludwig without her leaves a host; removing her without the gap exhibit wastes the strongest X-accountability lever in the case.</p>
+<hr>
+<h2 id="3-aappiah-nanakojoadu-the-legitimating-voice">3. aappiah — @nanakojoadu — THE LEGITIMATING VOICE</h2>
+<h3 id="identity-3">Identity</h3>
+<ul><li><strong>MEASURED, closed:</strong> ended roster <code>nanakojoadu / aappiah / rest_id 975488822</code>, speaker-start <strong>1:19:26</strong> into #2519 (10:48 AM EST). Earlier probable grades superseded.</li><li><strong>SELF-CLAIM:</strong> bio &quot;corporate midwife and a Pan African priest. It will be over for them when Black folks unite to defend our resources and protect our people.&quot; Location field &quot;Thousand Oaks, CA&quot;. Residence NOT MEASURED.</li><li><strong>reported, NOT MEASURED:</strong> Calabasas home, finance/banking, Ghana+US business, professional licenses. Absent from clip and full transcript; uncorroborated public record. Same-name strangers ruled out — Ama Appiah, Adelaide Appiah, Kwame Anthony Appiah, Aaron Kofi Appiah Jr. — never conflate. Registry search barred without self-published legal name.</li></ul>
+<h3 id="most-egregious-clip-verified-solo">Most egregious — clip-verified, solo</h3>
+<ul><li>[0:07 / in-Space 1:37:22] &quot;If you decide to sell them off, yeah, man, I might buy them for some crumbs and put them on some farms. And it&#x27;ll be worse than chattel slavery…&quot; — &quot;chattel&quot; corrected against machine &quot;childhood,&quot; correction logged, disclose never hide.</li><li>[0:21] &quot;Maybe next time when I grind their teeth off, they&#x27;ll learn a thing or two.&quot;</li><li>[0:51] &quot;So you may be born here. You may be here 400 or 500 years. Sir, you&#x27;re not from here.&quot;</li><li>[1:15] &quot;So don&#x27;t be thinking that the Constitution makes you extra special. It doesn&#x27;t. It just doesn&#x27;t.&quot;</li><li>[1:54] chain/leash mockery imputed to Black Americans: &quot;Please put the chain around my neck. Let me be on leash for a second.&quot;</li><li>[5:19] separation agreement addressed to Ludwig: &quot;Ludwig, there&#x27;s one thing you and I agree upon. Like I said, I want all white folks out of Africa. They shouldn&#x27;t come back. I want all Africans out of the West. They shouldn&#x27;t go back. You and I agree on that principle, right?&quot;</li><li>Exchange S1 lines (chains, lions, mines, Somali guns) verified words, inferred split, several host-delivered — do not assign to him line-by-line. Cruise-liner pitch addressed <strong>to</strong> him, cast as African-end partner; his acceptance NOT MEASURED, no agreement asserted.</li></ul>
+<h3 id="pattern-2">Pattern</h3>
+<p>Speaker, never host in any index, in 5 indexed 2023 Spaces (#OccupyJulorbiHouse Ghana protest, #RNS, Tower of Babble 23h39m, Chilling!, Nigeria media) + #2519. Thin public footprint against large in-room status claims — the distance is itself a case fact.</p>
+<h3 id="details-3">Details</h3>
+<p>Bio promises Black folks uniting to defend resources and protect our people; in-room he prices Black Americans at &quot;some crumbs&quot; for farms &quot;worse than chattel slavery.&quot; The liberation posture is the credential; the speech is re-enslavement advocacy — the exposé spine. &quot;Corporate midwife&quot;: undefined self-label, no firm or license behind it anywhere public. Separation is his stated point of agreement with a National Socialist host, addressed by name, on tape. Thousand Oaks sits in the Conejo Valley corridor beside reported Calabasas — consistent geography, still not residence.</p>
+<h3 id="levers-3">Levers</h3>
+<p>X report target, named speaker · California incident supplement (CA vs Hate/CRD, Ralph Act/422.6 assessment, self-stated location only) · Ghana Embassy report (conduct in Ghana-facing rooms, nationality never claimed) · agency filings carry his lines as lead exhibits. License lever conditional on identity + registry record only.</p>
+<hr>
+<h2 id="4-will-conti-williamconti21-the-text-curator">4. Will Conti — @WilliamConti21 — THE TEXT CURATOR</h2>
+<ul><li><strong>MEASURED:</strong> display Will Conti, on #2519 ended roster, <strong>sharer</strong> of the on-screen post. Sharer ≠ author, stated in every filing.</li><li><strong>The exhibit, on-screen not spoken:</strong> &quot;Only white people are American. 1790 act. You and your wife are invaders. Get out.&quot; Author Vinny The Wop, full handle NOT MEASURED, 12/22/26, replying to Dinesh D&#x27;Souza.</li><li><strong>NOT MEASURED:</strong> any spoken line, counts, bio, location, hosted history, legal identity, recurrence. Thinnest file of the principals: one act plus roster presence. Any pattern claim would be fabrication at this evidence level.</li><li><strong>observation detail:</strong> curated text, not spontaneous speech — someone chose that screenshot for that stage. &quot;1790 act&quot; is the pseudo-legal citizenship theory the spoken segment performs without citing: aappiah&#x27;s &quot;you&#x27;re not from here&quot; and the tape&#x27;s Dred Scott readings are the oral version of the pinned text.</li><li><strong>Levers:</strong> X report on the shared post (volley target), §2703(f) preservation expressly covers it. Author-side lever blocked on full-handle identification. Enumeration owed before he gets a thicker file.</li></ul>
+<hr>
+<h2 id="5-beardvandamme-beardman-the-widest-bridge">5. @BeardVanDamme (&quot;Beardman&quot;) — THE WIDEST BRIDGE</h2>
+<ul><li><strong>Identity:</strong> handle + room name measured. Legal name, bio, location, employer, license NOT MEASURED. No spoken quote measured; Dec 17 flagged passages are Ludwig&#x27;s, never transfer.</li><li><strong>Counts:</strong> <strong>187 hosted</strong> indexed; archive index 19 hosted + 58 spoke-in (stale crawl). Recent titles: &quot;✋🏻 The White Way Forward 🤍&quot; Dec 28, &quot;Yuletide Special..&quot; Dec 25, &quot;Das Haus of White&quot; Dec 2, &quot;Quick Start a Space while the Retards are Busy..&quot; Dec 27. Dec 11 room 681 listeners, 43–44 on stage — highest-participant probed Space in his set. Marathon rooms 3:50–6:55.</li><li><strong>observation role:</strong> host/co-host in 4 of 10 verified rosters with Ludwig, closest recurring collaborator; co-hosts across ≥5 distinct host clusters; on stage in all 4 probed NSM rooms, co-host Dec 7; NSM reciprocally speaks in his Dec 11 room. Removing/reporting this node cuts the most connections between clusters.</li><li><strong>observation details:</strong> roster API vs archive index off by one/two repeatedly; Flat Earth, paganism-vs-Christianity, accelerationism titles beside explicit white-identity titles — milieu breadth is the bridge mechanism. Cross-platform none measured; cross-platform absence not established.</li><li><strong>Levers:</strong> X reporting as bridge node, pattern exhibit = co-host degree · X-native, removal disables · archive index transcript retry · enumeration of 187 before expiries. No professional lever.</li></ul>
+<hr>
+<h2 id="6-nsmcommander-burt-colucci-the-institution">6. @NSMCommander / &quot;Burt Colucci&quot; — THE INSTITUTION</h2>
+<ul><li><strong>Identity, two grades:</strong> display &quot;Burt Colucci&quot; self-presentation measured; anchored via ADL/Wikipedia/court records as NSM leader since March 2019, Florida-based — carry the anchor attribution, never assert legal identity from handle alone. Employer/license/LinkedIn NOT MEASURED.</li><li><strong>Counts:</strong> <strong>116 hosted</strong>; archive index 14 hosted + 42 spoke-in. Titles: Dec 7 <strong>&quot;14/88 Space All the others suck! Whites only…&quot;</strong> 6:08, 349 listeners, only replay=true in his set, expiry ≈Jan 6, pull complete January 1 (7,366/7,366 segments, hash-verified before expiry). Dec 9 &quot;Why are the Fuentes supporters all gay? 14/88 Space&quot; 406 listeners, Ludwig speaker. Dec 10 &quot;Heavily armed LEGAL protests are the future!…&quot; Dec 30 ×2 anti-Fuentes &quot;1488&quot; rooms.</li><li><strong>Cross-platform CONFIRMED, only such node:</strong> Gab @CommanderColucci, Odysee, BitChute NSM channel (spelling differs between files — nsmmedia vs nsm88media, verify before filing), nsm88.org donate rail with published commander email, Telegram referenced exact channel NOT MEASURED. Simulcast measured Sep 12 2026 cross-post. Consequence plain: remove him from X and the room persists.</li><li><strong>Details:</strong> anti-Fuentes fixation across titles — intra-movement boundary policing. &quot;Heavily armed LEGAL protests&quot; pairs arms talk with legality framing, title only, no weapons claim measured in speech. He is the brand: organizational exposure total.</li><li><strong>Levers, ranked first in cross-platform research:</strong> per-platform hate/extremist complaints Gab/BitChute/Odysee + payment processor behind donate rail · Dec 7 audio complete January 1, transcription queued · archive index retry. Separate dossier material, MODERATE tier, per-platform policy research owed.</li></ul>
+<hr>
+<h2 id="7-thewhitehub1488-the-branded-hub">7. @TheWhiteHub1488 — THE BRANDED HUB</h2>
+<ul><li><strong>Identity:</strong> bio &quot;Official White HuB account… talk about life, politics and the 14 words&quot;; handle carries 1488. Legal name, operator(s), location NOT MEASURED; &quot;official account&quot; leaves single-vs-team unresolved. Never merge with BigLGWH.</li><li><strong>Counts:</strong> <strong>103 hosted</strong> (catalog said 102 — contradiction on record; network total 1,721 vs 1,722 accordingly). Dec 12 room 427 listeners, duration 4:18:54 archive index vs 4:41 API, admin &quot;(TimedOut)&quot;, no archive index transcript. Dec 5: 302 listeners, 1,180 archive index lines. Dec 8–14 marathon set, IDs NOT MEASURED, expiry Jan 7–13 — ID resolution is the urgent gap.</li><li><strong>observation details:</strong> stylized-unicode title &quot;₮ⱧɆ ₩Ⱨł₮Ɇ ⱧɄ฿&quot; Dec 30 — evasion-style typography. Recurring co-admin KennyNRP, shared with BigLG — measured personnel link. Host in 3 of 10 Ludwig-sample rosters.</li><li><strong>Levers:</strong> X reporting, handle+bio self-labeling exhibits · ID resolution before expiries · archive index retry. X-native, removal disables absent measured fallback.</li></ul>
+<hr>
+<h2 id="8-biglgwh-the-scale-node">8. @BigLGWH — THE SCALE NODE</h2>
+<ul><li><strong>Identity:</strong> bio fragment &quot;White Club Sunday #WhiteHub&quot;. Legal name, location, license NOT MEASURED; same-operator status with WhiteHub NOT MEASURED, never assert. Account protected, reason NOT MEASURED.</li><li><strong>Counts:</strong> <strong>733 hosted</strong> — largest of the six, the scale exhibit. Yet probed December listener count smallest of the secondary nodes: 79 on Dec 4. No hosted Space after Dec 11 in the recent listing. &quot;Circle The Wagons #719&quot; numbered series mirrors Ludwig&#x27;s carried count.</li><li><strong>observation detail:</strong> 733 hosted vs protected account vs silence after Dec 11 — formerly hyperactive, now quiet/locked is inference; sources state reason NOT MEASURED. Volume-over-reach inversion is the sharpest in the network.</li><li><strong>Levers:</strong> X reporting with 733-count scale exhibit · enumeration (with gormimi20&#x27;s 327, the scale exhibit) · Dec 11 ID resolution before ≈Jan 10 · archive index retry. Protected status may complicate reporting mechanics, flag for the platform report.</li></ul>
+<hr>
+<h2 id="9-2519-roster-speakers-names-no-invented-lines">9. #2519 ROSTER SPEAKERS — NAMES, NO INVENTED LINES</h2>
+<p>Named in ended roster (15 of 28–30): Prof_Ludwig022, gormimi20, nanakojoadu, WilliamConti21, MatrixPrime_, MarkKra46531772, YardenBenjosep, antireligionism, NotFma, ElPincheGat0, bydemetri, d2thedre, AfericanJ, johndoe1490092, FrostNekroTholf, +15 more names NOT MEASURED in assigned sources. Monitor stage rotation adds shrewdmoney1, LesleyFly, EVaderJUDGMENT (overlap with unnamed 15 NOT MEASURED).</p>
+<p>No measured line attributed to any roster speaker beyond aappiah and host. Unattributed machine-only lines held for audio verification: eliminationist prediction register [2:33–2:56] with express &quot;not a threat, a warning&quot; disclaimers; &quot;Oven dodgers&quot; [4:38:24]; hunt-and-slaughter warning to a Jewish participant [4:38:46]. Counter-voices present in-room — constitution-citizenship [1:20:47], Jewish participant rebuttals [4:34–4:42], Black participants rejecting framing. <strong>Roster ≠ unanimity; never characterize all 30 by the peak set.</strong> Legal identities NOT MEASURED for every roster speaker. Diarization is the single act that turns this section from names into dossiers.</p>
+<hr>
+<h2 id="10-the-machine-whole-synthesis">10. THE MACHINE, WHOLE — SYNTHESIS</h2>
+<p>Divided labor, measured: <strong>Ludwig</strong> stage, daily clock, series memory, alt redundancy, money rail. <strong>gormimi20</strong> moderation seat + parallel 327-room operation + enforcement failure as evidence. <strong>aappiah</strong> legitimating Black/Pan-African voice, stated separation agreement, cast African-end partner. <strong>Conti</strong> pinned legalistic text. <strong>BeardVanDamme</strong> widest bridge across clusters. <strong>NSMCommander</strong> institution and only cross-platform simulcast. <strong>WhiteHub</strong> branded hub. <strong>BigLGWH</strong> scale.</p>
+<p>Removal logic follows anatomy: X-native nodes (all but NSM) disable rather than displace if the alt chain and co-host seat are named in the same volley; NSM requires per-platform + payment-rail pressure; BMC cuts Ludwig&#x27;s money; embassy/state/federal assessment clocks run in parallel, silence scored. Platform tier STRONG, BMC MODERATE, NSM simulcast MODERATE, professional-standard violations <strong>no candidate</strong> for any node, sedition/RICO labels NOT REACHED — one overclaim lets every institution discount the exact exhibits.</p>
+<p><strong>Preservation clock:</strong> NSM Dec 7 pull complete January 1, hash-verified · WhiteHub Dec 8–14 / BigLG Dec 11 / Beard Dec 2–8 ID-unknown rows, enumeration owed · archive index transcript retry across all secondary nodes (unavailable at check) · #2519 diarization + remainder audio verification · gormimi20 unavailable-profile capture · 52-Space Ludwig archive transcription queue.</p>
+<p><strong>Standing cautions:</strong> attribution best-effort, no diarization · &quot;chattel&quot; correction disclosed · disputed held out · alt chain, German citizenship, Illinois residence, Calabasas/finance/Ghana, every license/employer/immigration assertion NOT MEASURED · assessment frame only, nothing adjudicated claimed · legitimate reports only, no bots/alts/false reports/brigading/doxxing.</p></main>
+<nav aria-label="Document actions" style="display:flex;flex-wrap:wrap;gap:10px;margin:44px 0 0;font:800 14px system-ui"><a href="index.html" style="border:1px solid #4668bd;border-radius:999px;padding:11px 18px;text-decoration:none;color:#f2ecdf;background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(17,26,48,.9))">← Reader home</a><a href="dig-in.html" style="border:1px solid #4668bd;border-radius:999px;padding:11px 18px;text-decoration:none;color:#f2ecdf;background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(17,26,48,.9))">Dig in — all five documents</a><a href="03-dossiers-all-tracked.pdf" download style="border:1px solid #dbe6ff;border-radius:999px;padding:11px 18px;text-decoration:none;color:#07090f;background:linear-gradient(180deg,#fff,#c7cedb)">Download this document (PDF)</a></nav><footer class="foot">Black American Anti-Defamation League — a coalition coordinated
+by E5 Enclave Inc. Document. Challenge. Compel response. Evidence grades and
+“not measured” limits in the record govern every claim.</footer>
+</div></body></html>
