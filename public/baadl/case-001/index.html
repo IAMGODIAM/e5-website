@@ -725,7 +725,7 @@ footer .footwave{opacity:1}
   <div>
    <div class="kick" data-reveal style="--i:0">Interactive 03 — The Words, Exactly</div>
    <h2 id="waveH" data-reveal style="--i:1">Play the recording.<br><em>Hear it ignite.</em></h2>
-   <p class="sub" data-reveal style="--i:2">The waveform is drawn from the 8:52 highlight clip itself — 220 true peak bins measured from the audio. Press play and the playhead runs at 8×; each exact quote ignites as the playhead reaches it. Drag to scrub, tap a timestamp, or use the keyboard. Eight exact quotes; disputed lines excluded. Full treatment in preparation — no claim beyond this clip.</p>
+   <p class="sub" data-reveal style="--i:2">The waveform is drawn from the 8:52 highlight clip itself — 220 true peak bins measured from the audio. Press play and hear the recording itself; each exact quote ignites as the playhead reaches it. Drag to scrub, tap a timestamp, or use the keyboard. Eight exact quotes; disputed lines excluded. Full treatment in preparation — no claim beyond this clip.</p>
   </div>
   <nav class="qindex" aria-label="Quote index" data-reveal style="--i:2">
    <div class="qitag">Quote index — eight exact</div>
@@ -742,11 +742,12 @@ footer .footwave{opacity:1}
 
  <div class="player" data-reveal style="--i:3">
   <canvas id="wave" height="250" tabindex="0" role="slider" aria-label="Highlight clip timeline, 8 minutes 52 seconds. Arrow keys move 5 seconds, shift plus arrows move 30 seconds, space plays or pauses." aria-valuemin="0" aria-valuemax="532" aria-valuenow="7" aria-valuetext="0:07 of 8:52"></canvas>
+  <audio id="clipAudio" preload="metadata" playsinline><source src="clip-852.m4a" type="audio/mp4"><source src="clip-852.mp3" type="audio/mpeg"></audio>
   <div class="transport">
    <button class="btn primary" type="button" id="playBtn" aria-pressed="false">Play</button>
    <button class="btn" type="button" id="restartBtn">Restart</button>
    <span class="time" id="timeRead">0:07 / 8:52</span>
-   <span class="speed">8× speed · Exact quotes ignite on arrival</span>
+   <button class="btn" type="button" id="speedBtn" aria-label="Playback speed">1× speed</button><span class="speed">Sound on · Exact quotes ignite on arrival</span>
   </div>
   <div class="scrubwrap"><input type="range" id="scrub" min="0" max="532" value="7" step="1" aria-label="Scrub highlight clip timeline"></div>
   <div class="tsrail" id="qBtns" aria-label="Exact quote timestamps"></div>
@@ -1301,6 +1302,7 @@ function ignite(i, announce){
 }
 function setQuote(i){
   playT = quotes[i][0];
+  seekTarget = playT; clipAudio.currentTime = playT;
   $('#scrub').value = playT;
   ignite(i, true); drawWave();
 }
@@ -1321,6 +1323,7 @@ function nearestQuote(t){
 }
 function seek(t, snap){
   playT = Math.max(0, Math.min(DUR, t));
+  if(Math.abs(clipAudio.currentTime - playT) > 0.35){ seekTarget = playT; clipAudio.currentTime = playT; }
   $('#scrub').value = Math.round(playT);
   const bi = nearestQuote(playT);
   if(snap && Math.abs(quotes[bi][0]-playT) < 14){ setQuote(bi); return; }
@@ -1328,8 +1331,14 @@ function seek(t, snap){
   drawWave();
 }
 const playBtn = $('#playBtn');
+const clipAudio = $('#clipAudio');
+let seekTarget = null;
+let speedIx = 0; const speeds = [1,1.5,2];
+$('#speedBtn').addEventListener('click', ()=>{ speedIx=(speedIx+1)%speeds.length; clipAudio.playbackRate=speeds[speedIx]; $('#speedBtn').textContent=speeds[speedIx]+'× speed'; });
 function setPlaying(on){
   playing = on;
+  if(on){ clipAudio.currentTime = playT; clipAudio.playbackRate = speeds[speedIx]; clipAudio.play().catch(()=>{ playing=false; playBtn.textContent='Play'; playBtn.setAttribute('aria-pressed','false'); }); }
+  else clipAudio.pause();
   playBtn.textContent = on ? 'Pause' : (playT >= DUR ? 'Play again' : 'Play');
   playBtn.setAttribute('aria-pressed', String(on));
   lastFrame = performance.now();
@@ -1339,7 +1348,8 @@ function playLoop(now){
   if(!playing) return;
   const dt = Math.min(100, now - lastFrame); lastFrame = now;
   const prev = playT;
-  playT += dt/1000 * 8;                                   /* 8x playback */
+  if(seekTarget !== null && Math.abs(clipAudio.currentTime - seekTarget) > 1.2){ /* seek in flight: hold target */ }
+  else { seekTarget = null; playT = clipAudio.currentTime; } /* real audio clock */
   if(playT >= DUR){ playT = DUR; seek(playT,false); setPlaying(false); return; }
   syncToPlayhead(true);
   $('#scrub').value = Math.round(playT);
@@ -1350,7 +1360,8 @@ playBtn.addEventListener('click', ()=>{
   if(!playing && playT >= DUR) playT = 0;
   setPlaying(!playing);
 });
-$('#restartBtn').addEventListener('click', ()=>{ setQuote(0); });
+$('#restartBtn').addEventListener('click', ()=>{ clipAudio.addEventListener('ended', ()=>{ playT=DUR; setPlaying(false); drawWave(); });
+setQuote(0); });
 let scrubbing = false;
 function scrubTo(e){
   const r = wv.getBoundingClientRect();
