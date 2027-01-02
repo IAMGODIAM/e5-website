@@ -619,7 +619,7 @@ footer .footwave{opacity:1}
   <div class="plate" aria-label="Case plate">
    <div class="pdate">December 31, 2026<b>Case 001 — Space #2519</b>Interactive Evidence Layer</div>
    <div class="rosterwrap"><div class="roster"><span class="rtag">The roster — six handles indexed</span><span>@BigLGWH · <b>733</b></span><span>@gormimi20 · <b>327</b></span><span>@Prof_Ludwig022 · <b>256</b></span><span>@BeardVanDamme · <b>187</b></span><span>@NSMCommander · <b>116</b></span><span>@TheWhiteHub1488 · <b>102</b></span></div></div>
-   <div class="silence-clock"><span class="sctag">Case 001 — open</span><span class="scnum" id="heroClock">0D 0H 0M 0S</span><span class="scsub">Letters prepared · not yet sent</span></div>
+   <div class="silence-clock"><span class="sctag">Case 001 — open</span><span class="scnum" id="heroClock">0D 0H 0M 0S</span><span class="scsub">Filed Jan 1 · acknowledgment Jan 6</span></div>
   </div>
   <div class="kick"><span>Black American Anti-Defamation League</span><span class="ksep"> · </span><span>A coalition coordinated by E5 Enclave Inc.</span></div>
   <h1><span class="sheen">The graphics post.</span><br><em>Here, they live.</em></h1>
@@ -630,7 +630,7 @@ footer .footwave{opacity:1}
    <span><b>8</b><i>Exact</i><i>quotes</i></span>
    <span class="zero"><b>12</b><i>Coalition letters</i><i>prepared</i></span>
   </div>
-  <div class="ticker" aria-label="Case timeline"><span class="ttag">Dec 31 · EST</span><span><b>11:36 AM</b> profile unavailable</span><span class="tsep">→</span><span><b>11:38 AM</b> first check</span><span class="tsep">→</span><span><b>1:16 PM</b> last check · <b>27 of 27</b> seat held</span><span class="tsep">·</span><span><b>12</b> coalition letters prepared, not yet sent</span></div></div>
+  <div class="ticker" aria-label="Case timeline"><span class="ttag">Dec 31 · EST</span><span><b>11:36 AM</b> profile unavailable</span><span class="tsep">→</span><span><b>11:38 AM</b> first check</span><span class="tsep">→</span><span><b>1:16 PM</b> last check · <b>27 of 27</b> seat held</span><span class="tsep">·</span><span><b>Wave 1</b> coalition sent Jan 1 · answer by Jan 8</span></div></div>
  </div>
  <button class="scrollcue" id="scrollCue" type="button">Enter the evidence<i aria-hidden="true"></i></button>
 </header>
@@ -758,7 +758,7 @@ footer .footwave{opacity:1}
 </section>
 
 <!-- 04 SCOREBOARD -->
-<section <!-- BAADL Follow Case 001 module · Chairman deploy word Jan 1 2027 --><style>#baadl-follow{--bf-royal:#2451d3;--bf-royal2:#5b83ff;--bf-silver:#c9d2e3;--bf-bone:#f2eee4;--bf-mut:#93a0b8;--bf-line:#263354;max-width:880px;margin:0 auto;padding:24px 16px 48px;color:var(--bf-bone);font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+<!-- BAADL Follow Case 001 module --><style>#baadl-follow{--bf-royal:#2451d3;--bf-royal2:#5b83ff;--bf-silver:#c9d2e3;--bf-bone:#f2eee4;--bf-mut:#93a0b8;--bf-line:#263354;max-width:880px;margin:0 auto;padding:24px 16px 48px;color:var(--bf-bone);font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 #baadl-follow *{box-sizing:border-box}#baadl-follow .bf-kick{letter-spacing:.18em;text-transform:uppercase;color:var(--bf-silver);font-size:12px}
 #baadl-follow .bf-h1{font-size:clamp(34px,8vw,64px);line-height:1.02;margin:.2em 0}#baadl-follow .bf-h1 em{color:var(--bf-royal2);font-style:normal}
 #baadl-follow h2{font-size:clamp(24px,5vw,36px);margin:0 0 8px}#baadl-follow .bf-lede{color:var(--bf-silver);font-size:18px}
@@ -832,7 +832,8 @@ document.getElementById('bf-shareRow').innerHTML=links.map((l,i)=>`<a class="bf-
 const n=document.getElementById('nat');if(n)n.onclick=()=>navigator.share({title:'Follow Case 001 — BAADL',text:T,url:U});
 function cp(id,b){const el=document.getElementById(id),t=el.value||el.textContent;navigator.clipboard.writeText(t.trim()).then(()=>{b.textContent='Copied — paste it in';setTimeout(()=>b.textContent='Copy again',2500)})}
 function tick(){const now=Date.now();for(const[id,d]of[['bf-ack','2027-01-06T23:59:59-05:00'],['bf-acct','2027-01-07T09:00:00-05:00']]){let s=Math.max(0,Math.floor((new Date(d)-now)/1000));document.getElementById(id).textContent=Math.floor(s/86400)+'d '+Math.floor(s%86400/3600)+'h '+Math.floor(s%3600/60)+'m'}}tick();setInterval(tick,30000);
-</script><!-- /BAADL Follow -->id="scoreboard" aria-labelledby="scoreH">
+</script><!-- /BAADL Follow -->
+<section id="scoreboard" aria-labelledby="scoreH">
  <div class="secno" aria-hidden="true">04</div>
  <div class="kick" data-reveal style="--i:0">Interactive 04 — Four Fronts, One Window</div>
  <h2 id="scoreH" data-reveal style="--i:1">The scoreboard<br><em>counts in public.</em></h2>
@@ -851,28 +852,29 @@ function tick(){const now=Date.now();for(const[id,d]of[['bf-ack','2027-01-06T23:
   </div>
   <div class="lrow" data-reveal style="--i:2">
    <div class="lfig"><span class="num" data-count="12">12</span><small>Coalition letters</small></div>
-   <div><h3>Prepared. Addressed. <em>Not yet sent.</em></h3>
+   <div><h3>Wave 1 sent. <em>Heads only.</em></h3>
    <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-   <p class="lnote"><b>12 coalition letters prepared</b> — heads only: EDs, presidents, founders. Agency and platform instruments are separate drafts; this count is the coalition front alone.</p>
+   <p class="lnote"><b>Wave 1 sent Jan 1</b> to Kamau Franklin and Zeek Williams — answer by <b>Jan 8</b>. Remaining coalition letters are prepared, not sent. Heads only: EDs, presidents, founders.</p>
   </div>
   <div class="lrow" data-reveal style="--i:3">
    <div class="blank-zero"><span class="z num" data-count="0">0</span></div>
-   <div><h3>Responses — <em>a blank, honestly labeled.</em></h3></div>
-   <p class="lnote"><b>0 responses — letters prepared, not yet sent.</b> There is no silence to count yet. The silence clock starts at the first receipted send, and only then is it counted by name and day.</p>
+   <div><h3>Responses — <em>none yet, honestly labeled.</em></h3></div>
+   <p class="lnote"><b>0 responses measured.</b> Filed Jan 1; acknowledgment due <b>Jan 6</b>, accounting <b>Jan 7</b>. Silence past deadline is published by name, days counted.</p>
   </div>
  </div>
  <div class="clock" id="clock" aria-live="off"></div>
 
  <div class="status-ledger" data-reveal style="--i:1">
-  <div class="status-head"><span>The Prepared Ledger</span><span>Status by name — nothing sent yet</span></div>
-  <div class="srow"><span class="who">DHS / HSI</span><span class="frontlab">Tier 1 — The State</span><span class="stat">Prepared · awaiting filing</span></div>
-  <div class="srow"><span class="who">FBI</span><span class="frontlab">Tier 1 — The State</span><span class="stat">Prepared · awaiting filing</span></div>
-  <div class="srow"><span class="who">DOJ Civil Rights</span><span class="frontlab">Tier 1 — The State</span><span class="stat">Prepared · awaiting filing</span></div>
-  <div class="srow"><span class="who">X — enforcement</span><span class="frontlab">The Platform</span><span class="stat">Prepared · awaiting filing</span></div>
-  <div class="srow"><span class="who">Coalition heads</span><span class="frontlab">The Coalition</span><span class="stat">12 letters prepared · not yet sent</span></div>
+  <div class="status-head"><span>The Filed Ledger</span><span>Filed Jan 1, 2027 — acknowledgment Jan 6 · accounting Jan 7</span></div>
+  <div class="srow"><span class="who">DHS / HSI</span><span class="frontlab">Tier 1 — The State</span><span class="stat">Filed Jan 1 · tip received</span></div>
+  <div class="srow"><span class="who">FBI</span><span class="frontlab">Tier 1 — The State</span><span class="stat">Filed Jan 1 · submission successful</span></div>
+  <div class="srow"><span class="who">DOJ Civil Rights</span><span class="frontlab">Tier 1 — The State</span><span class="stat">Filed Jan 1 · record 889853-KRF</span></div>
+  <div class="srow"><span class="who">X — enforcement</span><span class="frontlab">The Platform</span><span class="stat">Reported Jan 1 · Space, profiles, post</span></div>
+  <div class="srow"><span class="who">Buy Me a Coffee</span><span class="frontlab">The Money Rail</span><span class="stat">Demand sent Jan 1 · answer by Jan 6</span></div>
+  <div class="srow"><span class="who">Coalition heads</span><span class="frontlab">The Coalition</span><span class="stat">Wave 1 sent Jan 1 · answer by Jan 8 · remainder prepared</span></div>
   <div class="srow"><span class="who">Black media &amp; the village</span><span class="frontlab">The Public Record</span><span class="stat">This page · carry it below</span></div>
  </div>
- <p class="fronts-note" data-reveal style="--i:2"><b>Four fronts, one window.</b> The State — assessment demanded in full gravity, preservation through the agencies. The Platform — exact policy, exact quote, exact timestamp; legitimate reports only. The Coalition — heads only, coordinated by E5 Enclave Inc. The Public Record — Black media and the village; when the sends are receipted, silence will be published by name, days counted from send.</p>
+ <p class="fronts-note" data-reveal style="--i:2"><b>Four fronts, one window.</b> The State — assessment demanded in full gravity, preservation through the agencies. The Platform — exact policy, exact quote, exact timestamp; legitimate reports only. The Coalition — heads only, coordinated by E5 Enclave Inc. The Public Record — Black media and the village; the sends are receipted above; silence past Jan 6 will be published by name, days counted from send.</p>
 </section>
 
 <!-- 05 SHARE -->
@@ -909,7 +911,7 @@ function tick(){const now=Date.now();for(const[id,d]of[['bf-ack','2027-01-06T23:
 <footer>
  <svg class="footwave" viewBox="0 0 220 60" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,8.9 4,14.1 8,17.3 12,11.2 16,13.8 20,13.9 24,17.9 28,16.4 32,14.9 36,18.4 40,14.1 44,13.3 48,19.1 52,17.4 56,4.0 60,4.0 64,12.6 68,6.5 72,4.0 76,16.9 80,4.0 84,7.4 88,16.6 92,17.3 96,16.1 100,14.0 104,15.1 108,12.8 112,7.2 116,18.4 120,16.3 124,13.5 128,15.3 132,13.8 136,15.1 140,9.7 144,4.0 148,4.0 152,9.6 156,11.8 160,16.3 164,19.2 168,19.1 172,13.8 176,5.1 180,8.6 184,4.5 188,13.2 192,4.8 196,4.0 200,14.2 204,8.6 208,6.4 212,4.0 216,21.5" fill="none" stroke="#7ea2ff" stroke-width="2"/></svg>
  <div>Black American Anti-Defamation League — a coalition coordinated by E5 Enclave Inc.</div>
- <div>The owned-surface interactive layer. Static series remains the post version; this is the living version. Reduced-motion honored; every module readable without animation. Evidence as measured: 1,721 Spaces indexed across six handles (index count, not de-duplicated); @gormimi20 unavailable under the X Hateful Profile policy, yet co-host/admin in every one of 27 checks (as of 1:16 PM EST, Dec 31). Letters are prepared, not yet sent; no silence is counted before the first receipted send.</div>
+ <div>The owned-surface interactive layer. Static series remains the post version; this is the living version. Reduced-motion honored; every module readable without animation. Evidence as measured: 1,721 Spaces indexed across six handles (index count, not de-duplicated); @gormimi20 unavailable under the X Hateful Profile policy, yet co-host/admin in every one of 27 checks (as of 1:16 PM EST, Dec 31). Filed Jan 1, 2027 — DOJ record 889853-KRF; acknowledgment due Jan 6, accounting Jan 7; silence past deadline published by name.</div>
 <div style="margin-top:18px;font:600 12px/1.6 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase"><a href="/baadl/" style="color:#7ea2ff">← BAADL — general record</a> &nbsp;·&nbsp; <a href="/" style="color:#7ea2ff">E5 Enclave Inc.</a></div>
 </footer>
 </main>
@@ -1391,7 +1393,7 @@ function clock(){
   const ms = Math.max(0, Date.now() - OPEN);
   const d = Math.floor(ms/864e5), h = Math.floor(ms/36e5)%24,
         m = Math.floor(ms/6e4)%60, s = Math.floor(ms/1e3)%60;
-  $('#clock').textContent = 'CASE 001 OPEN ' + d + 'D ' + h + 'H ' + m + 'M ' + s + 'S · LETTERS PREPARED, NOT YET SENT — SILENCE CLOCK STARTS AT FIRST RECEIPTED SEND';
+  $('#clock').textContent = 'CASE 001 OPEN ' + d + 'D ' + h + 'H ' + m + 'M ' + s + 'S · FILED JAN 1 — ACKNOWLEDGMENT DUE JAN 6 · ACCOUNTING JAN 7';
   const hc = $('#heroClock'); if(hc) hc.textContent = d + 'D ' + h + 'H ' + m + 'M ' + s + 'S';
 }
 clock(); setInterval(clock, 1000);
